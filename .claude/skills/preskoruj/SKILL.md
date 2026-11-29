@@ -40,6 +40,16 @@ v hlavičce skriptu). Pracovní soubory patří do scratchpadu (dál `<S>`).
      Nejistoty; rozsah 1–2 strany.
    Přečti výsledek a zkontroluj, že nepíše zákony ani nesmysly.
 
+   **Deník (volitelně, na okraj):** Bob si vede filmový deník v jiném Claude projektu
+   (debatky o filmech, co se mu líbilo a proč) a jednou za čas ho sem přinese jako
+   soubor s větou „vem to v úvahu při přeskórování". Sám pro něj nechoď — leží
+   v OneDrivu, kam má Claude zákaz, a ten je schválně. Když deník přinese, ulož ho do
+   scratchpadu a dej ho agentovi z tohoto kroku vedle `zebricek.json` jako zdroj
+   **důvodů** (co na filmu oceňuje, co mu vadí), ne čísel. Skóre v deníku je otisk
+   chvíle, kdy se o filmu bavil — žebříček Bob od té doby přerovnává, takže když se
+   čísla rozcházejí, platí VŽDY žebříček a rozpor není chyba. Do testu naslepo
+   (bod 4) deník NIKDY nepouštěj — prozradil by skryté filmy.
+
 3. **Zápis profilu** — v `support/esteticky-profil.md` nahraď blok mezi
    `<!-- ZEBRICEK-PROFIL:START -->` a `<!-- ZEBRICEK-PROFIL:END -->` obsahem
    `<S>/profil.md`. Sekci „Jak odhadovat skóre filmu" nad blokem nech (je to metoda,

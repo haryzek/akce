@@ -1,111 +1,521 @@
 {
   "typAkce": "filmy",
-  "vygenerovanoAt": "2026-11-08T16:12:44",
-  "obdobiOd": "08.11.2026",
-  "obdobiDo": "08.12.2026",
+  "vygenerovanoAt": "2026-11-30T20:27:12",
+  "obdobiOd": "30.11.2026",
+  "obdobiDo": "30.12.2026",
   "poznamka": "Výběr TOP 50 filmů z programu 14 pražských artových kin, seřazený podle kombinace estetického profilu a dostupných veřejných hodnocení.",
   "filmy": [
     {
-      "nazevCz": "Tahle země není pro starý",
-      "nazevOrig": "No Country for Old Men",
-      "rezie": "Joel Coen, Ethan Coen",
-      "zanr": "Thriller / Krimi / Drama",
-      "popis": "Texas 1980: lovec najde na místě zpackaného drogového obchodu kufr peněz a spustí hon, v němž proti sobě stojí chladnokrevný zabiják a unavený šerif.",
-      "trailerUrl": "https://www.youtube.com/watch?v=A0oNrgumrlE",
+      "nazevCz": "Whiplash",
+      "nazevOrig": "Whiplash",
+      "rezie": "Damien Chazelle",
+      "zanr": "Drama / Hudební",
+      "popis": "Mladý bubeník na prestižní newyorské konzervatoři se dostane pod křídla dirigenta, který z muzikantů ždímá dokonalost ponižováním a terorem.",
+      "trailerUrl": "https://www.youtube.com/watch?v=7d_jQycdQGo",
       "hodnoceni": {
-        "imdb": 8.2,
-        "metacritic": 92,
-        "rottenTomatoes": 93,
-        "vazenePrumer": 87.2,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0477348."
+        "imdb": 8.5,
+        "metacritic": 89,
+        "rottenTomatoes": null,
+        "vazenePrumer": 86.5,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 95,
-      "duvodSkore": "Adaptace McCarthyho, tvého autora: vyprahlá krajina, ticho, morální únava a existenciální chlad. Coenové v nejsevřenější formě, žádné hollywoodské klišé.",
-      "vlastniRecenze": "Western bez hrdinů a thriller bez katarze. Coenové věrně přenesli McCarthyho svět: dlouhé záběry pouště, skoro žádná hudba a napětí, které roste z ticha. Bardemův Chigurh je spíš osud než padouch a Tommy Lee Jones nese celou melancholii filmu. Na velkém plátně v Aeru povinnost.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
+      "estetickeSkore": 85,
+      "duvodSkore": "Napětí jako fyzický zážitek (Uncut Gems 93), posedlost, hudba, herecká exploze J. K. Simmonse.",
+      "vlastniRecenze": "Napětí, které cítíš v žaludku – jako Uncut Gems, jen s jazzem. Simmons je živel a finále je čistá fyzická extáze. V Aeru jako double feature s Behemotem, tematicky sedí.",
+      "specialniProjekce": true,
+      "specialniPopis": "Kino Aero 3. 12.: double feature „Žít hudbou“ – Behemot! a Whiplash.",
       "projekce": [
         {
-          "datum": "17.11.2026",
-          "cas": "17:15",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/tahle-zeme-neni-pro-stary"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Příchozí",
-      "nazevOrig": "Arrival",
-      "rezie": "Denis Villeneuve",
-      "zanr": "Sci-fi / Drama / Mysteriózní",
-      "popis": "Lingvistka má rozluštit jazyk mimozemšťanů, jejichž lodě se objevily nad Zemí, a jak do něj proniká, mění se i její vnímání času.",
-      "trailerUrl": "https://www.youtube.com/watch?v=tFMo3UJ4B4g",
-      "hodnoceni": {
-        "imdb": 7.9,
-        "metacritic": 81,
-        "rottenTomatoes": 94,
-        "vazenePrumer": 82.6,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt2543164."
-      },
-      "estetickeSkore": 93,
-      "duvodSkore": "Villeneuve, tvůj režisér: inteligentní sci-fi o jazyce, vědomí a povaze času, melancholické a kontemplativní. Přímý zásah do tvých témat (mysl, realita, svobodná vůle).",
-      "vlastniRecenze": "Jedno z nejlepších sci-fi posledních dekád, protože ho nezajímá invaze, ale jazyk a to, jak formuje myšlení. Amy Adams hraje tiše a přesně, Jóhannsson podkresluje hypnotickou hudbou. Je to film o smutku a volbě a s tvým zájmem o vědomí a svobodnou vůli tě nenechá chladným. V Aeru na plátně ideální.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "09.11.2026",
+          "datum": "03.12.2026",
           "cas": "20:30",
           "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/prichozi"
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/whiplash"
         }
       ]
     },
     {
-      "nazevCz": "Rašómon",
-      "nazevOrig": "Rashōmon",
-      "rezie": "Akira Kurosawa",
-      "zanr": "Drama / Krimi / Mysteriózní",
-      "popis": "Ve středověkém Japonsku se o jednom zločinu v lese vypráví čtyři různé verze – a každá z nich je pravdivá jen pro toho, kdo ji vypráví.",
-      "trailerUrl": "https://www.youtube.com/watch?v=xCZ9TguVOIA",
+      "nazevCz": "Citová hodnota",
+      "nazevOrig": "Affeksjonsverdi",
+      "rezie": "Joachim Trier",
+      "zanr": "Drama",
+      "popis": "Herečka Nora se po letech potkává s otcem, kdysi slavným režisérem, který pro ni napsal hlavní roli ve svém comebacku. Když odmítne, obsadí místo ní hollywoodskou hvězdu a staré rodinné rány se otevírají.",
+      "trailerUrl": "https://www.youtube.com/watch?v=lKbcKQN5Yrw",
       "hodnoceni": {
-        "imdb": 8.1,
-        "metacritic": 98,
-        "rottenTomatoes": 98,
-        "vazenePrumer": 89.5,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0042876."
+        "imdb": 7.7,
+        "metacritic": 86,
+        "rottenTomatoes": null,
+        "vazenePrumer": 80.4,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 89,
+      "duvodSkore": "Rodina pod tlakem, otec a dcery, herečka Reinsve – komorní psychologická exploze bez tlačení, přesně tvoje osa Festen/Autumn Sonata.",
+      "vlastniRecenze": "Trier v nejlepší formě: rodina pod tlakem, humor tichý a smutek nevyslovený, žádné tlačení na slzy. Reinsve a Skarsgård hrají fyzicky a pravdivě. Tohle je tvůj komorní Bergman dneška.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "23.12.2026",
+          "cas": "20:15",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/citova-hodnota"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Casino",
+      "nazevOrig": "Casino",
+      "rezie": "Martin Scorsese",
+      "zanr": "Krimi / Drama",
+      "popis": "Las Vegas 70. let: Ace Rothstein řídí kasino pro mafii, jeho kamarád Nicky je tikající bomba a manželka Ginger mu vyklouzává z rukou. Vzestup a pád jednoho impéria hazardu.",
+      "trailerUrl": "https://www.youtube.com/watch?v=EJXDMwGWhoA",
+      "hodnoceni": {
+        "imdb": 8.2,
+        "metacritic": 73,
+        "rottenTomatoes": null,
+        "vazenePrumer": 78.6,
+        "poznamkaHodnoceni": null
       },
       "estetickeSkore": 88,
-      "duvodSkore": "Japonská klasika o subjektivitě pravdy a sebeklamu – pro psychoterapeuta skoro učebnice. Silný vizuální rukopis, světlo a les.",
-      "vlastniRecenze": "Kurosawův film, po kterém svět začal mluvit o „efektu Rašómon“. Každá postava vypráví tak, aby ochránila svůj obraz sebe sama, a právě to je na něm nadčasové. Mifune hraje živočišně, kamera v lese pracuje se světlem až impresionisticky. Krátké, sevřené a pořád moderní.",
+      "duvodSkore": "Scorsese v GoodFellas módu (95) – styl, rytmus, posedlé postavy, De Niro a Pesci.",
+      "vlastniRecenze": "Scorsese na plný plyn – voiceover, hudba, kamera Roberta Richardsona, De Niro a Pesci. Jestli máš GoodFellas na 95, tohle je povinnost na velkém plátně, ideálně v Richardsonově double feature v Aeru.",
+      "specialniProjekce": true,
+      "specialniPopis": "Kino Aero 6. 12.: Robert Richardson double feature – dokument Bílý ďábel a Casino.",
+      "projekce": [
+        {
+          "datum": "06.12.2026",
+          "cas": "20:00",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/casino"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Sirat",
+      "nazevOrig": "Sirāt",
+      "rezie": "Oliver Laxe",
+      "zanr": "Drama / Thriller / Road movie",
+      "popis": "Otec se synem hledají v marockých horách zmizelou dceru na rave party a přidají se ke karavaně techno nomádů, která míří hluboko do pouště.",
+      "trailerUrl": "https://www.youtube.com/watch?v=3_9OkHX8ZiA",
+      "hodnoceni": {
+        "imdb": 7.0,
+        "metacritic": 84,
+        "rottenTomatoes": null,
+        "vazenePrumer": 75.2,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 88,
+      "duvodSkore": "Poušť, rave a temné techno, existenciální cesta a fyzický zážitek – imerze jako Apocalypse Now v marocké vyprahlé krajině.",
+      "vlastniRecenze": "Poušť, soundsystémy, temné techno a existenciální cesta, která tě vezme víc, než čekáš. Laxe dělá kino jako fyzický zážitek. Tvoje krajina i tvoje hudba v jednom – vidět v co největším sále.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "06.12.2026",
+          "cas": "16:00",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=10003"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Fjord",
+      "nazevOrig": "Fjord",
+      "rezie": "Cristian Mungiu",
+      "zanr": "Drama",
+      "popis": "Rumunsko-norská rodina se usadí v odlehlé vesnici u fjordů. Vřelé přijetí naruší obvinění, které spustí vyšetřování a soudní proces – tradiční rodinné hodnoty proti přísnému systému.",
+      "trailerUrl": "https://www.youtube.com/watch?v=frg59VOungA",
+      "hodnoceni": {
+        "imdb": 7.6,
+        "metacritic": 78,
+        "rottenTomatoes": null,
+        "vazenePrumer": 76.8,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 86,
+      "duvodSkore": "Mungiu (4 měsíce = 90) – suchá morální drama rodiny vs. systém, žádná manipulace, Reinsve a Stan.",
+      "vlastniRecenze": "Mungiu, autor 4 měsíců, 3 týdnů a 2 dnů, točí suše, bez manipulace a s morální přesností. Rodina pod tlakem a jedinec proti systému – a Zlatá palma z Cannes. Jedna z nejjistějších sázek měsíce.",
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [
         {
           "datum": "30.11.2026",
+          "cas": "15:00",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/fjord"
+        },
+        {
+          "datum": "30.11.2026",
+          "cas": "20:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "10:00",
+          "misto": "Bio Oko",
+          "odkaz": "https://www.biooko.net/filmy/katalog/fjord"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "19:00",
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/47300"
+        },
+        {
+          "datum": "04.12.2026",
+          "cas": "20:45",
+          "misto": "Edison Filmhub",
+          "odkaz": "https://edisonfilmhub.cz/filmy/fjord"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Milovaný",
+      "nazevOrig": "El ser querido",
+      "rezie": "Rodrigo Sorogoyen",
+      "zanr": "Drama",
+      "popis": "Slavný a obávaný režisér Esteban se po letech vrací do Španělska natočit nový film a hlavní roli nabídne své dceři, kterou třináct let neviděl.",
+      "trailerUrl": "https://www.youtube.com/watch?v=ApdPm1KWUcc",
+      "hodnoceni": {
+        "imdb": null,
+        "metacritic": null,
+        "rottenTomatoes": null,
+        "vazenePrumer": null,
+        "poznamkaHodnoceni": "OMDb pro ověřené IMDb ID zatím nevrací žádné hodnocení (novinka)."
+      },
+      "estetickeSkore": 82,
+      "duvodSkore": "Sorogoyen umí pravdivé napětí; otec režisér a dcera herečka – vztah pod tlakem, Bardem.",
+      "vlastniRecenze": "Sorogoyen umí napětí mezi lidmi jako málokdo a Bardem jako démonický otec je přesně ten typ herectví, který miluješ. Zajímavý pár s Citovou hodnotou – stejné téma, jiný temperament.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "30.11.2026",
+          "cas": "20:15",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/milovany"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "20:15",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/milovany"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "17:00",
+          "misto": "Přítomnost Boutique Cinema",
+          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/milovany"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "18:00",
+          "misto": "Kino MAT",
+          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8515_milovany"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "18:30",
+          "misto": "Edison Filmhub",
+          "odkaz": "https://edisonfilmhub.cz/filmy/milovany"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/milovany"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "20:50",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/141146"
+        },
+        {
+          "datum": "03.12.2026",
+          "cas": "18:15",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9958"
+        },
+        {
+          "datum": "05.12.2026",
+          "cas": "21:00",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9971"
+        },
+        {
+          "datum": "06.12.2026",
+          "cas": "17:00",
+          "misto": "Přítomnost Boutique Cinema",
+          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/milovany"
+        },
+        {
+          "datum": "06.12.2026",
+          "cas": "17:15",
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/54341"
+        },
+        {
+          "datum": "09.12.2026",
+          "cas": "16:00",
+          "misto": "Kino MAT",
+          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8515_milovany"
+        },
+        {
+          "datum": "21.12.2026",
+          "cas": "16:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/138132"
+        },
+        {
+          "datum": "30.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/milovany"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Hanebný pancharti",
+      "nazevOrig": "Inglourious Basterds",
+      "rezie": "Quentin Tarantino",
+      "zanr": "Válečný / Drama",
+      "popis": "Okupovaná Francie: židovská komanda „panchartů“ loví nacisty a mladá majitelka kina chystá vlastní pomstu. Tarantinova alternativní historie druhé světové války.",
+      "trailerUrl": "https://www.youtube.com/watch?v=KnrRy6kSFF0",
+      "hodnoceni": {
+        "imdb": 8.4,
+        "metacritic": 69,
+        "rottenTomatoes": null,
+        "vazenePrumer": 78.4,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 82,
+      "duvodSkore": "Tarantino (Pulp Fiction 100) – rukopis, napětí ve scénách, Waltz; ironický odstup tlumí vrchol.",
+      "vlastniRecenze": "Úvodní scéna na farmě a sklepní hospoda patří k nejnapínavějším scénám dekády. Waltz je hypnotický. Ironie je tu silná, ale rukopis a rytmus tě vezmou jako Pulp Fiction.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "22.12.2026",
           "cas": "20:30",
           "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/rasomon"
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/hanebny-pancharti"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Minotaur",
+      "nazevOrig": "Minotaure",
+      "rezie": "Andrey Zvyagintsev",
+      "zanr": "Drama / Thriller",
+      "popis": "Rusko 2022. Úspěšný podnikatel s politickými konexemi se ocitá pod tlakem mobilizace a válečné doby, zatímco jeho manželství tiše praská.",
+      "trailerUrl": "https://www.youtube.com/watch?v=hTHeFP0mcuk",
+      "hodnoceni": {
+        "imdb": 7.6,
+        "metacritic": 90,
+        "rottenTomatoes": null,
+        "vazenePrumer": 81.2,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 80,
+      "duvodSkore": "Zvjagincev – morální drama rodiny a moci, existenciální chlad Ruska; riziko chladné distance.",
+      "vlastniRecenze": "Zvjagincev (Leviatan, Nemilovaní) – chladné, přesné drama rodiny a moci. Morální tíha bez kázání, obraz jako z Hoppera. Kritici jásají; čekej spíš zamrazení než teplo.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "30.11.2026",
+          "cas": "16:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/141144"
+        },
+        {
+          "datum": "04.12.2026",
+          "cas": "21:00",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9964"
+        }
+      ]
+    },
+    {
+      "nazevCz": "V Bruggách",
+      "nazevOrig": "In Bruges",
+      "rezie": "Martin McDonagh",
+      "zanr": "Krimi / Drama / Komedie",
+      "popis": "Dva nájemní zabijáci se po nepovedené zakázce musí schovat ve středověkých Bruggách a čekat na pokyny šéfa.",
+      "trailerUrl": "https://www.youtube.com/watch?v=p-gG2qo_l_A",
+      "hodnoceni": {
+        "imdb": 7.9,
+        "metacritic": 67,
+        "rottenTomatoes": null,
+        "vazenePrumer": 74.5,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 84,
+      "duvodSkore": "Černá komedie s melancholickým lidským jádrem – vina, absurdita, Farrell a Gleeson; ironie, ale s duší.",
+      "vlastniRecenze": "Černá komedie, která tě rozesměje a pak trefí vinou a smutkem. Farrell a Gleeson jsou dokonalý pár. Ironie s duší – přesně ta výjimka, která ti sedí.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "28.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/v-bruggach"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Nit z přízraků",
+      "nazevOrig": "Phantom Thread",
+      "rezie": "Paul Thomas Anderson",
+      "zanr": "Drama / Romantický",
+      "popis": "Londýn 50. let: posedlý módní návrhář Reynolds Woodcock si do svého pečlivě řízeného světa pustí mladou servírku Almu, která odmítne být jen jeho múzou.",
+      "trailerUrl": "https://www.youtube.com/watch?v=xNsiQMeSvMk",
+      "hodnoceni": {
+        "imdb": 7.4,
+        "metacritic": 90,
+        "rottenTomatoes": null,
+        "vazenePrumer": 80.0,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 80,
+      "duvodSkore": "PTA (There Will Be Blood 94, Magnolia 90) – posedlý vztah, Day-Lewis; chladnější a komornější.",
+      "vlastniRecenze": "PTA a Day-Lewis – posedlost, kontrola a zvláštní, zvrácená láska. Chladnější než Magnolia, ale každý detail, kostým i hudba Jonnyho Greenwooda je radost pozorovat.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "11.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/nit-z-prizraku"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Divoký kůň Devítka",
+      "nazevOrig": "Wild Horse Nine",
+      "rezie": "Martin McDonagh",
+      "zanr": "Komedie / Drama / Thriller",
+      "popis": "Rok 1973, těsně před převratem v Chile: dva agenti CIA jsou vysláni na Velikonoční ostrov, kde mezi sochami moai čelí své minulosti i vzájemné nedůvěře.",
+      "trailerUrl": "https://www.youtube.com/watch?v=Haw_sznA5aQ",
+      "hodnoceni": {
+        "imdb": null,
+        "metacritic": null,
+        "rottenTomatoes": null,
+        "vazenePrumer": null,
+        "poznamkaHodnoceni": "OMDb pro ověřené IMDb ID zatím nevrací žádné hodnocení (novinka)."
+      },
+      "estetickeSkore": 80,
+      "duvodSkore": "McDonagh – černý humor s lidským jádrem (In Bruges), Rockwell a Malkovich.",
+      "vlastniRecenze": "McDonagh, Rockwell a Malkovich – černý humor s lidským jádrem jako V Bruggách, jen na konci světa. Ideální dvojice s In Bruges, které v Aeru taky hrají.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "30.11.2026",
+          "cas": "17:30",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/divoky-kun-devitka"
+        },
+        {
+          "datum": "30.11.2026",
+          "cas": "18:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/"
+        },
+        {
+          "datum": "30.11.2026",
+          "cas": "21:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9950"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "17:30",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/divoky-kun-devitka"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "20:45",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/141132"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/divoky-kun-devitka"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "16:40",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/141142"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "20:30",
+          "misto": "Kino MAT",
+          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8485_divoky-kun-devitka"
+        },
+        {
+          "datum": "03.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/divoky-kun-devitka"
+        },
+        {
+          "datum": "04.12.2026",
+          "cas": "16:00",
+          "misto": "Kino MAT",
+          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8485_divoky-kun-devitka"
+        },
+        {
+          "datum": "08.12.2026",
+          "cas": "14:00",
+          "misto": "Kino MAT",
+          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8485_divoky-kun-devitka"
+        },
+        {
+          "datum": "14.12.2026",
+          "cas": "16:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/138131"
+        },
+        {
+          "datum": "15.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/divoky-kun-devitka"
         }
       ]
     },
     {
       "nazevCz": "Mzda strachu",
-      "nazevOrig": "Le Salaire de la peur",
+      "nazevOrig": "Le salaire de la peur",
       "rezie": "Henri-Georges Clouzot",
-      "zanr": "Thriller / Dobrodružný / Drama",
-      "popis": "Čtyři zoufalci v zapadlém jihoamerickém městě přijmou sebevražednou práci: převézt náklaďáky plné nitroglycerinu přes horské cesty.",
+      "zanr": "Thriller / Dobrodružný",
+      "popis": "Čtyři zoufalci v jihoamerickém zapadákově převážejí náklaďáky plné nitroglycerinu po rozbitých horských cestách. Každý otřes může být poslední.",
       "trailerUrl": "https://www.youtube.com/watch?v=ZYDZ3vNa-MQ",
       "hodnoceni": {
         "imdb": 8.1,
         "metacritic": 85,
-        "rottenTomatoes": 100,
-        "vazenePrumer": 86.0,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0046268."
+        "rottenTomatoes": null,
+        "vazenePrumer": 82.5,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 90,
-      "duvodSkore": "Existenciální survival thriller s vyprahlou krajinou, morální ambivalencí a autentickým napětím – přesně „kvalitní vypláchnutí hlavy“ bez slátanin.",
-      "vlastniRecenze": "Jeden z nejnapínavějších filmů vůbec, a přitom žádná efektová podívaná. První hodina je pomalá studie bídy a marnosti, pak přijde cesta, kde každý výmol může být poslední. Clouzot dokonale buduje napětí a zároveň nemilosrdně ukazuje lidskou zbabělost i odvahu. Klasika, která sedí i na tvou lásku k drsné krajině.",
+      "estetickeSkore": 78,
+      "duvodSkore": "Napětí jako fyzický zážitek, vyprahlá krajina, klasika – před rokem 1960 sedí solidně, ne nahoře.",
+      "vlastniRecenze": "Napětí jako čistě fyzický zážitek, vyprahlá krajina a existenciální zoufalství. Klasika, která dodnes svírá žaludek – návštěva Lucerny jak má být.",
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [
@@ -118,508 +528,22 @@
       ]
     },
     {
-      "nazevCz": "Sedmá pečeť",
-      "nazevOrig": "Det sjunde inseglet",
-      "rezie": "Ingmar Bergman",
-      "zanr": "Drama / Fantasy",
-      "popis": "Rytíř se vrací z křížové výpravy do morem zpustošeného Švédska a se Smrtí hraje šachovou partii o odklad.",
-      "trailerUrl": "https://www.youtube.com/watch?v=vZucwtdSvJ8",
-      "hodnoceni": {
-        "imdb": 8.1,
-        "metacritic": 88,
-        "rottenTomatoes": 93,
-        "vazenePrumer": 85.5,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0050976."
-      },
-      "estetickeSkore": 90,
-      "duvodSkore": "Bergmanova existenciální meditace o smrti, víře a smyslu – přesně tvé téma, podané s ateistickou poctivostí a ikonickou vizualitou.",
-      "vlastniRecenze": "Film, který se stal symbolem evropského autorského kina, a přesto není suchý ani akademický. Pod alegorií je hodně humoru, lidské vřelosti a strachu z ticha nebes. Max von Sydow a Smrt na pláži patří k nejsilnějším obrazům filmové historie. Pro ateistu s otázkami o smyslu je to skoro rozhovor se sebou samým.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "23.11.2026",
-          "cas": "20:30",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/sedma-pecet"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Divoký kůň Devítka",
-      "nazevOrig": "Wild Horse Nine",
-      "rezie": "Martin McDonagh",
-      "zanr": "Komedie / Drama / Thriller / Krimi",
-      "popis": "Chile 1973, těsně před převratem: dva agenti CIA (John Malkovich a Sam Rockwell) jsou vysláni na Velikonoční ostrov, kde se jejich mise zamotá do lží, minulosti a nových spiknutí.",
-      "trailerUrl": "https://www.youtube.com/watch?v=Haw_sznA5aQ",
-      "hodnoceni": {
-        "imdb": null,
-        "metacritic": null,
-        "rottenTomatoes": null,
-        "vazenePrumer": null,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt15799564. OMDb zatím neuvádí žádné hodnocení (novinka)."
-      },
-      "estetickeSkore": 88,
-      "duvodSkore": "McDonagh umí spojit černý humor, morální ambivalenci a postavy na okraji. Špionážní zápletka a exotická krajina k tomu, sedí na tvou chuť po chytrém žánru.",
-      "vlastniRecenze": "McDonagh (Tři billboardy, Víly z Inisherinu) se vrací s politickým thrillerem o dvou unavených agentech na konci světa. Čekej ostré dialogy, absurdní humor, který se zničehonic zlomí v tragédii, a Malkovich s Rockwellem v pořádné herecké přestřelce. Veřejná hodnocení zatím chybí, ale režisérův rukopis je spolehlivý. Hraje se v mnoha kinech, takže snadno najdeš termín.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "08.11.2026",
-          "cas": "12:00",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/divoky-kun-devitka"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "15:10",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136028"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "21:00",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9754"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "19:30",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9754"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "20:30",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136028"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "17:00",
-          "misto": "Přítomnost Boutique Cinema",
-          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/divoky-kun-devitka"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "17:45",
-          "misto": "Komorní kino Evald",
-          "odkaz": "https://www.evald.cz/akce/47303"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "20:15",
-          "misto": "Dlabačov",
-          "odkaz": "https://dlabacov.cz/program/divoky-kun-devitka/"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "17:30",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/divoky-kun-devitka"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "18:15",
-          "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8485_divoky-kun-devitka"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "21:15",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136028"
-        },
-        {
-          "datum": "14.11.2026",
-          "cas": "19:00",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9754"
-        },
-        {
-          "datum": "15.11.2026",
-          "cas": "11:00",
-          "misto": "Přítomnost Boutique Cinema",
-          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/divoky-kun-devitka"
-        },
-        {
-          "datum": "15.11.2026",
-          "cas": "16:00",
-          "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8485_divoky-kun-devitka"
-        },
-        {
-          "datum": "17.11.2026",
-          "cas": "18:00",
-          "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8485_divoky-kun-devitka"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Duna: Část druhá",
-      "nazevOrig": "Dune: Part Two",
-      "rezie": "Denis Villeneuve",
-      "zanr": "Sci-fi / Akční / Dobrodružný / Drama",
-      "popis": "Paul Atreides se spojí s Fremeny a vydá se na cestu pomsty, při které musí volit mezi láskou a osudem, jehož strašlivou budoucnost předvídá.",
-      "trailerUrl": "https://www.youtube.com/watch?v=Way9Dexny3w",
-      "hodnoceni": {
-        "imdb": 8.4,
-        "metacritic": 79,
-        "rottenTomatoes": 92,
-        "vazenePrumer": 84.1,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt15239678."
-      },
-      "estetickeSkore": 90,
-      "duvodSkore": "Herbert (tvůj autor) + Villeneuve (tvůj režisér) + poušť (tvá krajina). Velkolepé, ale s autorskou integritou, žádný rutinní blockbuster.",
-      "vlastniRecenze": "Velkolepější a temnější pokračování, které z Paula dělá tragickou postavu, ne hrdinu. Villeneuve tu skutečně pracuje s pouští jako s místem, kde je člověk malý, a Zimmerova hudba to dotahuje. Herbertovo varování před mesiášstvím je zachované. V Kině Pilotů s exkluzivní ukázkou z Duny 3.",
-      "specialniProjekce": true,
-      "specialniPopis": "Kino Pilotů 5. 12.: projekce s exkluzivní ukázkou z Duny 3.",
-      "projekce": [
-        {
-          "datum": "05.12.2026",
-          "cas": "17:20",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136871"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Oběť",
-      "nazevOrig": "Offret",
-      "rezie": "Andrej Tarkovskij",
-      "zanr": "Drama",
-      "popis": "Stárnoucí intelektuál na odlehlém švédském ostrově slyší zprávy o začínající jaderné válce a nabídne Bohu oběť, která má svět zachránit.",
-      "trailerUrl": "https://www.youtube.com/watch?v=ODJb2-PLu7Y",
-      "hodnoceni": {
-        "imdb": 7.8,
-        "metacritic": 85,
-        "rottenTomatoes": 88,
-        "vazenePrumer": 82.1,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0091670."
-      },
-      "estetickeSkore": 90,
-      "duvodSkore": "Tarkovskij (Stalker je mezi tvými oblíbenými): ticho, dlouhé záběry, existenciální sázka, kamera Svena Nykvista. Čistá kontemplace.",
-      "vlastniRecenze": "Tarkovského poslední film, natočený ve Švédsku s Bergmanovým kameramanem. Pomalé, rituální tempo, které tě buď pohltí, nebo vyčerpá, ale závěrečný dlouhý záběr patří k nejsilnějším scénám evropského filmu. Je to film o víře natočený tak, že ho může prožít i ateista jako otázku po smyslu. Ideální pro večer v Aeru, kdy nikam nespěcháš.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "10.11.2026",
-          "cas": "20:15",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/obet"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Minotaur",
-      "nazevOrig": "Minotaure",
-      "rezie": "Andrej Zvjagincev",
-      "zanr": "Drama / Thriller / Krimi",
-      "popis": "Rusko 2022: úspěšný podnikatel s politickými konexemi čelí tlaku nové doby a když začne podezírat manželku z nevěry, udělá osudové rozhodnutí.",
-      "trailerUrl": "https://www.youtube.com/watch?v=hTHeFP0mcuk",
-      "hodnoceni": {
-        "imdb": 7.6,
-        "metacritic": 90,
-        "rottenTomatoes": null,
-        "vazenePrumer": 81.2,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt37118301. Chybí: Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 90,
-      "duvodSkore": "Zvjagincev = mistr chladných morálních dramat (Leviatan, Nemilovaní). Odcizení, vina a rozpad vztahů v přísné vizuální kompozici, plně tvůj profil.",
-      "vlastniRecenze": "Zvjagincev se po letech vrací s dramatem, které z osobní žárlivosti dělá zrcadlo celé společnosti. Čekej mrazivou přesnost, dlouhé statické záběry a herectví bez gest. Kritici ho vysoko hodnotí (Metascore 90). Nejlepší je jít bez znalosti děje a nechat ho působit.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "08.11.2026",
-          "cas": "14:45",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/minotaur"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "18:00",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9751"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "20:40",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/137392"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "15:40",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/137392"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "16:15",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/minotaur"
-        },
-        {
-          "datum": "13.11.2026",
-          "cas": "16:15",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/minotaur"
-        },
-        {
-          "datum": "14.11.2026",
-          "cas": "14:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/minotaur"
-        },
-        {
-          "datum": "15.11.2026",
-          "cas": "11:30",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/minotaur"
-        },
-        {
-          "datum": "16.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/minotaur"
-        },
-        {
-          "datum": "17.11.2026",
-          "cas": "16:15",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/minotaur"
-        },
-        {
-          "datum": "19.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/minotaur"
-        },
-        {
-          "datum": "30.11.2026",
-          "cas": "16:00",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/137392"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Ucho",
-      "nazevOrig": "Ucho",
-      "rezie": "Karel Kachyňa",
-      "zanr": "Drama / Psychologický / Thriller",
-      "popis": "Náměstek ministra se s manželkou vrací z večírku a zjistí, že jejich vila je pravděpodobně odposlouchávaná. Noc plná paranoie a hádek odhalí rozklad manželství i systému.",
-      "trailerUrl": "https://www.youtube.com/watch?v=N3r5mWnVxTU",
-      "hodnoceni": {
-        "imdb": 7.7,
-        "metacritic": null,
-        "rottenTomatoes": 100,
-        "vazenePrumer": 83.6,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0066498. Chybí: Metacritic; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 88,
-      "duvodSkore": "Komorní psychologické drama o strachu, manželství a moci. Silné herectví (Bohdalová, Brzobohatý), paranoidní atmosféra, pro psychoterapeuta pastva.",
-      "vlastniRecenze": "Jeden z nejlepších českých filmů, dvacet let zavřený v trezoru. Je to v podstatě manželské drama ve stylu Kdo se bojí Virginie Woolfové, kde třetím do party je stát, který poslouchá. Bohdalová tu hraje životní roli a napětí roste bez jediné akční scény. Na plátně v Bio Oku silný zážitek.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "13.11.2026",
-          "cas": "19:30",
-          "misto": "Bio Oko",
-          "odkaz": "https://www.biooko.net/filmy/katalog/ucho"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Milovaný",
-      "nazevOrig": "El ser querido",
-      "rezie": "Rodrigo Sorogoyen",
-      "zanr": "Drama",
-      "popis": "Slavný režisér se po letech vrací do Španělska natočit nový film a hlavní roli nabídne dceři, kterou třináct let neviděl. Natáčení je nutí postavit se jeden druhému.",
-      "trailerUrl": "https://www.youtube.com/watch?v=ApdPm1KWUcc",
-      "hodnoceni": {
-        "imdb": null,
-        "metacritic": null,
-        "rottenTomatoes": null,
-        "vazenePrumer": null,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt33451014. OMDb zatím neuvádí žádné hodnocení (novinka)."
-      },
-      "estetickeSkore": 86,
-      "duvodSkore": "Sorogoyen (Bestie) umí napětí a psychologickou přesnost; vztah otce a dcery, Javier Bardem. Silné téma vztahové traumatizace.",
-      "vlastniRecenze": "Sorogoyen patří k nejlepším současným evropským režisérům a tady míří do intimního prostoru mezi otcem a dcerou. Bardem jako charismatický a ničivý tvůrce je přesná volba. Čekej dlouhé, napjaté scény, kde se nic nestane, a přitom všechno. Veřejná hodnocení ještě nejsou, ale tohle je jasný tip.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "09.11.2026",
-          "cas": "20:30",
-          "misto": "Bio Oko",
-          "odkaz": "https://www.biooko.net/filmy/katalog/milovany"
-        },
-        {
-          "datum": "17.11.2026",
-          "cas": "20:00",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/milovany"
-        },
-        {
-          "datum": "26.11.2026",
-          "cas": "18:15",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136238"
-        },
-        {
-          "datum": "02.12.2026",
-          "cas": "18:30",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/milovany"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Fjord",
-      "nazevOrig": "Fjord",
-      "rezie": "Cristian Mungiu",
-      "zanr": "Drama",
-      "popis": "Rumunsko-norská rodina se usadí v odlehlé norské vesnici. Nečekané obvinění rozpoutá vyšetřování a soud, kde proti sobě stojí rodinné hodnoty a norská sociálka.",
-      "trailerUrl": "https://www.youtube.com/watch?v=2OHJMGyZn5E",
-      "hodnoceni": {
-        "imdb": 7.6,
-        "metacritic": 78,
-        "rottenTomatoes": null,
-        "vazenePrumer": 76.8,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt35410859. Chybí: Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 92,
-      "duvodSkore": "Mungiu = morální dilema bez jednoduchých odpovědí, autentičnost, dlouhé záběry. Fjordy, Reinsve a Sebastian Stan. Přesně tvé autorské drama.",
-      "vlastniRecenze": "Mungiu (4 měsíce, 3 týdny, 2 dny) točí filmy, po kterých se doma hádáš, kdo měl pravdu. Tady staví proti sobě rodičovskou lásku a systém ochrany dětí a nikomu to neusnadňuje. Renate Reinsve a Sebastian Stan hrají bez manipulace, krajina fjordů dodává chlad a odcizení. Silný kandidát na film podzimu.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "08.11.2026",
-          "cas": "20:15",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/fjord"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "20:45",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9753"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "20:15",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/137672"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/fjord"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "20:15",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/137672"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "20:30",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/fjord"
-        },
-        {
-          "datum": "13.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/fjord"
-        },
-        {
-          "datum": "15.11.2026",
-          "cas": "20:00",
-          "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8457_fjord"
-        },
-        {
-          "datum": "16.11.2026",
-          "cas": "16:00",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/137672"
-        },
-        {
-          "datum": "18.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/fjord"
-        },
-        {
-          "datum": "20.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/fjord"
-        },
-        {
-          "datum": "30.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/fjord"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Krátký film o lásce",
-      "nazevOrig": "Krótki film o miłości",
-      "rezie": "Krzysztof Kieślowski",
-      "zanr": "Drama / Romantický",
-      "popis": "Devatenáctiletý poštovní úředník každý večer dalekohledem pozoruje starší výtvarnici v protějším domě. Když se mu podaří vstoupit do jejího života, změní to oba.",
-      "trailerUrl": "https://www.youtube.com/watch?v=f_V3JKyDb1U",
-      "hodnoceni": {
-        "imdb": 8.1,
-        "metacritic": null,
-        "rottenTomatoes": 95,
-        "vazenePrumer": 85.0,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0095467. Chybí: Metacritic; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 86,
-      "duvodSkore": "Kieślowski: osamělost, voyeurismus, citová zranitelnost a morální ambivalence. Komorní, pravdivé, psychologicky přesné.",
-      "vlastniRecenze": "Rozšířená verze jednoho dílu Dekalogu a jedna z nejpravdivějších studií osamělosti a touhy. Kieślowski se dívá na obě postavy bez soudu a nechává tě vidět, jak se láska a kontrola prolínají. Krásné, smutné a v nejlepším smyslu evropské. Krátké, ale dlouho doznívá.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "24.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/kratky-film-o-lasce"
-        }
-      ]
-    },
-    {
       "nazevCz": "Po životě",
       "nazevOrig": "Wandafuru raifu",
-      "rezie": "Hirokazu Kore'eda",
-      "zanr": "Drama / Fantasy / Poetický",
-      "popis": "Zesnulí se ocitají v mezisvětě, kde si musí vybrat jedinou vzpomínku ze života; ta bude zfilmovaná a vezmou si ji s sebou na věčnost.",
+      "rezie": "Hirokazu Kore-eda",
+      "zanr": "Drama / Fantasy",
+      "popis": "Zemřelí dorazí do zvláštní mezistanice, kde mají týden na to, aby vybrali jedinou vzpomínku, kterou si odnesou do věčnosti. Úředníci ji pak pro ně natočí jako film.",
       "trailerUrl": "https://www.youtube.com/watch?v=f8K_YxtdzRo",
       "hodnoceni": {
         "imdb": 7.6,
         "metacritic": 91,
-        "rottenTomatoes": 88,
-        "vazenePrumer": 82.9,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0165078."
+        "rottenTomatoes": null,
+        "vazenePrumer": 81.6,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 87,
-      "duvodSkore": "Japonsko + paměť, smysl a co z života zůstane. Tichý, kontemplativní, dokumentárně autentický. Skvělé téma pro terapeuta.",
-      "vlastniRecenze": "Kore'eda tu postavil krásnou otázku a nechal ji odpovídat skutečné lidi, část „výpovědí“ je natočená s neherci. Výsledkem je laskavý, melancholický film o paměti a o tom, co pro nás znamená štěstí. Žádné efekty, jen kancelář v mezisvětě a lidé, kteří vzpomínají. Nečekaně dojemné.",
+      "estetickeSkore": 78,
+      "duvodSkore": "Tichá existenciální úvaha o paměti a smrti, lidská a dojemná bez tlačení.",
+      "vlastniRecenze": "Kore-eda v nejtišší a nejlaskavější podobě. Existenciální otázka bez kýče, s lidmi, kteří vyprávějí pravdivě. Odcházíš a přemýšlíš, kterou vzpomínku bys vybral ty.",
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [
@@ -632,112 +556,214 @@
       ]
     },
     {
-      "nazevCz": "Digger",
-      "nazevOrig": "Digger",
-      "rezie": "Alejandro G. Iñárritu",
-      "zanr": "Komedie / Drama",
-      "popis": "Nejmocnější muž světa (Tom Cruise) se snaží všechny přesvědčit, že právě on zachrání lidstvo, dřív než ho zničí katastrofa, kterou sám způsobil.",
-      "trailerUrl": "https://www.youtube.com/watch?v=qORTe1wW3Wg",
+      "nazevCz": "Cizinec",
+      "nazevOrig": "L'Étranger",
+      "rezie": "François Ozon",
+      "zanr": "Drama / Krimi",
+      "popis": "Alžír 30. let: Meursault nepláče na matčině pohřbu a o pár dní později zastřelí člověka. Před soudem se ale stane hlavním proviněním něco úplně jiného.",
+      "trailerUrl": "https://www.youtube.com/watch?v=n06tkkuAUfc",
       "hodnoceni": {
-        "imdb": null,
-        "metacritic": null,
+        "imdb": 7.1,
+        "metacritic": 82,
         "rottenTomatoes": null,
-        "vazenePrumer": null,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt31450459. OMDb zatím neuvádí žádné hodnocení (novinka)."
+        "vazenePrumer": 75.1,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 85,
-      "duvodSkore": "Iñárritu + Tom Cruise (tvůj herec) v satiře o moci a egu. Autorská integrita a velké téma, žádný rutinní mainstream.",
-      "vlastniRecenze": "Iñárritu (Birdman, Revenant) a Cruise v dravé satiře o pýše a moci, to je kombinace, která může být velká událost. Čekej výrazný styl, dlouhé záběry a Cruise mimo komfortní zónu. Hodnocení OMDb zatím chybí. Hraje se v řadě kin včetně Aera, Světozoru a Lucerny.",
+      "estetickeSkore": 82,
+      "duvodSkore": "Camus, odcizení a existenciální lhostejnost, černobílé Alžírsko a slunce – literární existencialismus jako tvůj Remarque/McCarthy.",
+      "vlastniRecenze": "Ozonova černobílá adaptace Camuse – odcizení, slunce a lhostejný vesmír. Existencialismus, jaký máš rád v literatuře, převedený s citem a stylem.",
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [
         {
-          "datum": "10.11.2026",
-          "cas": "10:00",
-          "misto": "Bio Oko",
-          "odkaz": "https://www.biooko.net/filmy/katalog/digger"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "14:00",
-          "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8435_digger"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/digger"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "20:00",
-          "misto": "Komorní kino Evald",
-          "odkaz": "https://www.evald.cz/akce/48915"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/digger"
-        },
-        {
-          "datum": "13.11.2026",
+          "datum": "30.11.2026",
           "cas": "15:00",
           "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/digger"
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/cizinec"
         },
         {
-          "datum": "16.11.2026",
-          "cas": "15:00",
+          "datum": "30.11.2026",
+          "cas": "17:30",
           "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/130829"
+          "odkaz": "https://kinopilotu.cz/"
+        },
+        {
+          "datum": "30.11.2026",
+          "cas": "17:45",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/cizinec"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "14:45",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/cizinec"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "15:20",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/141130"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "17:45",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/cizinec"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "18:00",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/cizinec"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "17:30",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/cizinec"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "17:40",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/141140"
+        },
+        {
+          "datum": "03.12.2026",
+          "cas": "21:00",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9959"
+        },
+        {
+          "datum": "17.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/cizinec"
+        },
+        {
+          "datum": "21.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/cizinec"
         }
       ]
     },
     {
-      "nazevCz": "Odyssea",
-      "nazevOrig": "The Odyssey",
-      "rezie": "Christopher Nolan",
-      "zanr": "Akční / Dobrodružný / Drama / Fantasy",
-      "popis": "Odysseus (Matt Damon) se po pádu Tróje snaží vrátit domů k Pénelopé a Télemachovi, ale rozhněvaní bohové mu cestu proměňují v bludiště zkoušek.",
-      "trailerUrl": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+      "nazevCz": "Pelíšky",
+      "nazevOrig": "Pelíšky",
+      "rezie": "Jan Hřebejk",
+      "zanr": "Komedie / Drama",
+      "popis": "Konec 60. let, jeden vinohradský dům, dvě rodiny – komunista a odbojář – a jejich děti, jejichž lásky a vzdory mají daleko k ideologii. Vánoce před srpnem 1968.",
+      "trailerUrl": "https://www.youtube.com/watch?v=CwQOncE8O6k",
       "hodnoceni": {
-        "imdb": 8.4,
-        "metacritic": 88,
+        "imdb": 8.1,
+        "metacritic": null,
         "rottenTomatoes": null,
-        "vazenePrumer": 85.5,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt33764258. Chybí: Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
+        "vazenePrumer": 81.0,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 84,
-      "duvodSkore": "Nolan na velkém mýtu: inteligentní mainstream s autorskou integritou, epická dobrodružná výprava. Výjimka z pravidla o blockbusterech.",
-      "vlastniRecenze": "Nolan přenáší Homéra do obřího formátu a podle prvních ohlasů se mu to daří (IMDb 8,4, Metascore 88). Čekej monumentální obraz, fyzické natáčení a odvahu v práci s časem a vyprávěním. Je to kvalitní vypláchnutí hlavy, ne slátanina. Stojí za to vidět ve velkém sále.",
+      "estetickeSkore": 78,
+      "duvodSkore": "Nostalgie a rodina pod tlakem, živé herectví – tvoje kotva nostalgie mládí.",
+      "vlastniRecenze": "Nostalgie, kterou umíš vychutnat, a rodina pod tlakem s humorem i smutkem. Kodet a Donutil v životních rolích, na velkém plátně v Aeru o to líp.",
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [
         {
-          "datum": "09.11.2026",
-          "cas": "15:00",
-          "misto": "Komorní kino Evald",
-          "odkaz": "https://www.evald.cz/akce/41779"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "13:00",
-          "misto": "Bio Oko",
-          "odkaz": "https://www.biooko.net/filmy/katalog/odyssea"
-        },
-        {
-          "datum": "18.11.2026",
-          "cas": "14:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/odyssea"
-        },
-        {
-          "datum": "19.11.2026",
-          "cas": "13:30",
+          "datum": "10.12.2026",
+          "cas": "20:30",
           "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/odyssea"
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/pelisky"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Duna: Část druhá",
+      "nazevOrig": "Dune: Part Two",
+      "rezie": "Denis Villeneuve",
+      "zanr": "Sci-Fi / Drama",
+      "popis": "Paul Atreides se spojí s fremeny a Chani, zatímco v něm roste vize svaté války. Pomsta a osud se střetávají v poušti Arrakisu.",
+      "trailerUrl": "https://www.youtube.com/watch?v=Way9Dexny3w",
+      "hodnoceni": {
+        "imdb": 8.4,
+        "metacritic": 79,
+        "rottenTomatoes": null,
+        "vazenePrumer": 82.1,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 76,
+      "duvodSkore": "Poušť a imerzivní obraz a zvuk; Duna = tvoje kotva 75, mechanismus spíš než duše.",
+      "vlastniRecenze": "Obraz a zvuk, které pohltí – poušť, jakou miluješ. Duny držíš kolem 75 a tohle je nejlepší díl. Kino Pilotů ji dává jako maraton s exkluzivní ukázkou z Duny 3.",
+      "specialniProjekce": true,
+      "specialniPopis": "Kino Pilotů 5. 12.: projekce s exkluzivní ukázkou z Duny: Části třetí.",
+      "projekce": [
+        {
+          "datum": "05.12.2026",
+          "cas": "17:20",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136871"
+        },
+        {
+          "datum": "09.12.2026",
+          "cas": "19:30",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/akce/53868"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Papírový tygr",
+      "nazevOrig": "Paper Tiger",
+      "rezie": "James Gray",
+      "zanr": "Krimi / Drama / Thriller",
+      "popis": "New York 80. let: spořádaná rodina inženýra Irwina se nechá vtáhnout do šedé zóny rychlého zbohatnutí a nebezpečných známostí.",
+      "trailerUrl": "https://www.youtube.com/watch?v=MLwTyQOhBkw",
+      "hodnoceni": {
+        "imdb": 7.0,
+        "metacritic": 79,
+        "rottenTomatoes": null,
+        "vazenePrumer": 73.4,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 80,
+      "duvodSkore": "James Gray – kriminálka s postavami a rodinou, Adam Driver; klasický newyorský noir s vnitřkem.",
+      "vlastniRecenze": "James Gray dělá krimi s rodinou a morálkou v srdci, v duchu starých newyorských filmů. Adam Driver, Miles Teller a Scarlett Johansson; silné dobové detaily a hutná atmosféra.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "29.12.2026",
+          "cas": "18:00",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/papirovy-tygr"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Chyť mě, když to dokážeš",
+      "nazevOrig": "Catch Me If You Can",
+      "rezie": "Steven Spielberg",
+      "zanr": "Krimi / Drama",
+      "popis": "Šedesátá léta: mladý podvodník Frank Abagnale se vydává za pilota, lékaře i právníka, zatímco ho neúnavně stíhá agent FBI.",
+      "trailerUrl": "https://www.youtube.com/watch?v=71rDQ7z4eFg",
+      "hodnoceni": {
+        "imdb": 8.1,
+        "metacritic": 75,
+        "rottenTomatoes": null,
+        "vazenePrumer": 78.8,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 76,
+      "duvodSkore": "Hravý, šarmantní, se smutným jádrem otce a syna; solidní mainstream.",
+      "vlastniRecenze": "Spielberg v lehké formě – šarm, styl 60. let, DiCaprio a Hanks. Pod hravostí je smutek kluka, kterému se rozpadla rodina. Příjemný večer v MATu.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "01.12.2026",
+          "cas": "20:00",
+          "misto": "Kino MAT",
+          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=170_chyt-me-kdyz-to-dokazes"
         }
       ]
     },
@@ -745,439 +771,507 @@
       "nazevCz": "Duna",
       "nazevOrig": "Dune",
       "rezie": "Denis Villeneuve",
-      "zanr": "Sci-fi / Akční / Dobrodružný / Drama",
-      "popis": "Mladý Paul Atreides přichází s rodem na pouštní planetu Arrakis, jediný zdroj vzácného koření, a stává se obětí velkého spiknutí.",
-      "trailerUrl": "https://www.youtube.com/watch?v=n9xhJrPXop4",
+      "zanr": "Sci-Fi / Drama",
+      "popis": "Mladý Paul Atreides přijíždí s rodinou na pouštní planetu Arrakis, jediný zdroj nejcennější látky ve vesmíru. Zrada na sebe nenechá dlouho čekat.",
+      "trailerUrl": "https://www.youtube.com/watch?v=8g18jFHCLXk",
       "hodnoceni": {
         "imdb": 8.0,
         "metacritic": 74,
-        "rottenTomatoes": 83,
-        "vazenePrumer": 78.8,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt1160419."
+        "rottenTomatoes": null,
+        "vazenePrumer": 77.8,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 88,
-      "duvodSkore": "Herbert + Villeneuve + poušť. Vizuálně monumentální, kontemplativní sci-fi s autorskou vizí.",
-      "vlastniRecenze": "První díl Villeneuvovy Duny je spíš atmosférická předehra než akce, a to je jeho síla: měřítko, ticho a architektura obrazu. Herbertův svět je podaný s respektem, ne jako komiks. Kino Pilotů ho promítá s exkluzivní ukázkou z Duny 3, ideální na opakování před finále.",
+      "estetickeSkore": 75,
+      "duvodSkore": "Tvoje kotva 75 – vizuální imerze pouště, ale chladná.",
+      "vlastniRecenze": "Tvoje kotva 75 – imerzivní poušť, Zimmerova hudba a monumentální obraz. Na velkém plátně v rámci maratonu před Duna 3 to dává smysl.",
       "specialniProjekce": true,
-      "specialniPopis": "Kino Pilotů 5. 12.: projekce s exkluzivní ukázkou z Duny 3.",
+      "specialniPopis": "Kino Pilotů 5. 12.: projekce s exkluzivní ukázkou z Duny: Části třetí.",
       "projekce": [
         {
           "datum": "05.12.2026",
           "cas": "14:00",
           "misto": "Kino Pilotů",
           "odkaz": "https://kinopilotu.cz/detail/136872"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Blízká setkání třetího druhu",
-      "nazevOrig": "Close Encounters of the Third Kind",
-      "rezie": "Steven Spielberg",
-      "zanr": "Sci-fi / Drama",
-      "popis": "Obyčejný elektrikář spatří na noční obloze záhadná světla a postupně propadá posedlosti, která ho dovede k setkání s mimozemskou civilizací.",
-      "trailerUrl": "https://www.youtube.com/watch?v=dSpQ3G08k48",
-      "hodnoceni": {
-        "imdb": 7.6,
-        "metacritic": 90,
-        "rottenTomatoes": 91,
-        "vazenePrumer": 83.2,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0075860."
-      },
-      "estetickeSkore": 85,
-      "duvodSkore": "Sci-fi 70. let o posedlosti a touze po něčem větším. Autorský Spielberg předtím, než se stal továrnou. Tajemství existence a obrazová poezie.",
-      "vlastniRecenze": "Spielbergův nejosobnější film ze 70. let, spíš o posedlosti a rozpadu rodiny než o mimozemšťanech. Richard Dreyfuss hraje muže, kterého vize vytrhne z normálního života, a film se tomu nebojí dát temnou stránku. Finále je čistý filmový zázrak bez cynismu. Kino MAT ho promítá jako klasiku.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "17.11.2026",
-          "cas": "20:15",
-          "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=5233_blizka-setkani-tretiho-druhu"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Čelisti",
-      "nazevOrig": "Jaws",
-      "rezie": "Steven Spielberg",
-      "zanr": "Dobrodružný / Thriller",
-      "popis": "Do přímořského letoviska Amity připlouvá obří bílý žralok; šerif, ichtyolog a starý lovec vyplouvají na moře, aby ho zastavili.",
-      "trailerUrl": "https://www.youtube.com/watch?v=U1fu_sA7XhE",
-      "hodnoceni": {
-        "imdb": 8.1,
-        "metacritic": 87,
-        "rottenTomatoes": 97,
-        "vazenePrumer": 86.0,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0073195."
-      },
-      "estetickeSkore": 82,
-      "duvodSkore": "Napínavý žánrový film s autorským rukopisem a skvělými postavami. Ne laciný horor, ale vzor napětí, poctivé vypláchnutí hlavy.",
-      "vlastniRecenze": "Matka všech letních blockbusterů a zároveň lekce, jak budovat napětí tím, co nevidíme. Druhá polovina na lodi je skvělá trojice charakterů, Quintův monolog patří k ikonickým. Na plátně v MATu pořád funguje. Žánrovka, která si zaslouží výjimku.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "10.11.2026",
-          "cas": "20:00",
-          "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=4655_celisti"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Cizinec",
-      "nazevOrig": "L'Étranger",
-      "rezie": "François Ozon",
-      "zanr": "Drama / Krimi",
-      "popis": "Meursault na pohřbu matky nepláče, druhý den jde do kina a o pár dní později zabije člověka. Společnost ho ale soudí hlavně za něco jiného.",
-      "trailerUrl": "https://www.youtube.com/watch?v=n06tkkuAUfc",
-      "hodnoceni": {
-        "imdb": 7.1,
-        "metacritic": 82,
-        "rottenTomatoes": null,
-        "vazenePrumer": 75.1,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt36243564. Chybí: Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 88,
-      "duvodSkore": "Camusova existenciální klasika, odcizení a absurdita ve vyprahlém alžírském slunci. Černobílý obraz, Ozon. Silný průnik s tvým literárním profilem.",
-      "vlastniRecenze": "Ozon natočil Camusova Cizince v černobílé a výsledek působí chladně a fascinujícím způsobem. Benjamin Voisin hraje Meursaulta jako člověka bez masky, což je znepokojivější než jakákoli psychologizace. Alžírské slunce je tu skoro postava. Pro milovníka existenciální literatury povinnost.",
-      "specialniProjekce": true,
-      "specialniPopis": "Uvádí se v rámci Festivalu francouzského filmu (19.–25. 11. 2026) – Edison Filmhub, Lucerna, Světozor.",
-      "projekce": [
-        {
-          "datum": "19.11.2026",
-          "cas": "20:15",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/cizinec"
         },
         {
-          "datum": "22.11.2026",
-          "cas": "18:15",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/cizinec"
-        },
-        {
-          "datum": "23.11.2026",
-          "cas": "18:00",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/cizinec"
-        },
-        {
-          "datum": "23.11.2026",
-          "cas": "20:30",
-          "misto": "Bio Oko",
-          "odkaz": "https://www.biooko.net/filmy/katalog/cizinec"
-        },
-        {
-          "datum": "23.11.2026",
-          "cas": "20:30",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/cizinec"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Uvidíš všechno",
-      "nazevOrig": "You Can See Everything",
-      "rezie": "Nathan Fielder, Lance Oppenheim",
-      "zanr": "Dokumentární",
-      "popis": "Elizabeth Holmes, zakladatelka zkrachovalého Theranosu, pozve satirika Nathana Fieldera, aby natočil jejích posledních 34 dní před nástupem do vězení.",
-      "trailerUrl": "https://www.youtube.com/watch?v=HvW_N5p1q44",
-      "hodnoceni": {
-        "imdb": 7.9,
-        "metacritic": 98,
-        "rottenTomatoes": null,
-        "vazenePrumer": 86.1,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt45368240. Chybí: Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 80,
-      "duvodSkore": "Psychologický portrét sebeklamu a narcismu; Fielder je mistr nepohodlného zkoumání pravdy. Pro terapeuta mimořádně zajímavé.",
-      "vlastniRecenze": "Fielder a Oppenheim dělají z dokumentu psychologický experiment: co se stane, když člověk, který lhal celému světu, dostane neomezený prostor vyprávět svou verzi? Kritici jsou nadšení (Metascore 98). Čekej trapné, mrazivé i nečekaně lidské momenty. Hraje se skoro všude.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "08.11.2026",
-          "cas": "11:15",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136023"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "14:30",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "16:30",
-          "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8482_uvidis-vsechno"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "16:40",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136023"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "19:00",
-          "misto": "Přítomnost Boutique Cinema",
-          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "20:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "20:0020:30",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136023"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "14:45",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "15:30",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/uvidis-vsechno"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "17:00",
-          "misto": "Bio Oko",
-          "odkaz": "https://www.biooko.net/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "17:00",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "19:00",
-          "misto": "Přítomnost Boutique Cinema",
-          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "09.11.2026",
+          "datum": "07.12.2026",
           "cas": "19:30",
           "misto": "Modřanský biograf",
-          "odkaz": "https://www.modranskybiograf.cz/akce/51313"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "19:45",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "20:00",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136023"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "14:45",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "17:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "20:15",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "14:30",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "14:45",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136023"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "20:00",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "13.11.2026",
-          "cas": "20:30",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9762"
-        },
-        {
-          "datum": "14.11.2026",
-          "cas": "20:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/uvidis-vsechno"
-        },
-        {
-          "datum": "14.11.2026",
-          "cas": "21:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/uvidis-vsechno"
-        },
-        {
-          "datum": "15.11.2026",
-          "cas": "20:30",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/uvidis-vsechno"
-        },
-        {
-          "datum": "16.11.2026",
-          "cas": "18:30",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/uvidis-vsechno"
-        },
-        {
-          "datum": "18.11.2026",
-          "cas": "19:30",
-          "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8482_uvidis-vsechno"
+          "odkaz": "https://www.modranskybiograf.cz/akce/53867"
         }
       ]
     },
     {
-      "nazevCz": "Cléo od pěti do sedmi",
-      "nazevOrig": "Cléo de 5 à 7",
-      "rezie": "Agnès Varda",
-      "zanr": "Drama",
-      "popis": "Dvě hodiny v reálném čase ze života pařížské šansoniérky, která čeká na výsledky vyšetření a bojí se, že má rakovinu.",
-      "trailerUrl": "https://www.youtube.com/watch?v=o9xeQQSmwTw",
+      "nazevCz": "Robert Richardson: Bílý ďábel",
+      "nazevOrig": "Robert Richardson: The White Devil",
+      "rezie": "Jana Hojdová",
+      "zanr": "Dokumentární",
+      "popis": "Absolventka FAMU napíše e-mail legendárnímu kameramanovi Robertu Richardsonovi (Četa, Casino, Kill Bill) – a on odpoví. Vzniká portrét tvůrce i studentky.",
+      "trailerUrl": "https://www.youtube.com/watch?v=PAyExyUSefU",
       "hodnoceni": {
-        "imdb": 7.8,
-        "metacritic": 87,
-        "rottenTomatoes": 93,
-        "vazenePrumer": 83.7,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0055852."
+        "imdb": 8.2,
+        "metacritic": null,
+        "rottenTomatoes": null,
+        "vazenePrumer": 82.0,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 80,
-      "duvodSkore": "Existenciální úzkost, samota a Paříž 60. let v poetické nové vlně. Psychologicky jemné, vizuálně krásné.",
-      "vlastniRecenze": "Varda vypráví skoro v reálném čase, jak se strach ze smrti mění v nový způsob dívání se na svět. Paříž je zachycená s dokumentární svěžestí a hlavní postava postupně odkládá masku. Krátké, lehké na pohled, ale hluboké. Součást Festivalu francouzského filmu.",
+      "estetickeSkore": 72,
+      "duvodSkore": "Portrét kameramana Platoonu, Casina a Kill Billa – posedlý tvůrce obrazu.",
+      "vlastniRecenze": "Portrét posedlého tvůrce obrazu, který stojí za několika tvými srdcovkami. V Aeru jako double feature s Casinem – ideální kombinace.",
       "specialniProjekce": true,
-      "specialniPopis": "Uvádí se v rámci Festivalu francouzského filmu (19.–25. 11. 2026) – Edison Filmhub, Lucerna, Světozor.",
+      "specialniPopis": "Kino Aero 6. 12.: Robert Richardson double feature s Casinem.",
       "projekce": [
         {
-          "datum": "19.11.2026",
-          "cas": "17:30",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/cleo-od-peti-do-sedmi"
+          "datum": "04.12.2026",
+          "cas": "20:30",
+          "misto": "Kino MAT",
+          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8521_robert-richardson-bily-dabel"
         },
         {
-          "datum": "22.11.2026",
-          "cas": "13:45",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/cleo-od-peti-do-sedmi"
+          "datum": "06.12.2026",
+          "cas": "16:15",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9975"
         },
         {
-          "datum": "23.11.2026",
-          "cas": "19:45",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/cleo-od-peti-do-sedmi"
+          "datum": "06.12.2026",
+          "cas": "17:15",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/robert-richardson-bily-dabel"
+        },
+        {
+          "datum": "07.12.2026",
+          "cas": "17:15",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9977"
+        },
+        {
+          "datum": "22.12.2026",
+          "cas": "18:00",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/robert-richardson-bily-dabel"
         }
       ]
     },
     {
-      "nazevCz": "Obřad",
-      "nazevOrig": "La Cérémonie",
-      "rezie": "Claude Chabrol",
-      "zanr": "Drama / Thriller / Psychologický / Krimi",
-      "popis": "Buržoazní rodina najme tichou hospodyni Sophii, která skrývá negramotnost; přátelství se zvědavou pošťačkou vede ke katastrofě.",
-      "trailerUrl": "https://www.youtube.com/watch?v=2yTdbrL6MvM",
+      "nazevCz": "Rašómon",
+      "nazevOrig": "Rashômon",
+      "rezie": "Akira Kurosawa",
+      "zanr": "Drama / Krimi",
+      "popis": "Japonsko 12. století: vražda samuraje a znásilnění jeho ženy převyprávěné čtyřmi svědky, z nichž každý mluví jinou pravdu.",
+      "trailerUrl": "https://www.youtube.com/watch?v=xCZ9TguVOIA",
+      "hodnoceni": {
+        "imdb": 8.1,
+        "metacritic": 98,
+        "rottenTomatoes": null,
+        "vazenePrumer": 87.4,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 68,
+      "duvodSkore": "Tvé hodnocení Rashomonu je 68 – klasika, kterou respektuješ.",
+      "vlastniRecenze": "Respekt bez nadšení – tak jsi to sám ohodnotil. Na plátně Aera ale vynikne Mifuneho fyzická divokost a světlo lesa.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "30.11.2026",
+          "cas": "20:30",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/rasomon"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Poeta",
+      "nazevOrig": "Un poeta",
+      "rezie": "Simón Mesa Soto",
+      "zanr": "Drama / Komedie",
+      "popis": "Oscar je neúspěšný básník a profesionální ztroskotanec, který bydlí s matkou a potácí se Medellínem. Mentorování mladé studentky mu dá šanci vzít život do vlastních rukou – pokud to zase nepokazí.",
+      "trailerUrl": "https://www.youtube.com/watch?v=Ia4PVP0qtO4",
+      "hodnoceni": {
+        "imdb": 7.8,
+        "metacritic": 85,
+        "rottenTomatoes": null,
+        "vazenePrumer": 80.6,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 72,
+      "duvodSkore": "Ztracený básník-loser, tichý tragikomický humor s lidským jádrem; cena v Cannes.",
+      "vlastniRecenze": "Tragikomedie loosera s lidským jádrem a tichým humorem, žádná ironická póza. Cena poroty Un Certain Regard. Promítá se na festivalu kolumbijského filmu v Kině Pilotů.",
+      "specialniProjekce": true,
+      "specialniPopis": "Kino Pilotů 10. 12.: VI. Festival kolumbijského filmu v Praze.",
+      "projekce": [
+        {
+          "datum": "10.12.2026",
+          "cas": "18:30",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/141629"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Tichá přítelkyně",
+      "nazevOrig": "Stille Freundin",
+      "rezie": "Ildikó Enyedi",
+      "zanr": "Drama",
+      "popis": "Prastarý jinan v univerzitní botanické zahradě je tichým svědkem tří osudů ve třech epochách – včetně neurovědce, který v roce 2020 zkoumá, jestli rostliny vnímají.",
+      "trailerUrl": "https://www.youtube.com/watch?v=72SfEyxoZrA",
+      "hodnoceni": {
+        "imdb": 7.3,
+        "metacritic": 90,
+        "rottenTomatoes": null,
+        "vazenePrumer": 79.4,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 72,
+      "duvodSkore": "Enyedi, stromy a vědomí, Tony Leung – témata vědomí ti sedí, poeticko-pomalá forma je riziko.",
+      "vlastniRecenze": "Enyedi (Tělo a duše) a otázka vědomí rostlin – téma přímo pro tebe. Tony Leung je kouzelný. Forma je pomalá a poetická, což u tebe může jít oběma směry.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "09.12.2026",
+          "cas": "20:15",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/ticha-pritelkyne"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Dva prokurátoři",
+      "nazevOrig": "Two Prosecutors",
+      "rezie": "Sergei Loznitsa",
+      "zanr": "Drama / Historický",
+      "popis": "Rok 1937: mladý idealistický prokurátor dostane dopis od falešně odsouzeného vězně a rozhodne se pátrat po pravdě uvnitř stalinské mašinerie.",
+      "trailerUrl": "https://www.youtube.com/watch?v=slLpoM7_GnM",
+      "hodnoceni": {
+        "imdb": 7.1,
+        "metacritic": 85,
+        "rottenTomatoes": null,
+        "vazenePrumer": 76.2,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 74,
+      "duvodSkore": "Kafkovská vzpoura jedince proti stalinistickému systému, suchá a nemanipulativní.",
+      "vlastniRecenze": "Loznica točí kafkovsky suše a přesně – jedinec proti systému bez melodramatu. Silné, mrazivé, s klidnou kamerou. Kritika ho miluje.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "02.12.2026",
+          "cas": "20:15",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/dva-prokuratori"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Ztracené město Z",
+      "nazevOrig": "The Lost City of Z",
+      "rezie": "James Gray",
+      "zanr": "Dobrodružný / Drama",
+      "popis": "Britský důstojník Percy Fawcett se na počátku 20. století opakovaně vydává do amazonské džungle hledat ztracenou civilizaci.",
+      "trailerUrl": "https://www.youtube.com/watch?v=yqGDNvX1F4g",
+      "hodnoceni": {
+        "imdb": 6.6,
+        "metacritic": 78,
+        "rottenTomatoes": 87,
+        "vazenePrumer": 73.8,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 75,
+      "duvodSkore": "Posedlost, džungle, Apocalypse-Now pocit cesty do neznáma; pomalejší akademičtější tón.",
+      "vlastniRecenze": "Posedlost a cesta do neznáma s nádechem Apocalypse Now, jen pomalejší a klasičtější. James Gray v Aeru jako doplněk k jeho novince Papírový tygr.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "29.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/ztracene-mesto-z"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Nejosamělejší muž ve městě",
+      "nazevOrig": "Wiener Blues - The Loneliest Man in Town",
+      "rezie": "Tizza Covi, Rainer Frimmel",
+      "zanr": "Drama / Dokumentární / Hudební",
+      "popis": "Vídeňský bluesman Al Cook žije jako poslední nájemník v domě určeném k demolici, mezi vzpomínkami a vinyly. Svět venku se točí bez něj.",
+      "trailerUrl": "https://www.youtube.com/watch?v=SxEZOFNg5no",
       "hodnoceni": {
         "imdb": 7.5,
         "metacritic": null,
-        "rottenTomatoes": 94,
-        "vazenePrumer": 80.4,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0112769. Chybí: Metacritic; váhy přepočteny na dostupné zdroje."
+        "rottenTomatoes": null,
+        "vazenePrumer": 75.0,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 82,
-      "duvodSkore": "Chabrolova chladná psychologická studie třídní zášti a stydu. Huppert a Bonnaire, přesná režie bez melodramatu.",
-      "vlastniRecenze": "Pozdní Chabrol v plné síle: klidné tempo, ironický odstup a pod povrchem zášť, která pomalu vře. Isabelle Huppert a Sandrine Bonnaire tvoří jeden z nejděsivějších párů francouzského filmu. Pro psychoterapeuta fascinující studie stydu a projekce. Součást chabrolovské linie na Festivalu francouzského filmu.",
-      "specialniProjekce": true,
-      "specialniPopis": "Uvádí se v rámci Festivalu francouzského filmu (19.–25. 11. 2026) – Edison Filmhub, Lucerna, Světozor.",
+      "estetickeSkore": 74,
+      "duvodSkore": "Osamělý vídeňský bluesman – portrét posedlého člověka, blues, tichá melancholie.",
+      "vlastniRecenze": "Blues, samota a tichá melancholie – portrét posedlého člověka na pomezí dokumentu a fikce. Malý film, který ti může sednout víc, než se zdá.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
       "projekce": [
         {
-          "datum": "19.11.2026",
-          "cas": "18:15",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/obrad"
-        },
-        {
-          "datum": "21.11.2026",
-          "cas": "19:30",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/obrad"
-        },
-        {
-          "datum": "23.11.2026",
-          "cas": "18:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/obrad-1995"
+          "datum": "02.12.2026",
+          "cas": "17:00",
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/52850"
         }
       ]
     },
     {
-      "nazevCz": "Bestie musí zemřít",
-      "nazevOrig": "Que la bête meure",
-      "rezie": "Claude Chabrol",
-      "zanr": "Drama / Krimi / Thriller",
-      "popis": "Otec, jehož malého syna srazil a nechal ležet neznámý řidič, se rozhodne viníka vypátrat a zabít.",
-      "trailerUrl": "https://www.youtube.com/watch?v=0vJ0aN5BZUk",
+      "nazevCz": "Já, Rocky",
+      "nazevOrig": "I Play Rocky",
+      "rezie": "Peter Farrelly",
+      "zanr": "Drama / Životopisný",
+      "popis": "Mladý Sylvester Stallone napíše během pár dní scénář o boxerovi z Filadelfie a odmítá ho prodat, dokud ho sám nebude smět hrát.",
+      "trailerUrl": "https://www.youtube.com/watch?v=V_g_Ut0jO-0",
       "hodnoceni": {
-        "imdb": 7.6,
+        "imdb": null,
         "metacritic": null,
-        "rottenTomatoes": 100,
-        "vazenePrumer": 82.9,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0064861. Chybí: Metacritic; váhy přepočteny na dostupné zdroje."
+        "rottenTomatoes": null,
+        "vazenePrumer": null,
+        "poznamkaHodnoceni": "OMDb pro ověřené IMDb ID zatím nevrací žádné hodnocení (novinka)."
       },
-      "estetickeSkore": 80,
-      "duvodSkore": "Morální thriller o pomstě a vině s psychologickou hloubkou. Chabrol bez klišé.",
-      "vlastniRecenze": "Jeden z nejlepších Chabrolů: začíná jako příběh pomsty a mění se ve studii viny, kde se těžko určuje, kdo je ta bestie. Žádná akce, jen napětí mezi lidmi a vynikající Jean Yanne jako odpudivý patriarcha. Chladné, chytré a morálně nejednoznačné. Festival francouzského filmu.",
-      "specialniProjekce": true,
-      "specialniPopis": "Uvádí se v rámci Festivalu francouzského filmu (19.–25. 11. 2026) – Edison Filmhub, Lucerna, Světozor.",
+      "estetickeSkore": 74,
+      "duvodSkore": "Příběh outsidera, který prosadí svůj film – vzpoura jedince proti systému, nostalgie 70. let.",
+      "vlastniRecenze": "Příběh outsidera, který se nevzdá – vzpoura jedince proti hollywoodskému systému a 70. léta. Farrelly umí lidskou teplotu; ČSFD hodnocení je vysoko.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
       "projekce": [
         {
-          "datum": "20.11.2026",
-          "cas": "18:15",
+          "datum": "30.11.2026",
+          "cas": "20:45",
           "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/bestie-musi-zemrit"
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/ja-rocky"
         },
         {
-          "datum": "24.11.2026",
-          "cas": "18:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/bestie-musi-zemrit"
+          "datum": "01.12.2026",
+          "cas": "20:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/"
         },
         {
-          "datum": "25.11.2026",
-          "cas": "19:45",
+          "datum": "01.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/ja-rocky"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "14:45",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/ja-rocky"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "17:00",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9954"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "17:30",
           "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/bestie-musi-zemrit"
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/ja-rocky"
+        },
+        {
+          "datum": "05.12.2026",
+          "cas": "14:15",
+          "misto": "Přítomnost Boutique Cinema",
+          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/ja-rocky"
+        },
+        {
+          "datum": "05.12.2026",
+          "cas": "15:00",
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/52851"
+        },
+        {
+          "datum": "05.12.2026",
+          "cas": "17:45",
+          "misto": "Kino MAT",
+          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8500_ja-rocky"
+        },
+        {
+          "datum": "05.12.2026",
+          "cas": "20:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/"
+        },
+        {
+          "datum": "22.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/ja-rocky"
+        },
+        {
+          "datum": "28.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/ja-rocky"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Duna: Část třetí",
+      "nazevOrig": "Dune: Part Three",
+      "rezie": "Denis Villeneuve",
+      "zanr": "Sci-Fi / Drama",
+      "popis": "Závěr ságy: Paul Muad'Dib čelí důsledkům své moci a svaté války, kterou rozpoutal. Podle románu Spasitel Duny.",
+      "trailerUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+      "hodnoceni": {
+        "imdb": null,
+        "metacritic": null,
+        "rottenTomatoes": null,
+        "vazenePrumer": null,
+        "poznamkaHodnoceni": "OMDb pro ověřené IMDb ID zatím nevrací žádné hodnocení (novinka)."
+      },
+      "estetickeSkore": 74,
+      "duvodSkore": "Pokračování ságy podle Herberta (tvůj autor); vizuálně silné, ale Duny držíš kolem 75.",
+      "vlastniRecenze": "Herbert je tvůj autor a Spasitel Duny je jeho nejtemnější kniha. Vizuálně jistě monumentální; tvoje Duny se drží kolem 75, takže spíš jistota než zjevení. Předpremiéry v Pilotech.",
+      "specialniProjekce": true,
+      "specialniPopis": "Kino Pilotů: předpremiérové projekce 16. 12.",
+      "projekce": [
+        {
+          "datum": "15.12.2026",
+          "cas": "00:01",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/"
+        },
+        {
+          "datum": "16.12.2026",
+          "cas": "18:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136307"
+        },
+        {
+          "datum": "16.12.2026",
+          "cas": "18:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/akce/49178"
+        },
+        {
+          "datum": "16.12.2026",
+          "cas": "18:30",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136308"
+        },
+        {
+          "datum": "16.12.2026",
+          "cas": "20:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/duna-cast-treti"
+        },
+        {
+          "datum": "16.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/duna-cast-treti"
+        },
+        {
+          "datum": "17.12.2026",
+          "cas": "17:40",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136188"
+        },
+        {
+          "datum": "17.12.2026",
+          "cas": "20:00",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/duna-cast-treti"
+        },
+        {
+          "datum": "17.12.2026",
+          "cas": "20:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/akce/49178"
+        },
+        {
+          "datum": "17.12.2026",
+          "cas": "20:30",
+          "misto": "Bio Oko",
+          "odkaz": "https://www.biooko.net/filmy/katalog/duna-cast-treti"
+        },
+        {
+          "datum": "17.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136189"
+        },
+        {
+          "datum": "18.12.2026",
+          "cas": "17:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/akce/49178"
+        },
+        {
+          "datum": "18.12.2026",
+          "cas": "18:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136190"
+        },
+        {
+          "datum": "18.12.2026",
+          "cas": "20:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/duna-cast-treti"
+        },
+        {
+          "datum": "18.12.2026",
+          "cas": "20:50",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136191"
+        },
+        {
+          "datum": "19.12.2026",
+          "cas": "18:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136192"
+        },
+        {
+          "datum": "19.12.2026",
+          "cas": "20:50",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136193"
+        },
+        {
+          "datum": "20.12.2026",
+          "cas": "17:40",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136194"
+        },
+        {
+          "datum": "20.12.2026",
+          "cas": "20:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/akce/49178"
+        },
+        {
+          "datum": "20.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/136195"
+        },
+        {
+          "datum": "21.12.2026",
+          "cas": "17:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/akce/49178"
+        },
+        {
+          "datum": "22.12.2026",
+          "cas": "20:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/akce/49178"
+        },
+        {
+          "datum": "23.12.2026",
+          "cas": "17:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/akce/49178"
         }
       ]
     },
@@ -1186,21 +1280,45 @@
       "nazevOrig": "Behemoth!",
       "rezie": "Tony Gilroy",
       "zanr": "Drama / Hudební",
-      "popis": "Nadaný violoncellista (Pedro Pascal) se po dvaceti letech na cestách vrací domů do Los Angeles, kde ho hudba zavede na cestu, která mu změní život.",
+      "popis": "Nadaný violoncellista Alex se po dvaceti letech na cestách vrací domů do Los Angeles. Hudba ho zavede na cestu, která mu změní život.",
       "trailerUrl": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
       "hodnoceni": {
         "imdb": null,
         "metacritic": null,
         "rottenTomatoes": null,
         "vazenePrumer": null,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt36415529. OMDb zatím neuvádí žádné hodnocení (novinka)."
+        "poznamkaHodnoceni": "OMDb pro ověřené IMDb ID zatím nevrací žádné hodnocení (novinka)."
       },
-      "estetickeSkore": 80,
-      "duvodSkore": "Gilroy (Michael Clayton, Andor) umí inteligentní dospělé drama; hudebník, návrat domů, identita. Hudba je tvoje, smyčce zvlášť.",
-      "vlastniRecenze": "Tony Gilroy je jeden z nejchytřejších scenáristů v Hollywoodu a tady točí intimnější, hudební drama. Pedro Pascal jako violoncellista na rozcestí slibuje melancholii a vnitřní konflikt. Hodnocení zatím nejsou, takže sázka do neznáma, ale s dobrým rodokmenem. Hraje Aero a Bio Oko.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
+      "estetickeSkore": 74,
+      "duvodSkore": "Gilroy (Andor, Michael Clayton) – hudební drama s Pascalem; inteligentní scénář.",
+      "vlastniRecenze": "Tony Gilroy (Andor) a Pedro Pascal v hudebním dramatu – chytrý scenárista a herec s vnitřkem. Hodnocení zatím chybí, ale potenciál je vysoký. V Aeru jako double feature s Whiplash.",
+      "specialniProjekce": true,
+      "specialniPopis": "Kino Aero 3. 12.: double feature „Žít hudbou“ s Whiplash; v Kině Pilotů premiéra 3. 12.",
       "projekce": [
+        {
+          "datum": "02.12.2026",
+          "cas": "19:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9305"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "19:30",
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/47304"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "20:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/behemot"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "20:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/"
+        },
         {
           "datum": "02.12.2026",
           "cas": "20:15",
@@ -1212,608 +1330,106 @@
           "cas": "20:15",
           "misto": "Kino Aero",
           "odkaz": "https://www.kinoaero.cz/filmy/katalog/behemot"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Minority Report",
-      "nazevOrig": "Minority Report",
-      "rezie": "Steven Spielberg",
-      "zanr": "Sci-fi / Akční / Thriller / Mysteriózní",
-      "popis": "Rok 2054: policie trestá vrahy dřív, než zločin spáchají. Šéf jednotky PreKrim (Tom Cruise) je ale sám označen za budoucího vraha.",
-      "trailerUrl": "https://www.youtube.com/watch?v=lG7DGMgfOb8",
-      "hodnoceni": {
-        "imdb": 7.6,
-        "metacritic": 80,
-        "rottenTomatoes": 89,
-        "vazenePrumer": 79.8,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0181689."
-      },
-      "estetickeSkore": 80,
-      "duvodSkore": "Svobodná vůle vs. determinismus v inteligentním akčním sci-fi s Cruisem. Dickovská předloha, výborná vizuální stylizace.",
-      "vlastniRecenze": "Spielberg v nejtemnější a nejchytřejší akční poloze. Pod honičkami je solidní filozofická otázka, jestli můžeme být souzeni za to, co bychom udělali. Cruise je v ideální formě a vybledlý, studený obraz Janusze Kamińského stárne skvěle. Kino MAT.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
+        },
         {
-          "datum": "14.11.2026",
+          "datum": "02.12.2026",
+          "cas": "20:30",
+          "misto": "Přítomnost Boutique Cinema",
+          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/behemot"
+        },
+        {
+          "datum": "03.12.2026",
+          "cas": "18:00",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/behemot"
+        },
+        {
+          "datum": "03.12.2026",
           "cas": "20:00",
-          "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=137_minority-report"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Nevěrná žena",
-      "nazevOrig": "La Femme infidèle",
-      "rezie": "Claude Chabrol",
-      "zanr": "Drama / Thriller",
-      "popis": "Spořádané manželství se otřese, když manžel zjistí, že žena má milence. Konfrontace s ním skončí jinak, než plánoval.",
-      "trailerUrl": "https://www.youtube.com/watch?v=XsEUmDrGjUE",
-      "hodnoceni": {
-        "imdb": 7.4,
-        "metacritic": null,
-        "rottenTomatoes": 88,
-        "vazenePrumer": 78.0,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0064323. Chybí: Metacritic; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 80,
-      "duvodSkore": "Chabrolova komorní studie žárlivosti a potlačených emocí. Psychologicky přesná, chladně elegantní.",
-      "vlastniRecenze": "Chabrol tu rozkládá buržoazní manželství s chirurgickou přesností. Nejzajímavější není zločin, ale to, co se mezi manželi děje potom: mlčení, tušení a zvláštní nová intimita. Michel Bouquet je brilantní. Inspirovalo Lyneovu Nevěrnou, originál je mnohem jemnější.",
-      "specialniProjekce": true,
-      "specialniPopis": "Uvádí se v rámci Festivalu francouzského filmu (19.–25. 11. 2026) – Edison Filmhub, Lucerna, Světozor.",
-      "projekce": [
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/47304"
+        },
         {
-          "datum": "19.11.2026",
+          "datum": "03.12.2026",
           "cas": "20:30",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/neverna-zena"
-        },
-        {
-          "datum": "21.11.2026",
-          "cas": "17:15",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/neverna-zena"
-        },
-        {
-          "datum": "25.11.2026",
-          "cas": "18:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/neverna-zena"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Lékořicová Pizza",
-      "nazevOrig": "Licorice Pizza",
-      "rezie": "Paul Thomas Anderson",
-      "zanr": "Drama / Komedie / Romantický",
-      "popis": "San Fernando Valley 1973: patnáctiletý podnikavec Gary a o deset let starší Alana spolu prožívají zvláštní přátelství a lásku plnou bláznivých podniků.",
-      "trailerUrl": "https://www.youtube.com/watch?v=ofnXPwUPENo",
-      "hodnoceni": {
-        "imdb": 7.1,
-        "metacritic": 90,
-        "rottenTomatoes": 90,
-        "vazenePrumer": 80.5,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt11271038."
-      },
-      "estetickeSkore": 78,
-      "duvodSkore": "PTA (There Will Be Blood mezi tvými oblíbenými) + atmosféra 70. let, hudba té doby, autentičnost. Lehčí, ale autorský.",
-      "vlastniRecenze": "Nejlaskavější film Paula Thomase Andersona, nostalgická jízda sedmdesátkami bez velkého příběhu. Alana Haim a Cooper Hoffman působí úžasně neuhlazeně, žádní „vymazlení“ herci. Soundtrack je přesně tvoje doba. Zábavné, nepravidelné a hřejivé.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "11.11.2026",
-          "cas": "20:30",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/lekoricova-pizza"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Ztracené iluze",
-      "nazevOrig": "Illusions perdues",
-      "rezie": "Xavier Giannoli",
-      "zanr": "Drama / Historický / Romantický",
-      "popis": "Mladý venkovský básník Lucien přichází do Paříže 19. století a objevuje svět novin, kde se prodává všechno: sláva, názory i duše.",
-      "trailerUrl": "https://www.youtube.com/watch?v=umiWu_sjRhg",
-      "hodnoceni": {
-        "imdb": 7.4,
-        "metacritic": 81,
-        "rottenTomatoes": 93,
-        "vazenePrumer": 79.9,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt10505316."
-      },
-      "estetickeSkore": 78,
-      "duvodSkore": "Balzac o ambicích, korupci a ztrátě ideálů; výpravné, ale chytré a ironické, s přesahem do dnešních médií.",
-      "vlastniRecenze": "Giannoli z Balzaca udělal svižnou, ironickou fresku o zrodu fake news a mediální korupce. Výprava je bohatá, ale nikdy neslouží jen sama sobě. Benjamin Voisin a Vincent Lacoste jsou výborní. Překvapivě aktuální.",
-      "specialniProjekce": true,
-      "specialniPopis": "Projekce v Lucerně/Světozoru v termínu Festivalu francouzského filmu (19.–25. 11. 2026).",
-      "projekce": [
-        {
-          "datum": "20.11.2026",
-          "cas": "20:30",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/ztracene-iluze"
-        },
-        {
-          "datum": "22.11.2026",
-          "cas": "16:45",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/ztracene-iluze"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Skřivánci na niti",
-      "nazevOrig": "Skřivánci na niti",
-      "rezie": "Jiří Menzel",
-      "zanr": "Komedie / Podobenství",
-      "popis": "Na šrotišti kladenských oceláren se v 50. letech na převýchově setkávají „buržoazní živly“ a vězeňkyně; mezi nimi vzniká láska a solidarita.",
-      "trailerUrl": "https://www.youtube.com/watch?v=lR7zPKEhDU4",
-      "hodnoceni": {
-        "imdb": 7.3,
-        "metacritic": null,
-        "rottenTomatoes": null,
-        "vazenePrumer": 73.0,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0064994. Chybí: Metacritic, Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 80,
-      "duvodSkore": "Hrabal + Menzel: melancholický humor, lidskost, poetika. Česká klasika z trezoru, Zlatý medvěd.",
-      "vlastniRecenze": "Menzel s Hrabalem tu z absurdity režimu dělají jemnou poezii. Postavy jsou směšné i dojemné, humor je laskavý a pod ním je ostrá kritika. Václav Neckář a Jitka Zelenohorská mají okouzlující milostnou linku. Bio Oko je pro to ideální místo.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "13.11.2026",
-          "cas": "16:00",
-          "misto": "Bio Oko",
-          "odkaz": "https://www.biooko.net/filmy/katalog/skrivanci-na-niti"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Příběh o princezně Kaguje",
-      "nazevOrig": "Kaguya-hime no monogatari",
-      "rezie": "Isao Takahata",
-      "zanr": "Animovaný / Fantasy / Drama",
-      "popis": "Sběrač bambusu najde v zářícím stonku drobnou dívku. Vyroste z ní krásná princezna, kterou otcovy ambice vytrhnou ze svobodného dětství.",
-      "trailerUrl": "https://www.youtube.com/watch?v=PZK2y9NAaNo",
-      "hodnoceni": {
-        "imdb": 8.0,
-        "metacritic": 89,
-        "rottenTomatoes": 100,
-        "vazenePrumer": 86.7,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt2576852."
-      },
-      "estetickeSkore": 70,
-      "duvodSkore": "Není to dětský animák, ale melancholická meditace o svobodě a pomíjivosti; ručně kreslená akvarelová krása.",
-      "vlastniRecenze": "Takahatův poslední film vypadá jako oživená tušová kresba a je to jedna z nejkrásnějších animací vůbec. Pod pohádkou je smutný příběh o tom, jak nás očekávání druhých odvádějí od vlastního života. Pomalé, ale silně dojemné. Výjimka z pravidla o animácích.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "12.11.2026",
-          "cas": "17:45",
-          "misto": "Bio Oko",
-          "odkaz": "https://www.biooko.net/filmy/katalog/pribeh-o-princezne-kaguje"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Případ 137",
-      "nazevOrig": "Dossier 137",
-      "rezie": "Dominik Moll",
-      "zanr": "Krimi / Drama",
-      "popis": "Vyšetřovatelka policejní inspekce řeší případ mladíka zraněného při demonstraci. Osobní spojení s obětí z rutinního spisu udělá morální zkoušku.",
-      "trailerUrl": "https://www.youtube.com/watch?v=Ll17lAq0MWY",
-      "hodnoceni": {
-        "imdb": 7.2,
-        "metacritic": 73,
-        "rottenTomatoes": 95,
-        "vazenePrumer": 76.9,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt34794183."
-      },
-      "estetickeSkore": 76,
-      "duvodSkore": "Realistický procedurální krimi film s morálním konfliktem uvnitř instituce; Moll (Noc 12.) umí střídmé napětí.",
-      "vlastniRecenze": "Dominik Moll navazuje na skvělou La Nuit du 12 dalším střídmým vyšetřovacím dramatem. Léa Drucker hraje policistku, která má vyšetřovat vlastní kolegy, a film s ní pečlivě rozplétá loajalitu, pravdu a systém. Žádné honičky, napětí vzniká z dokumentů a výslechů.",
-      "specialniProjekce": true,
-      "specialniPopis": "Projekce v Lucerně/Světozoru v termínu Festivalu francouzského filmu (19.–25. 11. 2026).",
-      "projekce": [
-        {
-          "datum": "23.11.2026",
-          "cas": "17:30",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/pripad-137"
-        },
-        {
-          "datum": "25.11.2026",
-          "cas": "20:15",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/pripad-137"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Krásný Serge",
-      "nazevOrig": "Le Beau Serge",
-      "rezie": "Claude Chabrol",
-      "zanr": "Drama",
-      "popis": "Mladý François se po letech vrací do rodné vesnice a najde přítele Serge jako alkoholika v nešťastném manželství. Rozhodne se mu pomoci.",
-      "trailerUrl": "https://www.youtube.com/watch?v=Vh20qo9SG5g",
-      "hodnoceni": {
-        "imdb": 7.1,
-        "metacritic": null,
-        "rottenTomatoes": 100,
-        "vazenePrumer": 79.3,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0051404. Chybí: Metacritic; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 74,
-      "duvodSkore": "Debut Chabrola a jeden z prvních filmů nové vlny; venkovská melancholie, alkoholismus, vina a spása.",
-      "vlastniRecenze": "Chabrolův debut je překvapivě vážný a melancholický, žádná ironie pozdějších filmů. Venkov v zimě, alkohol, nenaplněné životy a hrdina se spasitelským komplexem, který by tě jako terapeuta zaujal. Historicky důležité a pořád živé. Festival francouzského filmu.",
-      "specialniProjekce": true,
-      "specialniPopis": "Uvádí se v rámci Festivalu francouzského filmu (19.–25. 11. 2026) – Edison Filmhub, Lucerna, Světozor.",
-      "projekce": [
-        {
-          "datum": "20.11.2026",
-          "cas": "20:45",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/krasny-serge"
-        },
-        {
-          "datum": "21.11.2026",
-          "cas": "15:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/krasny-serge"
-        },
-        {
-          "datum": "23.11.2026",
-          "cas": "20:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/krasny-serge"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Pina",
-      "nazevOrig": "Pina",
-      "rezie": "Wim Wenders",
-      "zanr": "Dokumentární / Taneční",
-      "popis": "Wendersova pocta choreografce Pině Bausch: tanečníci jejího souboru přenášejí její kusy do ulic a krajiny Wuppertalu.",
-      "trailerUrl": "https://www.youtube.com/watch?v=F-cV74Mq7KU",
-      "hodnoceni": {
-        "imdb": 7.6,
-        "metacritic": 83,
-        "rottenTomatoes": 95,
-        "vazenePrumer": 81.9,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt1440266."
-      },
-      "estetickeSkore": 72,
-      "duvodSkore": "Wenders, vizuální poezie, tělo jako nositel emocí. Esteticky silné, i když tanec není tvoje hlavní parketa.",
-      "vlastniRecenze": "Wenders nenatočil klasický dokument, ale taneční film, ve kterém vzpomínky na Pinu Bausch vyjadřují tanečníci pohybem. Choreografie v průmyslové krajině a v zavěšené dráze jsou obrazově úchvatné. Silný emocionální zážitek i pro netanečníky.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "09.11.2026",
-          "cas": "17:15",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9756"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "14:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/pina"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Omámení a zmatení",
-      "nazevOrig": "Dazed and Confused",
-      "rezie": "Richard Linklater",
-      "zanr": "Komedie",
-      "popis": "Texas 1976, poslední školní den: parta středoškoláků jezdí autem, kouří trávu a slaví do rána, mazáci šikanují nováčky.",
-      "trailerUrl": "https://www.youtube.com/watch?v=3aQuvPlcB-8",
-      "hodnoceni": {
-        "imdb": 7.6,
-        "metacritic": 82,
-        "rottenTomatoes": 94,
-        "vazenePrumer": 81.4,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0106677."
-      },
-      "estetickeSkore": 72,
-      "duvodSkore": "70. léta, rockový soundtrack (Aerosmith, Foghat, War...), autentická atmosféra. Není to generická komedie, spíš nálada doby.",
-      "vlastniRecenze": "Linklater točí film skoro bez příběhu, jen jednu noc v roce 1976, a přesto je to přesnější portrét dospívání než většina dramat. Soundtrack je jukebox tvé oblíbené doby. Mladý McConaughey, nenucený humor a nostalgie bez kýče. Ideální vypláchnutí hlavy v Aeru.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "11.11.2026",
-          "cas": "18:00",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/omameni-a-zmateni"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Mžitky",
-      "nazevOrig": "Powidoki",
-      "rezie": "Andrzej Wajda",
-      "zanr": "Životopisný / Drama / Historický",
-      "popis": "Polsko po roce 1945: avantgardní malíř Władysław Strzemiński odmítne sloužit socialistickému realismu a režim ho systematicky ničí.",
-      "trailerUrl": "https://www.youtube.com/watch?v=AielZKxSuB8",
-      "hodnoceni": {
-        "imdb": 7.0,
-        "metacritic": 75,
-        "rottenTomatoes": 86,
-        "vazenePrumer": 74.7,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt5186236."
-      },
-      "estetickeSkore": 76,
-      "duvodSkore": "Poslední Wajdův film: umělec proti totalitě, autenticita, vnitřní integrita a cena za ni. Vizuálně promyšlené.",
-      "vlastniRecenze": "Wajdův poslední film je střídmý a hořký portrét umělce, kterého systém krok za krokem zbavuje práce, uznání i chleba. Bogusław Linda hraje Strzemińského s tvrdohlavou důstojností. Promítá se v rámci Polish Film Festivalu v Kampusu Hybernská, takže to bude spíš komorní událost.",
-      "specialniProjekce": true,
-      "specialniPopis": "Polish Film Festival Prague 2026 v Kampusu Hybernská (14. 11.), ke 100. výročí narození Andrzeje Wajdy.",
-      "projekce": [
-        {
-          "datum": "14.11.2026",
-          "cas": "18:30",
-          "misto": "Kampus Hybernská",
-          "odkaz": "https://www.kampushybernska.cz/program/mzitky-powidoki-polish-film-festival"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Opuštěný",
-      "nazevOrig": "L'Abandon",
-      "rezie": "Vincent Garenq",
-      "zanr": "Drama",
-      "popis": "Rekonstrukce posledních jedenácti dnů učitele Samuela Patyho, jehož hodina o svobodě slova spustila lavinu dezinformací a nenávisti.",
-      "trailerUrl": "https://www.youtube.com/watch?v=gTAUdBL_K00",
-      "hodnoceni": {
-        "imdb": 7.6,
-        "metacritic": null,
-        "rottenTomatoes": null,
-        "vazenePrumer": 76.0,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt40435390. Chybí: Metacritic, Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 74,
-      "duvodSkore": "Autentické společenské drama o svobodě slova a selhání instituce; realismus, morální vážnost.",
-      "vlastniRecenze": "Garenq točí věcně, skoro dokumentárně, a právě to je na filmu nejděsivější: vidíš, jak se drobné lži a selhání sčítají v tragédii. Žádné vydírání emocemi. Těžké, důležité téma. Festival francouzského filmu.",
-      "specialniProjekce": true,
-      "specialniPopis": "Uvádí se v rámci Festivalu francouzského filmu (19.–25. 11. 2026) – Edison Filmhub, Lucerna, Světozor.",
-      "projekce": [
-        {
-          "datum": "20.11.2026",
-          "cas": "17:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/opusteny"
-        },
-        {
-          "datum": "23.11.2026",
-          "cas": "17:45",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/opusteny"
-        },
-        {
-          "datum": "24.11.2026",
-          "cas": "17:30",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/opusteny"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Naza",
-      "nazevOrig": "Naza",
-      "rezie": "Yuval Abraham, Rachel Szor",
-      "zanr": "Dokumentární / Válečný",
-      "popis": "Dokument složený z nočních rozhovorů na střechách Tel Avivu odhaluje mechanismy, jimiž izraelská armáda předem počítá s civilními oběťmi v Gaze.",
-      "trailerUrl": "https://www.youtube.com/watch?v=YIBRLEEaueo",
-      "hodnoceni": {
-        "imdb": 7.9,
-        "metacritic": 94,
-        "rottenTomatoes": 100,
-        "vazenePrumer": 87.7,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt44766123."
-      },
-      "estetickeSkore": 66,
-      "duvodSkore": "Silný, kriticky vysoce hodnocený dokument o morální odpovědnosti; tvrdé téma, ne estetický zážitek.",
-      "vlastniRecenze": "Od tvůrců oscarového dokumentu No Other Land. Klidná, skoro minimalistická forma, která nechává mluvit lidi zevnitř systému, a o to silněji to působí. Kritika je jednoznačná (Metascore 94). Není to film pro odpočinek, ale pro přemýšlení o vině a poslušnosti.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "08.11.2026",
-          "cas": "12:15",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/naza"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "13:30",
           "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136029"
+          "odkaz": "https://kinopilotu.cz/detail/142148"
         },
         {
-          "datum": "09.11.2026",
-          "cas": "17:45",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/naza"
-        },
-        {
-          "datum": "09.11.2026",
-          "cas": "18:20",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136029"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "18:00",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/naza"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "18:15",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/naza"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "20:30",
-          "misto": "Bio Oko",
-          "odkaz": "https://www.biooko.net/filmy/katalog/naza"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "20:30",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/naza"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Wolfram",
-      "nazevOrig": "Wolfram",
-      "rezie": "Warwick Thornton",
-      "zanr": "Dobrodružný / Drama / Western",
-      "popis": "Austrálie 1932: aboriginští sourozenci dřou ve wolframových dolech. Když bratra unesou psanci, vydává se sestra po jejich stopách přes poušť.",
-      "trailerUrl": "https://www.youtube.com/watch?v=dqniKejSCaI",
-      "hodnoceni": {
-        "imdb": null,
-        "metacritic": null,
-        "rottenTomatoes": null,
-        "vazenePrumer": null,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt36826227. OMDb zatím neuvádí žádné hodnocení (novinka)."
-      },
-      "estetickeSkore": 74,
-      "duvodSkore": "Western v poušti, survival, drsná krajina a kolonialismus. Thornton (Sweet Country) má silný vizuální rukopis.",
-      "vlastniRecenze": "Thorntonův volný návrat ke světu Sweet Country: drsný, pomalý western v rudé australské poušti. Krajina je tu hlavní postava a přesně tvoje vyprahlost. Uvádí se v rámci Aussie & Kiwi Film Festu v Edisonu, takže je to jedna z mála příležitostí vidět ho v kině.",
-      "specialniProjekce": true,
-      "specialniPopis": "Aussie & Kiwi Film Fest v Edison Filmhubu – jediná projekce 9. 11.",
-      "projekce": [
-        {
-          "datum": "09.11.2026",
+          "datum": "04.12.2026",
           "cas": "19:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/wolfram"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Napořád",
-      "nazevOrig": "Everytime",
-      "rezie": "Sandra Wollner",
-      "zanr": "Drama",
-      "popis": "Matka, mladší sestra a bývalý přítel zesnulé dívky se rok po její smrti společně vydávají na Tenerife, kde se vyjevují vina, odpuštění i tajemství.",
-      "trailerUrl": "https://www.youtube.com/watch?v=B4FsfG-TzEw",
-      "hodnoceni": {
-        "imdb": 6.3,
-        "metacritic": 82,
-        "rottenTomatoes": null,
-        "vazenePrumer": 70.1,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt41592057. Chybí: Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 78,
-      "duvodSkore": "Smutek, vina a odpuštění v kontemplativním tempu; odehrává se na Tenerife, tvé oblíbené krajině. Autorská evropská citlivost.",
-      "vlastniRecenze": "Sandra Wollner (The Trouble with Being Born) natočila tichý, smyslový film o truchlení, který se neopírá o velké scény, ale o atmosféru a pohledy. Vulkanická krajina Tenerife tu funguje jako vnější obraz vnitřní prázdnoty. Hodnocení diváků jsou rozpačitá, kritika vlídnější (Metascore 82). Pro tebe kvůli tématu i místu zajímavé.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
-        {
-          "datum": "10.11.2026",
-          "cas": "16:30",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/naporad"
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/142149"
         },
-        {
-          "datum": "24.11.2026",
-          "cas": "10:00",
-          "misto": "Bio Oko",
-          "odkaz": "https://www.biooko.net/filmy/katalog/naporad"
-        },
-        {
-          "datum": "24.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/naporad"
-        },
-        {
-          "datum": "01.12.2026",
-          "cas": "15:00",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/naporad"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Blázni do zbraní",
-      "nazevOrig": "Gun Crazy",
-      "rezie": "Joseph H. Lewis",
-      "zanr": "Krimi / Drama / Film-Noir",
-      "popis": "Mladík posedlý zbraněmi se zamiluje do střelkyně z cirkusu a spolu se dají na dráhu lupičů, z níž není cesty zpět.",
-      "trailerUrl": "https://www.youtube.com/watch?v=5xrML7tzWYU",
-      "hodnoceni": {
-        "imdb": 7.6,
-        "metacritic": 74,
-        "rottenTomatoes": 91,
-        "vazenePrumer": 78.4,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0042530."
-      },
-      "estetickeSkore": 70,
-      "duvodSkore": "Klasický film noir s psychologií posedlosti a destruktivní lásky; dynamická režie, legendární záběr bankovní loupeže.",
-      "vlastniRecenze": "Kultovní béčkový noir, který inspiroval Bonnie a Clyda i Godarda. Peggy Cummins je jedna z nejnebezpečnějších femme fatale a slavná loupež natočená z jednoho záběru na zadním sedadle je pořád ohromující. Krátké, intenzivní a stylové.",
-      "specialniProjekce": false,
-      "specialniPopis": null,
-      "projekce": [
         {
           "datum": "05.12.2026",
+          "cas": "20:15",
+          "misto": "Kino MAT",
+          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8523_behemot"
+        },
+        {
+          "datum": "05.12.2026",
+          "cas": "20:45",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/142150"
+        },
+        {
+          "datum": "06.12.2026",
           "cas": "18:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/blazni-do-zbrani"
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/142152"
+        },
+        {
+          "datum": "07.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/142153"
+        },
+        {
+          "datum": "08.12.2026",
+          "cas": "18:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/142154"
+        },
+        {
+          "datum": "09.12.2026",
+          "cas": "17:15",
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/47304"
+        },
+        {
+          "datum": "09.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/142155"
         }
       ]
     },
     {
-      "nazevCz": "De Gaulle 2: Svoboda",
-      "nazevOrig": "La Bataille de Gaulle : J'écris ton nom",
-      "rezie": "Antonin Baudry",
-      "zanr": "Drama / Životopisný / Válečný / Historický",
-      "popis": "Druhá část dvoudílného eposu o tom, jak málo známý generál z londýnského exilu přesvědčoval svět, že boj za svobodnou Francii neskončil.",
-      "trailerUrl": "https://www.youtube.com/watch?v=uVl0ux9ZxpU",
+      "nazevCz": "Taxi Teherán",
+      "nazevOrig": "Taxi",
+      "rezie": "Jafar Panahi",
+      "zanr": "Drama",
+      "popis": "Režisér Džafar Panahí, kterému režim zakázal točit, jezdí po Teheránu jako taxikář a kamera na palubní desce zachycuje jeho pasažéry.",
+      "trailerUrl": "https://www.youtube.com/watch?v=cIRPcMYm-wE",
       "hodnoceni": {
-        "imdb": 8.0,
-        "metacritic": null,
+        "imdb": 7.3,
+        "metacritic": 91,
         "rottenTomatoes": null,
-        "vazenePrumer": 80.0,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt35856133. Chybí: Metacritic, Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
+        "vazenePrumer": 79.7,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 68,
-      "duvodSkore": "Historický životopis s velkou výpravou, válečné drama o odvaze a tvrdohlavosti; spíš klasický formát.",
-      "vlastniRecenze": "Pokračování velkého historického projektu, který podle diváků na IMDb funguje (8,0). Čekej poctivě řemeslný, výpravný film o vůli a politice, ne experiment. V Kině Pilotů běží jako předpremiéra a ve Festivalu francouzského filmu. Dobré, pokud tě baví druhá světová.",
-      "specialniProjekce": true,
-      "specialniPopis": "Projekce v Lucerně/Světozoru v termínu Festivalu francouzského filmu (19.–25. 11. 2026). Kino Pilotů: předpremiéra.",
+      "estetickeSkore": 70,
+      "duvodSkore": "Lidský a hravý odpor proti systému, ale skromná forma.",
+      "vlastniRecenze": "Lidská a hravá vzpoura proti systému, skromná forma, velké srdce. Krátký, chytrý film na odpoledne v Edisonu.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
       "projekce": [
         {
-          "datum": "21.11.2026",
-          "cas": "20:30",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/de-gaulle-2-svoboda"
-        },
-        {
-          "datum": "24.11.2026",
-          "cas": "17:40",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136316"
-        },
-        {
-          "datum": "25.11.2026",
-          "cas": "18:00",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/136316"
+          "datum": "16.12.2026",
+          "cas": "19:00",
+          "misto": "Edison Filmhub",
+          "odkaz": "https://edisonfilmhub.cz/filmy/taxi-teheran"
         }
       ]
     },
@@ -1822,18 +1438,18 @@
       "nazevOrig": "Fremont",
       "rezie": "Babak Jalali",
       "zanr": "Drama / Komedie",
-      "popis": "Afghánská bývalá tlumočnice amerických vojsk pracuje v továrně na sušenky štěstí v Kalifornii a jednoho dne do jedné z nich vloží vlastní vzkaz.",
-      "trailerUrl": "https://www.youtube.com/watch?v=dh8XGTAYJAY",
+      "popis": "Mladá Afghánka, bývalá tlumočnice americké armády, žije v kalifornském Fremontu, píše věštby do sušenek štěstí a hledá spojení s lidmi.",
+      "trailerUrl": "https://www.youtube.com/watch?v=wu8CzVfik-4",
       "hodnoceni": {
         "imdb": 6.9,
         "metacritic": 72,
-        "rottenTomatoes": 98,
-        "vazenePrumer": 75.7,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt8591526."
+        "rottenTomatoes": null,
+        "vazenePrumer": 70.1,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 70,
-      "duvodSkore": "Minimalistická černobílá melancholie à la Jarmusch a Kaurismäki, samota a odcizení s jemným humorem.",
-      "vlastniRecenze": "Černobílý, tichý a lehce absurdní film o samotě imigrantky, která neumí spát. Připomíná Jarmusche a Kaurismäkiho, humor je suchý a vřelý zároveň. Scény s terapeutem, kterého hraje Gregg Turkington, tě jako kolegu pobaví. Malý, ale hodně sympatický film.",
+      "estetickeSkore": 76,
+      "duvodSkore": "Osamělá dívka, tichý humor a smutek nevyslovený – blízko Lost in Translation / The Band's Visit.",
+      "vlastniRecenze": "Černobílý, tichý, smutně vtipný – blízko Lost in Translation a The Band's Visit. Ztracení lidé, kteří se na chvíli potkají. Malý klenot.",
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [
@@ -1846,54 +1462,160 @@
       ]
     },
     {
-      "nazevCz": "Primetime",
-      "nazevOrig": "Primetime",
-      "rezie": "Lance Oppenheim",
-      "zanr": "Thriller / Drama / Krimi",
-      "popis": "Rok 2006: moderátor Chris Hansen (Robert Pattinson) se pořadem To Catch a Predator snaží přepsat dějiny televize. Kde končí spravedlnost a začíná show?",
-      "trailerUrl": "https://www.youtube.com/watch?v=5fHXyqQOKL8",
+      "nazevCz": "Raději zešílet v divočině",
+      "nazevOrig": "Raději zešílet v divočině",
+      "rezie": "Miro Remo",
+      "zanr": "Dokumentární",
+      "popis": "Dvojčata František a Ondřej Klišíkovi žijí na Šumavě v magickém světě se zvířaty, sdílejí každou rutinu i každou myšlenku.",
+      "trailerUrl": "https://www.youtube.com/watch?v=MbtJ4hTQxxU",
       "hodnoceni": {
-        "imdb": 7.0,
-        "metacritic": 68,
+        "imdb": 7.1,
+        "metacritic": 89,
         "rottenTomatoes": null,
-        "vazenePrumer": 69.2,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt34206385. Chybí: Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
+        "vazenePrumer": 77.8,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 74,
-      "duvodSkore": "Psychologie médií, moci a voyeurismu; Oppenheim (Uvidíš všechno) má smysl pro morální nejednoznačnost.",
-      "vlastniRecenze": "Oppenheim, spolurežisér Uvidíš všechno, tu hraným filmem zkoumá, jak se z lovu na predátory stala zábava pro masy. Robert Pattinson v roli Chrise Hansena je zajímavá volba. Spíš chladná společenská studie než thriller. Kino Pilotů ho uvádí v předpremiéře.",
-      "specialniProjekce": true,
-      "specialniPopis": "Kino Pilotů: předpremiéra.",
+      "estetickeSkore": 70,
+      "duvodSkore": "Dvojčata samotáři na Šumavě – portrét posedlých lidí (Grizzly Man 75).",
+      "vlastniRecenze": "Portrét svérázných samotářů, poetický a syrový zároveň – Křišťálový glóbus z Varů. Dokument v tvém pásmu, ale s víc lidským jádrem než většina.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
       "projekce": [
         {
-          "datum": "15.11.2026",
+          "datum": "02.12.2026",
           "cas": "17:30",
-          "misto": "Přítomnost Boutique Cinema",
-          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/primetime"
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9881"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Žena na válečné stezce",
+      "nazevOrig": "Kona fer í stríð",
+      "rezie": "Benedikt Erlingsson",
+      "zanr": "Drama / Komedie",
+      "popis": "Islandská sbormistryně vede tajnou soukromou válku proti hliníkovému průmyslu, ničí elektrické vedení – a pak se dozví, že může adoptovat dítě.",
+      "trailerUrl": "https://www.youtube.com/watch?v=U2v3_jHrvBQ",
+      "hodnoceni": {
+        "imdb": 7.4,
+        "metacritic": 81,
+        "rottenTomatoes": null,
+        "vazenePrumer": 76.6,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 70,
+      "duvodSkore": "Vzpoura jedince proti systému, islandská krajina; hravá, lehce groteskní forma.",
+      "vlastniRecenze": "Vzpoura jedince s laskavým humorem a islandskou krajinou. Hravá forma s živou kapelou na place – může být trochu moc rozmarná, ale srdce má na správném místě. Hraje se v rámci Noci evropského filmu.",
+      "specialniProjekce": true,
+      "specialniPopis": "Kino Atlas 1. 12.: projekce v rámci Noci evropského filmu.",
+      "projekce": [
+        {
+          "datum": "01.12.2026",
+          "cas": "19:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9952"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Naza",
+      "nazevOrig": "Naza",
+      "rezie": "Yuval Abraham, Rachel Szor",
+      "zanr": "Dokumentární",
+      "popis": "Dokument skládá z nočních rozhovorů na střechách Tel Avivu mechanismus, kterým izraelská armáda v Gaze předem schvaluje počty civilních obětí.",
+      "trailerUrl": "https://www.youtube.com/watch?v=G6zx7XfbUVk",
+      "hodnoceni": {
+        "imdb": 7.9,
+        "metacritic": 94,
+        "rottenTomatoes": null,
+        "vazenePrumer": 84.6,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 64,
+      "duvodSkore": "Politický dokument, důležitý, ale není to tvůj zážitkový typ.",
+      "vlastniRecenze": "Silný a důležitý politický dokument od spolutvůrce No Other Land. Kritika nadšená; tvůj typ zážitku to ale není – spíš povinnost než požitek.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "02.12.2026",
+          "cas": "16:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/naza"
         },
         {
-          "datum": "17.11.2026",
+          "datum": "08.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/naza"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Blázni do zbraní",
+      "nazevOrig": "Gun Crazy",
+      "rezie": "Joseph H. Lewis",
+      "zanr": "Krimi / Film-noir",
+      "popis": "Mladík posedlý zbraněmi se zamiluje do střelkyně z pouťové atrakce a spolu se vydají na dráhu přepadávání a útěku.",
+      "trailerUrl": "https://www.youtube.com/watch?v=5xrML7tzWYU",
+      "hodnoceni": {
+        "imdb": 7.6,
+        "metacritic": 74,
+        "rottenTomatoes": null,
+        "vazenePrumer": 75.2,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 70,
+      "duvodSkore": "Noir o posedlé lásce a útěku – proto-Thelma & Louise/Bonnie & Clyde.",
+      "vlastniRecenze": "Noir o posedlé lásce, energický a moderní na svou dobu – předobraz Bonnie a Clyde. V Lucerně na plátně je to pravá kinematografická klasika.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "05.12.2026",
+          "cas": "18:00",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/blazni-do-zbrani"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Bulvár",
+      "nazevOrig": "Ink",
+      "rezie": "Danny Boyle",
+      "zanr": "Drama / Životopisný",
+      "popis": "Londýn 1969: outsider Larry Lamb se spojí s mladým Rupertem Murdochem, aby z ztrátového deníku The Sun udělali noviny, které budou číst všichni.",
+      "trailerUrl": "https://www.youtube.com/watch?v=IdIaiqvtUCw",
+      "hodnoceni": {
+        "imdb": 6.8,
+        "metacritic": 79,
+        "rottenTomatoes": null,
+        "vazenePrumer": 72.1,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 72,
+      "duvodSkore": "Boyle a Murdochův bulvár 60.–70. let – energie, doba, ale „důležitý“ biopic.",
+      "vlastniRecenze": "Danny Boyle umí energii a dobu – Fleet Street konce 60. let, O'Connell a Pearce. Biopic o médiích, takže spíš chytrá zábava než zásah do srdce.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "11.12.2026",
           "cas": "21:30",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/primetime"
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/"
         },
         {
-          "datum": "18.11.2026",
-          "cas": "20:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/primetime"
+          "datum": "12.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/"
         },
         {
-          "datum": "18.11.2026",
-          "cas": "21:00",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/134584"
-        },
-        {
-          "datum": "27.11.2026",
-          "cas": "21:30",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/134584"
+          "datum": "13.12.2026",
+          "cas": "18:00",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/"
         }
       ]
     },
@@ -1902,18 +1624,18 @@
       "nazevOrig": "Vánoce s Alžbětou",
       "rezie": "Karel Kachyňa",
       "zanr": "Drama",
-      "popis": "Mladou Alžbětu propustí z nápravného zařízení a pracuje jako závoznice. Starší řidič hledá cestu k uzavřené dívce.",
+      "popis": "Mladou Alžbětu propustí na podmínku z nápravného zařízení a začne pracovat jako závoznice. Starší řidič se k uzavřené dívce snaží najít lidský vztah.",
       "trailerUrl": "https://www.youtube.com/watch?v=5kmFnCjhnX4",
       "hodnoceni": {
         "imdb": 7.5,
         "metacritic": null,
         "rottenTomatoes": null,
         "vazenePrumer": 75.0,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt0063758. Chybí: Metacritic, Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
+        "poznamkaHodnoceni": "Oficiální trailer neexistuje; použita televizní upoutávka stanice Československo HD na uvedení filmu."
       },
       "estetickeSkore": 70,
-      "duvodSkore": "Komorní Kachyňa: vztahové drama s psychologickou citlivostí, zimní atmosféra konce 60. let.",
-      "vlastniRecenze": "Méně známý Kachyňa, intimní film o dvou osamělých lidech v nákladním autě uprostřed zimy. Málo slov, hodně pohledů a citlivý portrét dívky, která nikomu nevěří. Atmosféra šedesátých let a zasněžené venkovské krajiny. Promítá Lucerna.",
+      "duvodSkore": "Kachyňa, šedesátky, intimní setkání dvou lidí, tichá melancholie.",
+      "vlastniRecenze": "Kachyňa a Procházka, šedesátky, intimní setkání dvou osamělých lidí. Tichý, nenápadný film – přesně ten typ, který ti umí sednout.",
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [
@@ -1926,244 +1648,570 @@
       ]
     },
     {
-      "nazevCz": "Vzorný vojáček",
-      "nazevOrig": "Un bon petit soldat",
-      "rezie": "Stéphane Brizé",
-      "zanr": "Drama",
-      "popis": "Ambiciózní personální manažerka velké firmy odhalí případ toxického vedení a zjistí, že každý kompromis ji dostává blíž k hranici vlastních hodnot.",
-      "trailerUrl": "https://www.youtube.com/watch?v=De3Am0hSQu8",
+      "nazevCz": "Duel",
+      "nazevOrig": "Duel",
+      "rezie": "Steven Spielberg",
+      "zanr": "Thriller",
+      "popis": "Obchodní cestující na pusté kalifornské silnici předjede kamion – a jeho řidič, kterého nikdy neuvidíme, ho začne nemilosrdně pronásledovat.",
+      "trailerUrl": "https://www.youtube.com/watch?v=SutDTIhbQ2g",
       "hodnoceni": {
         "imdb": null,
         "metacritic": null,
         "rottenTomatoes": null,
         "vazenePrumer": null,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt41802342. OMDb zatím neuvádí žádné hodnocení (novinka)."
+        "poznamkaHodnoceni": "Na IMDb veden jako TV film, ne jako celovečerní hraný film – podle pravidla hodnocení nevyplněno."
       },
       "estetickeSkore": 72,
-      "duvodSkore": "Brizé (Zákon trhu) je mistr realistického dramatu o práci a důstojnosti; morální konflikt uvnitř systému.",
-      "vlastniRecenze": "Brizé po trilogii s Vincentem Lindonem zkoumá, jak korporátní kultura deformuje lidi, tentokrát z pohledu manažerky (Alba Rohrwacher). Čekej civilní realismus, dlouhé dialogy a postupné utahování šroubů. Hodnocení na OMDb zatím nejsou. Festival francouzského filmu.",
-      "specialniProjekce": true,
-      "specialniPopis": "Projekce v Lucerně/Světozoru v termínu Festivalu francouzského filmu (19.–25. 11. 2026).",
-      "projekce": [
-        {
-          "datum": "22.11.2026",
-          "cas": "18:00",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/vzorny-vojacek"
-        },
-        {
-          "datum": "25.11.2026",
-          "cas": "17:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/vzorny-vojacek"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Godzilla Minus Zero",
-      "nazevOrig": "Godzilla -0.0",
-      "rezie": "Takaši Jamazaki",
-      "zanr": "Sci-fi / Katastrofický / Akční / Dobrodružný / Drama",
-      "popis": "Dva roky po válce a po útoku Godzilly se Japonsko pomalu zvedá z trosek, když se na obzoru objeví nová hrozba.",
-      "trailerUrl": "https://www.youtube.com/watch?v=pWJjYoqVSjQ",
-      "hodnoceni": {
-        "imdb": null,
-        "metacritic": null,
-        "rottenTomatoes": null,
-        "vazenePrumer": null,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt34384661. OMDb zatím neuvádí žádné hodnocení (novinka)."
-      },
-      "estetickeSkore": 72,
-      "duvodSkore": "Pokračování Godzilla Minus One, které překvapilo lidským dramatem viny a traumatu. Žánrové, ale ne prázdné.",
-      "vlastniRecenze": "Jamazakiho Minus One byl nečekaně silný film o válečném traumatu a vině přeživšího, a pokračování na to navazuje. Pokud dodrží poměr lidského dramatu a monstrózní podívané, je to ideální vypláchnutí hlavy. Hodnocení zatím chybí. Hraje se v řadě kin.",
+      "duvodSkore": "Čisté fyzické napětí, vyprahlé silnice – jednoduché, ale účinné.",
+      "vlastniRecenze": "Spielbergův debut jako čistě fyzické napětí, vyprahlé silnice, žádná vata. Jednoduché, ale funguje dodnes.",
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [
         {
-          "datum": "08.11.2026",
-          "cas": "15:00",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/godzilla-minus-zero"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "15:15",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9749"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "17:30",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/godzilla-minus-zero"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "19:45",
+          "datum": "08.12.2026",
+          "cas": "20:30",
           "misto": "Kino MAT",
-          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8483_godzilla-minus-zero"
-        },
-        {
-          "datum": "08.11.2026",
-          "cas": "20:15",
-          "misto": "Kino Aero",
-          "odkaz": "https://www.kinoaero.cz/filmy/katalog/godzilla-minus-zero"
-        },
-        {
-          "datum": "10.11.2026",
-          "cas": "20:15",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/godzilla-minus-zero"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "17:45",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/godzilla-minus-zero"
-        },
-        {
-          "datum": "13.11.2026",
-          "cas": "21:15",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9749"
-        },
-        {
-          "datum": "15.11.2026",
-          "cas": "21:00",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9749"
+          "odkaz": "https://www.mat.cz/kino/cz/kino-mat?movie-id=8511_duel"
         }
       ]
     },
     {
-      "nazevCz": "De Gaulle 1: Odboj",
-      "nazevOrig": "La Bataille de Gaulle : L'âge de fer",
-      "rezie": "Antonin Baudry",
-      "zanr": "Drama / Životopisný / Válečný / Historický",
-      "popis": "Červen 1940: Francie kapituluje, ale neznámý generál odlétá do Londýna, aby z ničeho postavil hnutí odporu.",
-      "trailerUrl": "https://www.youtube.com/watch?v=1KMBbxALUO8",
+      "nazevCz": "Potopa",
+      "nazevOrig": "Potopa",
+      "rezie": "Martin Gonda",
+      "zanr": "Drama / Historický",
+      "popis": "Slovensko 1980: patnáctiletá Mara chce být pilotkou, otec-vdovec ji ale drží na rodné půdě. Údolí má být zatopeno kvůli přehradě a oba se musí vyrovnat se ztrátou domova.",
+      "trailerUrl": "https://www.youtube.com/watch?v=owbuJoOTGcY",
+      "hodnoceni": {
+        "imdb": 8.0,
+        "metacritic": null,
+        "rottenTomatoes": null,
+        "vazenePrumer": 80.0,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 66,
+      "duvodSkore": "Slovenská vesnice zatopená přehradou – vzdor proti systému, krajina.",
+      "vlastniRecenze": "Otec a dcera pod tlakem systému, krajina, která mizí. Ceněný slovenský film s pravdivou emocí a bez patosu.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "30.12.2026",
+          "cas": "20:15",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/potopa"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Snídaňový klub",
+      "nazevOrig": "The Breakfast Club",
+      "rezie": "John Hughes",
+      "zanr": "Komedie / Drama",
+      "popis": "Pět středoškoláků z různých part stráví sobotu po škole v knihovně a postupně se před sebou otevřou.",
+      "trailerUrl": "https://www.youtube.com/watch?v=BSXBvor47Zs",
       "hodnoceni": {
         "imdb": 7.8,
-        "metacritic": null,
+        "metacritic": 66,
         "rottenTomatoes": null,
-        "vazenePrumer": 78.0,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt28553375. Chybí: Metacritic, Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
+        "vazenePrumer": 73.5,
+        "poznamkaHodnoceni": null
       },
-      "estetickeSkore": 68,
-      "duvodSkore": "Historický epos o odvaze a vůli proti přesile; řemeslně silný, formou spíš klasický.",
-      "vlastniRecenze": "První polovina dvoudílného eposu o zrodu Svobodné Francie. Simon Abkarian jako de Gaulle a velká výprava, diváci hodnotí dobře (IMDb 7,8). Neočekávej autorský experiment, ale poctivé historické drama. Má smysl vidět oba díly za sebou.",
-      "specialniProjekce": true,
-      "specialniPopis": "Projekce v Lucerně/Světozoru v termínu Festivalu francouzského filmu (19.–25. 11. 2026).",
-      "projekce": [
-        {
-          "datum": "08.11.2026",
-          "cas": "17:30",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/132637"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "17:15",
-          "misto": "Komorní kino Evald",
-          "odkaz": "https://www.evald.cz/akce/51673"
-        },
-        {
-          "datum": "11.11.2026",
-          "cas": "17:30",
-          "misto": "Kino Pilotů",
-          "odkaz": "https://kinopilotu.cz/detail/132637"
-        },
-        {
-          "datum": "15.11.2026",
-          "cas": "17:45",
-          "misto": "Kino Atlas",
-          "odkaz": "https://www.kinoatlaspraha.cz/?program=9780"
-        },
-        {
-          "datum": "20.11.2026",
-          "cas": "20:15",
-          "misto": "Kino Lucerna",
-          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/de-gaulle-1-odboj"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Zbabělec",
-      "nazevOrig": "Coward",
-      "rezie": "Lukas Dhont",
-      "zanr": "Drama / Romantický / Válečný",
-      "popis": "Uprostřed první světové války se setkají dva belgičtí vojáci, nesmělý venkovan a charismatický krejčí s divadelní skupinou, a mezi nimi roste blízkost.",
-      "trailerUrl": "https://www.youtube.com/watch?v=wF_pSyIW8I0",
-      "hodnoceni": {
-        "imdb": 6.9,
-        "metacritic": 68,
-        "rottenTomatoes": null,
-        "vazenePrumer": 68.6,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt39328391. Chybí: Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 74,
-      "duvodSkore": "Dhont (Blízko) je citlivý autor; válka, identita a křehkost vztahů. Riziko přílišné emocionality.",
-      "vlastniRecenze": "Dhont po filmu Blízko znovu zkoumá mužskou blízkost a stud, tentokrát v zákopech první světové. Čekej silný obraz a jemné herectví, ale i sklon k emocionálnímu tlaku. Kritici jsou spíš vlažně pozitivní. Festival francouzského filmu.",
-      "specialniProjekce": true,
-      "specialniPopis": "Uvádí se v rámci Festivalu francouzského filmu (19.–25. 11. 2026) – Edison Filmhub, Lucerna, Světozor.",
-      "projekce": [
-        {
-          "datum": "09.11.2026",
-          "cas": "20:30",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/zbabelec"
-        },
-        {
-          "datum": "20.11.2026",
-          "cas": "18:00",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/zbabelec"
-        },
-        {
-          "datum": "21.11.2026",
-          "cas": "19:00",
-          "misto": "Edison Filmhub",
-          "odkaz": "https://edisonfilmhub.cz/filmy/zbabelec"
-        }
-      ]
-    },
-    {
-      "nazevCz": "Rozvod za časů války",
-      "nazevOrig": "Skyrybos karo metu",
-      "rezie": "Andrius Blaževičius",
-      "zanr": "Drama",
-      "popis": "Vilnius 2022: manažerka chce probrat rozvod s manželem den předtím, než Rusko napadne Ukrajinu. Pár musí řešit rozchod uprostřed uprchlické krize.",
-      "trailerUrl": "https://www.youtube.com/watch?v=36eO2GEf0Qs",
-      "hodnoceni": {
-        "imdb": 6.8,
-        "metacritic": 74,
-        "rottenTomatoes": null,
-        "vazenePrumer": 70.2,
-        "poznamkaHodnoceni": "Zdroj: OMDb pro IMDb ID tt29009930. Chybí: Rotten Tomatoes; váhy přepočteny na dostupné zdroje."
-      },
-      "estetickeSkore": 72,
-      "duvodSkore": "Vztahové drama s ironií a existenciálním pozadím války; krize středního věku, autentický východoevropský tón.",
-      "vlastniRecenze": "Litevský film, který spojuje intimní rozpad vztahu s velkými dějinami a nebojí se černého humoru. Postavy řeší svůj rozvod, zatímco svět kolem se rozpadá, a právě ten nepoměr je silný. Pro terapeuta zajímavá studie párové dynamiky. Hraje Světozor a Evald.",
+      "estetickeSkore": 70,
+      "duvodSkore": "Nostalgie 80. let, mladí ztracenci a jejich zpověď.",
+      "vlastniRecenze": "Nostalgie 80. let a mladí ztracenci, kteří si poprvé řeknou pravdu. Hughes umí pravdivý moment. Pohodový večer v Aeru.",
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [
         {
-          "datum": "08.11.2026",
-          "cas": "15:45",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/rozvod-za-casu-valky"
+          "datum": "15.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/snidanovy-klub"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Club Kid",
+      "nazevOrig": "Club Kid",
+      "rezie": "Jordan Firstman",
+      "zanr": "Drama",
+      "popis": "Peter, chaotický newyorský promotér undergroundových večírků, žije drogami a nocí – dokud se v jeho životě neobjeví syn, o kterém nevěděl.",
+      "trailerUrl": "https://www.youtube.com/watch?v=guKEdb_iRXw",
+      "hodnoceni": {
+        "imdb": 8.1,
+        "metacritic": 84,
+        "rottenTomatoes": null,
+        "vazenePrumer": 82.1,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 64,
+      "duvodSkore": "Noční život a otcovství, sebeironický autor.",
+      "vlastniRecenze": "Noční život a nečekané otcovství, autorsky osobní. IMDb i kritika vysoko. Ironický tón autora může být past, ale jádro je lidské.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "14.12.2026",
+          "cas": "19:00",
+          "misto": "Edison Filmhub",
+          "odkaz": "https://edisonfilmhub.cz/filmy/club-kid"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Bára Basiková",
+      "nazevOrig": "Bára Basiková",
+      "rezie": "Helena Třeštíková",
+      "zanr": "Dokumentární",
+      "popis": "Časosběrný dokument Heleny Třeštíkové sleduje padesát let života zpěvačky – od rockových začátků přes muzikály až po osobní cestu ženy a matky.",
+      "trailerUrl": "https://www.youtube.com/watch?v=1qsayqS_4V8",
+      "hodnoceni": {
+        "imdb": 7.7,
+        "metacritic": null,
+        "rottenTomatoes": null,
+        "vazenePrumer": 77.0,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 66,
+      "duvodSkore": "Třeštíková – časosběr o rockerce, autenticita; dokumenty u tebe 65–72.",
+      "vlastniRecenze": "Třeštíková umí autentický portrét a rocková zpěvačka je dobrý subjekt. Dokument v tvém pásmu 65–72.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "01.12.2026",
+          "cas": "13:00",
+          "misto": "Bio Oko",
+          "odkaz": "https://www.biooko.net/filmy/katalog/bara-basikova"
         },
         {
-          "datum": "09.11.2026",
-          "cas": "15:30",
-          "misto": "Kino Světozor",
-          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/rozvod-za-casu-valky"
+          "datum": "02.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/bara-basikova"
         },
         {
-          "datum": "11.11.2026",
-          "cas": "20:15",
+          "datum": "02.12.2026",
+          "cas": "15:00",
           "misto": "Komorní kino Evald",
-          "odkaz": "https://www.evald.cz/akce/51677"
+          "odkaz": "https://www.evald.cz/akce/47377"
+        },
+        {
+          "datum": "03.12.2026",
+          "cas": "16:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9957"
+        },
+        {
+          "datum": "10.12.2026",
+          "cas": "15:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/bara-basikova"
+        },
+        {
+          "datum": "15.12.2026",
+          "cas": "15:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Černá koule",
+      "nazevOrig": "La bola negra",
+      "rezie": "Javier Ambrossi, Javier Calvo",
+      "zanr": "Drama",
+      "popis": "Tři gayové ve třech epochách (1932, 1937, 2017) propojení touhou i bolestí; volně inspirováno nedokončenou hrou Federica Garcíi Lorky.",
+      "trailerUrl": "https://www.youtube.com/watch?v=lBVxKt0gKDY",
+      "hodnoceni": {
+        "imdb": 7.0,
+        "metacritic": 86,
+        "rottenTomatoes": null,
+        "vazenePrumer": 76.0,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 66,
+      "duvodSkore": "Lorca a tři generace gay mužů; ambiciózní, ale hrozí melodrama.",
+      "vlastniRecenze": "Ambiciózní, krásně natočené, s Lorkou v pozadí. Hrozí melodrama, ale kritika je nadšená.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "03.12.2026",
+          "cas": "20:15",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/cerna-koule"
+        },
+        {
+          "datum": "13.12.2026",
+          "cas": "20:00",
+          "misto": "Přítomnost Boutique Cinema",
+          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/cerna-koule"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Kdyby se holubi proměnili ve zlato",
+      "nazevOrig": "If Pigeons Turned to Gold",
+      "rezie": "Pepa Lubojacki",
+      "zanr": "Dokumentární",
+      "popis": "Režisérka pět let natáčela vlastní rodinu – bratra a bratrance, které závislost připravila o vztahy, zdraví i střechu nad hlavou – a hledá, co začalo mnohem dřív.",
+      "trailerUrl": "https://www.youtube.com/watch?v=BIBOQeTVRmE",
+      "hodnoceni": {
+        "imdb": null,
+        "metacritic": null,
+        "rottenTomatoes": null,
+        "vazenePrumer": null,
+        "poznamkaHodnoceni": "OMDb pro ověřené IMDb ID zatím nevrací žádné hodnocení (novinka)."
+      },
+      "estetickeSkore": 70,
+      "duvodSkore": "Syrový osobní dokument o závislosti v rodině, bez tlačení.",
+      "vlastniRecenze": "Syrový, osobní, bez manipulace – rodinné kořeny závislosti, téma blízké tvé práci. Český kandidát na Oscara.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "30.11.2026",
+          "cas": "15:15",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/"
+        },
+        {
+          "datum": "03.12.2026",
+          "cas": "21:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9960"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Primetime",
+      "nazevOrig": "Primetime",
+      "rezie": "Lance Oppenheim",
+      "zanr": "Thriller / Drama",
+      "popis": "Rok 2006: moderátor Chris Hansen s pořadem To Catch a Predator mění dějiny televize. Kde ale končí spravedlnost a začíná show?",
+      "trailerUrl": "https://www.youtube.com/watch?v=5fHXyqQOKL8",
+      "hodnoceni": {
+        "imdb": 7.0,
+        "metacritic": 68,
+        "rottenTomatoes": null,
+        "vazenePrumer": 69.2,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 70,
+      "duvodSkore": "Pattinson, mediální thriller; Oppenheimova chladná ironie.",
+      "vlastniRecenze": "Pattinson v mediálním thrilleru – zajímavé herecky, ale Oppenheim má sklon k ironickému odstupu. Solidní, ne srdeční.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "01.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/primetime"
+        },
+        {
+          "datum": "03.12.2026",
+          "cas": "20:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/"
+        },
+        {
+          "datum": "04.12.2026",
+          "cas": "21:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9965"
+        },
+        {
+          "datum": "05.12.2026",
+          "cas": "17:30",
+          "misto": "Přítomnost Boutique Cinema",
+          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/primetime"
+        },
+        {
+          "datum": "05.12.2026",
+          "cas": "18:00",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/"
+        },
+        {
+          "datum": "05.12.2026",
+          "cas": "20:00",
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/54348"
+        },
+        {
+          "datum": "06.12.2026",
+          "cas": "20:30",
+          "misto": "Přítomnost Boutique Cinema",
+          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/primetime"
+        },
+        {
+          "datum": "06.12.2026",
+          "cas": "21:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9976"
+        },
+        {
+          "datum": "08.12.2026",
+          "cas": "20:00",
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/54348"
+        },
+        {
+          "datum": "09.12.2026",
+          "cas": "17:30",
+          "misto": "Modřanský biograf",
+          "odkaz": "https://www.modranskybiograf.cz/"
+        },
+        {
+          "datum": "28.12.2026",
+          "cas": "15:30",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/138134"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Architektura ČSSR 58-89",
+      "nazevOrig": "Architektura ČSSR 58-89",
+      "rezie": "Jan Zajíček",
+      "zanr": "Dokumentární",
+      "popis": "Výprava za výjimečnými, spirituálními a nadčasovými stavbami poválečného Československa, které budily pozornost i na Západě.",
+      "trailerUrl": "https://www.youtube.com/watch?v=5eQknD4W_dw",
+      "hodnoceni": {
+        "imdb": 7.7,
+        "metacritic": null,
+        "rottenTomatoes": null,
+        "vazenePrumer": 77.0,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 64,
+      "duvodSkore": "Brutalismus a doba – zajímavé, ale spíš přehled.",
+      "vlastniRecenze": "Brutalismus jako zapomenutá krása – dobrá vizuální podívaná a doba, kterou pamatuješ. Spíš přehledový dokument.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "01.12.2026",
+          "cas": "17:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9879"
+        },
+        {
+          "datum": "03.12.2026",
+          "cas": "17:15",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9884"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Smrtonosná zbraň",
+      "nazevOrig": "Lethal Weapon",
+      "rezie": "Richard Donner",
+      "zanr": "Akční / Krimi",
+      "popis": "Sebevražedně zoufalý policista Riggs dostane za parťáka rodinného veterána Murtaugha a společně jdou po stopě drogového gangu.",
+      "trailerUrl": "https://www.youtube.com/watch?v=bKeW-MGu-qQ",
+      "hodnoceni": {
+        "imdb": 7.6,
+        "metacritic": 68,
+        "rottenTomatoes": null,
+        "vazenePrumer": 73.0,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 66,
+      "duvodSkore": "Žánr 80. let s postavami; Die Hard 65 tvoje kotva.",
+      "vlastniRecenze": "Akce 80. let s postavami a s trochou duše – Gibsonův Riggs je zlomený chlap. Tvoje kotva Die Hard 65, tohle je podobná liga.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "14.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/smrtonosna-zbran"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Uvidíš všechno",
+      "nazevOrig": "You Can See Everything",
+      "rezie": "Nathan Fielder, Lance Oppenheim",
+      "zanr": "Dokumentární",
+      "popis": "Elizabeth Holmes, zakladatelka podvodného Theranosu, si do domu pozve Nathana Fieldera, aby natočil její poslední dny před nástupem do vězení.",
+      "trailerUrl": "https://www.youtube.com/watch?v=HvW_N5p1q44",
+      "hodnoceni": {
+        "imdb": null,
+        "metacritic": null,
+        "rottenTomatoes": null,
+        "vazenePrumer": null,
+        "poznamkaHodnoceni": "Shoda IMDb záznamu nebyla jistá (nesouhlasí obsazení) – hodnocení nevyplněno."
+      },
+      "estetickeSkore": 68,
+      "duvodSkore": "Fielder – hra s realitou a ironický odstup; dokument tvé pásmo 65–72.",
+      "vlastniRecenze": "Fielderova hra s realitou je fascinující, ale ironický odstup ti obvykle nesedí. Dlouhé (téměř 3 hodiny) a spíš intelektuální zážitek.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "30.11.2026",
+          "cas": "14:30",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
+        },
+        {
+          "datum": "30.11.2026",
+          "cas": "20:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
+        },
+        {
+          "datum": "30.11.2026",
+          "cas": "20:20",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/"
+        },
+        {
+          "datum": "30.11.2026",
+          "cas": "20:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9949"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "14:30",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/uvidis-vsechno"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "19:00",
+          "misto": "Přítomnost Boutique Cinema",
+          "odkaz": "https://www.kinopritomnost.cz/filmy/katalog/uvidis-vsechno"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "20:00",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/141129"
+        },
+        {
+          "datum": "02.12.2026",
+          "cas": "20:00",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/141141"
+        },
+        {
+          "datum": "04.12.2026",
+          "cas": "13:00",
+          "misto": "Kino Lucerna",
+          "odkaz": "https://www.kinolucerna.cz/filmy/katalog/uvidis-vsechno"
+        },
+        {
+          "datum": "04.12.2026",
+          "cas": "16:00",
+          "misto": "Dlabačov",
+          "odkaz": "https://dlabacov.cz/program/uvidis-vsechno/"
+        },
+        {
+          "datum": "05.12.2026",
+          "cas": "17:30",
+          "misto": "Kino Atlas",
+          "odkaz": "https://www.kinoatlaspraha.cz/?program=9970"
+        },
+        {
+          "datum": "07.12.2026",
+          "cas": "15:30",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/"
+        },
+        {
+          "datum": "11.12.2026",
+          "cas": "14:30",
+          "misto": "Kino Světozor",
+          "odkaz": "https://www.kinosvetozor.cz/filmy/katalog/uvidis-vsechno"
+        }
+      ]
+    },
+    {
+      "nazevCz": "De Gaulle 2: Svoboda",
+      "nazevOrig": "La Bataille de Gaulle : J'écris ton nom",
+      "rezie": "Antonin Baudry",
+      "zanr": "Drama / Historický",
+      "popis": "Červen 1940: Francie kapituluje a neznámý generál uprchne do Londýna, aby sám, bez armády a podpory, zachránil francouzský sen o svobodě.",
+      "trailerUrl": "https://www.youtube.com/watch?v=J6MRNchmZkY",
+      "hodnoceni": {
+        "imdb": 8.0,
+        "metacritic": null,
+        "rottenTomatoes": null,
+        "vazenePrumer": 80.0,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 60,
+      "duvodSkore": "Druhá část dvoudílu – historický velkofilm.",
+      "vlastniRecenze": "Velký historický film ze dvou dílů – „důležitá“ kategorie, která u tebe spíš padá. Diváci ho ale hodnotí vysoko, takže pro milovníky dějin solidní volba.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "30.11.2026",
+          "cas": "19:30",
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/54345"
+        },
+        {
+          "datum": "01.12.2026",
+          "cas": "17:45",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/141131"
+        },
+        {
+          "datum": "04.12.2026",
+          "cas": "17:00",
+          "misto": "Komorní kino Evald",
+          "odkaz": "https://www.evald.cz/akce/54345"
+        },
+        {
+          "datum": "21.12.2026",
+          "cas": "15:30",
+          "misto": "Kino Pilotů",
+          "odkaz": "https://kinopilotu.cz/detail/138133"
+        }
+      ]
+    },
+    {
+      "nazevCz": "Batman se vrací",
+      "nazevOrig": "Batman Returns",
+      "rezie": "Tim Burton",
+      "zanr": "Akční / Fantasy",
+      "popis": "Gotham o Vánocích: Batman čelí Tučňákovi z kanálů a Catwoman, která se zrodila z ponížení.",
+      "trailerUrl": "https://www.youtube.com/watch?v=repBHGIny0c",
+      "hodnoceni": {
+        "imdb": 7.1,
+        "metacritic": 68,
+        "rottenTomatoes": null,
+        "vazenePrumer": 69.9,
+        "poznamkaHodnoceni": null
+      },
+      "estetickeSkore": 66,
+      "duvodSkore": "Burtonova gotická atmosféra a nostalgie, ale komiks.",
+      "vlastniRecenze": "Burtonova gotická atmosféra, Pfeifferová a DeVito – nostalgie 90. let s temnou duší. Komiks, ale autorský.",
+      "specialniProjekce": false,
+      "specialniPopis": null,
+      "projekce": [
+        {
+          "datum": "21.12.2026",
+          "cas": "20:30",
+          "misto": "Kino Aero",
+          "odkaz": "https://www.kinoaero.cz/filmy/katalog/batman-se-vraci"
         }
       ]
     }

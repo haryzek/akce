@@ -730,6 +730,9 @@ je společný vstup pro AI výběr; drží se odděleně, protože se cizeluje d
   dalšího, žádné další služby.
 - Když nějaké pole v JSONu chybí nebo je `null`, appka to musí elegantně přežít (zobrazit
   „—" nebo pole skrýt), ne spadnout.
+- **Po každé změně `js/app.js` nebo `css/style.css` zvyš `?v=` v `index.html`** (cache-busting).
+  Jinak mobil / nainstalovaná appka dál jede se starým JS z mezipaměti, i když data už jsou
+  nová (JSONy se stahují čerstvé) — vypadá to pak, že „program sedí, ale filmotéka ne".
 - Kód drž čitelný a komentovaný, ať se v tom Bob (vibe-coder) vyzná a umí si drobnost upravit sám.
 
 ## Poznámka k tónu (pro agenta)

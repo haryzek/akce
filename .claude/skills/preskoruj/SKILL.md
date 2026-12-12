@@ -95,6 +95,8 @@ v hlavičce skriptu). Pracovní soubory patří do scratchpadu (dál `<S>`).
 
 7. **Commit, nepushovat** — `Filmotéka: přeskórováno podle žebříčku (N filmů, K kotev)`
    + zvlášť profil. Push až v balíku (šetrně ke GitHubu).
+   Před commitem obnov i zrcadlo žebříčku pro mobil (záloha je čerstvá):
+   `python -I support/zebricek_do_dat.py` → `data/zebricek.json` jde do commitu s daty.
 
 8. **Hlášení Bobovi** — krátce: z kolika filmů a kotev se učilo, co nového profil
    vyčetl, výsledek testu (když běžel) a pár zajímavých posunů (film, staré → nové).

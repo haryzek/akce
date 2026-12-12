@@ -2173,7 +2173,55 @@ function nastavRychlyRozsah(rozsah) {
 
 // ---- inicializace ----
 
+// Zrcadlo žebříčku pro mobil. Žebříček, kotvy, viděno, koš i srdíčka žijí
+// v localStorage desktopu — mobil je neznal a ukazoval jen AI skóre (jiné pořadí
+// i barvy). data/zebricek.json je snímek Bobovy zálohy (support/zebricek_do_dat.py),
+// který jede na GitHub spolu s daty. Dotykové zařízení (hover: none = mobil,
+// "na koukání") ho převezme: žebříček, kotvy, druhy, viděno a triáž NAHRADÍ
+// (desktop je zdroj pravdy), srdíčka jen přidá (ať nezmizí ta naklikaná v kině).
+// Jen když přijde NOVÝ snímek (verze = čas zálohy) — mezi snímky mobil nechává
+// svoje lokální změny. Desktop (s myší) soubor ignoruje: jeho stav je čerstvější
+// a přepsání by mu smazalo, co Bob mezitím zařadil.
+const ZRCADLO_VERZE_KLIC = "akce-zrcadlo-verze";
+
+async function nactiZrcadloZebricku() {
+  if (!window.matchMedia("(hover: none)").matches) return;
+  let z;
+  try {
+    const r = await fetch("data/zebricek.json", { cache: "no-cache" });
+    if (!r.ok) return;
+    z = await r.json();
+  } catch {
+    return; // soubor chybí / offline — mobil jede se svým
+  }
+  let posledni = null;
+  try { posledni = localStorage.getItem(ZRCADLO_VERZE_KLIC); } catch { /* privátní režim */ }
+  if (!z?.verze || z.verze === posledni) return;
+
+  const pole = (x) => (Array.isArray(x) ? x.filter((i) => typeof i === "string") : []);
+  const objekt = (x) => (x && typeof x === "object" && !Array.isArray(x) ? x : {});
+  ZEBRICEK = pole(z.zebricek);
+  ZEB_KOTVY = Object.fromEntries(Object.entries(objekt(z.zebricekSkore))
+    .filter(([, s]) => typeof s === "number" && Number.isFinite(s)));
+  ZEB_DRUH_RUCNE = Object.fromEntries(Object.entries(objekt(z.zebricekDruh))
+    .filter(([, d]) => jeDruhZebricku(d)));
+  VIDENO = new Set(pole(z.videno));
+  CEKARNA_PRIJATE = new Set(pole(z.cekarnaPrijate));
+  SMAZANE = new Set(pole(z.smazane));
+  pole(z.oblibene).forEach((id) => OBLIBENE.add(id));
+
+  ulozZebricek();
+  ulozKotvy();
+  ulozDruhyZebricku();
+  ulozVideno();
+  ulozTriaz();
+  ulozOblibene();
+  prepocitejSkoreZebricku();
+  try { localStorage.setItem(ZRCADLO_VERZE_KLIC, z.verze); } catch { /* nevadí */ }
+}
+
 async function init() {
+  await nactiZrcadloZebricku();
   VSECHNY_AKCE = await nactiVsechnaData();
   naplnFiltrTypu();
   prekresli();

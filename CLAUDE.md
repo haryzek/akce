@@ -478,6 +478,14 @@ Přepočet `prepocitejSkoreZebricku` → `ZEB_SKORE`, po změně `zmenaSkoreZebr
 přeřazení + přepis čísel v kolečkách z `data-ai`, bez překreslení). Záloha nese pole
 `zebricekSkore`, import doplní jen kotvy, které lokálně chybí. Cíl: kotvy jsou kalibrace
 pro AI přeskórování filmotéky (Claude čte `local/akce-zaloha.json`).
+**Zrcadlo pro mobil** (`data/zebricek.json`): localStorage je per zařízení, takže mobil
+žebříček neznal (ukazoval AI skóre, mezi stovkami náhodné pořadí). `support/zebricek_do_dat.py`
+přepíše Bobovu zálohu do `data/` (veřejné — jen ID, pořadí, čísla) a jede na GitHub s daty.
+`nactiZrcadloZebricku()` na startu ho převezme JEN na dotykovém zařízení (`hover: none`,
+mobil = na koukání) a JEN když přišel nový snímek (`verze` = čas zálohy vs. localStorage
+`akce-zrcadlo-verze`): žebříček, kotvy, druhy, viděno a triáž NAHRADÍ, srdíčka jen přidá.
+Desktop soubor ignoruje — jeho stav je čerstvější a přepis by smazal nové zařazení.
+Obnovuje se v `/preskoruj` (krok commit) nebo kdykoli: Bob uloží zálohu → skript → push.
 Zařazený film vypadá na kartě jako obyčejné „viděno" (zelený obrys, skóre) — pořadí se
 ukazuje JEN v panelu (plná výplň i pořadí v kolečku byly zkoušené a Bobovi neseděly).
 Žebříček jede přes export/import zálohy spolu se srdíčky a viděnem (`sloucZebricek`:

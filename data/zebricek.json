@@ -1,6 +1,6 @@
 {
  "typ": "zrcadlo-zebricku",
- "verze": "2026-12-12T14:04:53.433Z",
+ "verze": "2026-12-12T14:10:02.755Z",
  "oblibene": [
   "filmy::Sans toit ni loi|Agnès Varda",
   "filmy::Tenshi no tamago|Mamoru Oshii",
@@ -504,7 +504,8 @@
   "filmy_doma::12 Years a Slave|Steve McQueen": 30,
   "filmy_doma::Dekalog|Krzysztof Kieslowski": 90,
   "filmy_doma::Spring Summer Fall Winter...and Spring|Ki-duk Kim": 70,
-  "filmy_doma::The Godfather|Francis Ford Coppola": 80
+  "filmy_doma::The Godfather|Francis Ford Coppola": 80,
+  "filmy_doma::Raise the Red Lantern|Yimou Zhang": 100
  },
  "zebricekDruh": {
   "filmy_doma::Dekalog|Krzysztof Kieslowski": "serial"

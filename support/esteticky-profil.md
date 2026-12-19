@@ -32,48 +32,86 @@ Do žebříčku a kotev AI nikdy nesahá, ty jsou jen moje.
 Oblíbené seriály (můj seznam — dokud je žebříček seriálů skoro prázdný): Twin Peaks, Succession, The Wire, Breaking Bad, Office, Mad Men, Vinyl, Firefly, Severance, Dark. Sitcomy s umělým smíchem nesnáším.
 
 <!-- ZEBRICEK-PROFIL:START -->
-### Filmový vkus — vyčteno ze žebříčku (2026-11-21, 152 titulů: 146 filmů, 3 seriály, 3 dokumenty; 21 kotev)
+### Filmový vkus — vyčteno ze žebříčku (2026-12-19, 185 titulů: 179 filmů, 3 seriály, 3 dokumenty; 11 kotev)
+
+Čísla v závorce = Bobovo skóre. Důvody („protože…") jsou výklad z toho, co mají filmy nahoře a dole společné; Bob je sám nenapsal. Když profil a nejbližší sousedé v žebříčku táhnou každý jinam, přednost mají sousedé.
 
 #### Jádro vkusu
 
-Bob hodnotí **zážitek**, ne důležitost. Nahoře je film, který ho vtáhne do světa a nechá ho tam žít, buď intimně (dva lidi a jejich osamělost), nebo smyslově (obraz a zvuk, které pohltí). Na vrcholu žebříčku (100) se potkávají dvě rodiny. **Intimní melancholie setkání:** Lost in Translation, Before Sunset (Before Sunrise 90), The Band's Visit, Paris, Texas, The Graduate, Harold and Maude 99, Her 97. Ztracení lidé, kteří se na chvíli potkají, humor tichý a smutek nevyslovený. **Strhující imerze:** 2001, Once Upon a Time in the West, Apocalypse Now, City of God, Pulp Fiction, Mulholland Dr. Silný rukopis, rytmus a atmosféra, film jako prostředí. Spojuje je **pravdivá emoce bez tlačení** a **živé, fyzické herectví**: Cuckoo's Nest 100 (kotva), Festen 100 (kotva), Who's Afraid of Virginia Woolf? 98, A Woman Under the Influence 90, Raging Bull 88, There Will Be Blood 94, Uncut Gems 93.
+Bob chce **být ve světě s živými lidmi, kterým to nejde**, a chce to zažít přes atmosféru, tělo a tvář, ne přes tezi. Na špičce vedle sebe stojí monumentální kino (*2001: A Space Odyssey* (100), *Once Upon a Time in the West* (100), *Apocalypse Now* (100)) a tiché dvojice a osamělci (*Paris, Texas* (100), *Before Sunset* (100), *Lost in Translation* (100), *The Band's Visit* (99)). Dělítko tedy není velké/malé, artové/žánrové ani pomalé/rychlé. Společné je:
+
+1. **Silná, svébytná přítomnost**: vlastní svět, nálada, prostor, hudba. Film má hypnotizovat nebo vtáhnout.
+2. **Postavy s touhou, ranou a rozporem**, které film nesoudí: *The Deer Hunter* (100), *Uncut Gems* (98), *There Will Be Blood* (95), *The Florida Project* (96).
+3. **Emoce, která vyplave ze situace.** Může být obrovská i hlasitá, ale nesmí být naordinovaná.
+4. **Vzdor, svoboda, únik** jako častý motor: *One Flew Over the Cuckoo's Nest* (100), *Harold and Maude* (98), *Thelma & Louise* (98), *The Graduate* (99).
 
 #### Tendence
 
-- **Emoce pravdivá vs. tlačená (nejsilnější osa).** Utrpení podané tak, aby divák musel brečet, padá: Dancer in the Dark 45 (kotva), Precious 56, 12 Years a Slave 30 (kotva). Stejně těžká témata podaná suše a bez manipulace stoupají: 4 Months 90, The Hunt 87, Festen 100. Ani režisér nic nezaručuje: von Trier má Melancholii 100, Dogville 75, Dancer 45.
-- **Rodina a vztahy pod tlakem.** Komorní psychologická exploze je silná kotva: Festen, Virginia Woolf, Autumn Sonata, Persona, Cries and Whispers, American Beauty 90 (kotva), Magnolia 90. Bergman komorní 90, Bergman alegorický (The Seventh Seal) 69.
-- **Vzpoura jedince proti systému** s lidským jádrem: Cuckoo's Nest 100, Thelma & Louise 100, Network 90 (kotva).
-- **Kriminálka a thriller jsou doma**, pokud mají styl a postavy: GoodFellas 95, Seven 89, Heat 89, Drive 88, Fargo 86, Reservoir Dogs 86, The Game 90. Čistá akce bez vnitřku je střed: Die Hard 65 (kotva), Predator 59, The Fugitive 70.
-- **Sci-fi s atmosférou a existenciální úzkostí** hodně táhne, i ta mainstreamová: Alien 96, Ex Machina 97, Blade Runner 90, Children of Men 90, Donnie Darko 90 (kotva), Prometheus 85 (o 20+ nad konsenzem), Minority Report 79, Solaris 84, Stalker 90 (kotva). Chytré mechanismy bez duše méně: Inception 66, Dune 75 (kotva), Arrival 74.
-- **Válka jako šílenství a trauma**: Apocalypse Now 100, Deer Hunter 100, Platoon 98, Full Metal Jacket 90.
-- **Naturalismus a dětský pohled** stoupají nad očekávání: The Florida Project 92, The Spirit of the Beehive 71 (konsenzus by dal míň), City of God 100.
-- **Napětí jako fyzický zážitek**: Uncut Gems 93 a The Shining 96 ukazují, že úzkost a chaos mu nevadí, když jsou prožité, ne vykalkulované.
-- **Pomalé a kontemplativní projde, když je to existenciální a lidské**: Taste of Cherry 91, Once Upon a Time in Anatolia 90, The Passenger 90, Beau Travail 91. Pomalé a chladně konceptuální neprojde: Under the Skin 50 (kotva), Tár 49, The Brutalist 52.
+**Tón a emoce (váha velká).** Nejlíp funguje melancholie s teplem nebo s černým humorem. Tma nevadí, když má napětí, krásu nebo lidský náboj: *The Celebration* (99), *Melancholia* (99), *4 Months, 3 Weeks and 2 Days* (92). Dolů jde utrpení vystavené jako důkaz či poučení: *12 Years a Slave* (30, kotva), *Dancer in the Dark* (31), *The Elephant Man* (40), *The Pianist* (50). Protipříklady: přímočaře dojemné *Million Dollar Baby* (86), *The Diving Bell and the Butterfly* (82) a *Precious* (73) neshořely. Sentiment sám není vada, rozhoduje konkrétní člověk.
+
+**Chlad a odstup (váha střední až velká).** Klinický, konceptuální pohled shora sráží: *Tár* (42), *Caché* (41), *Under the Skin* (35), *The Zone of Interest* (66), *The White Ribbon* (69). Ale chladný povrch s hypnotickou atmosférou nebo hrůzou uvnitř vyhrává: *2001: A Space Odyssey* (100), *The Shining* (100), *Ex Machina* (97), *Eyes Wide Shut* (90).
+
+**Tempo (samo skoro nerozhoduje).** Pomalost snese i miluje, když je v ní krajina, ticho a napětí: *Taste of Cherry* (95), *Beau Travail* (95), *Once Upon a Time in Anatolia* (91), *Stalker* (90, kotva), *The Passenger* (92). Stejně bere nervní tlak: *Uncut Gems* (98), *The French Connection* (97), *City of God* (100). Kontemplace s duchovním či poetickým poselstvím je níž: *The Tree of Life* (67), *Wings of Desire* (66), *Spring Summer Fall Winter...and Spring* (70, kotva).
+
+**Realismus vs. stylizace (obojí ano).** Syrovost *Fish Tank* (91), *La Haine* (94) i formální nádhera *Raise the Red Lantern* (100, kotva). Stylizace musí nést svět a pocit; když je vidět hlavně koncept nebo manýra, klesá: *Dogville* (71), *Romeo + Juliet* (66), *Pi* (48). Wong Kar-wai ukazuje rozptyl: *In the Mood for Love* (83) a *2046* (81), ale *Chungking Express* (34).
+
+**Herectví a vztahy (váha velká).** Táhnou ho výkony na ostří a psychologické souboje: *Who's Afraid of Virginia Woolf?* (98), *A Woman Under the Influence* (91), *Autumn Sonata* (91), *Persona* (91), *Network* (94). Výkon sám film nezachrání: *The Master* (71), *Leaving Las Vegas* (65), *Tár* (42). Civilní rozbor manželství je výrazně slabší: *Scenes from a Marriage* (61), *Marriage Story* (54); *A Separation* (73) uprostřed. Romantika s touhou, náhodou a nenaplněním naopak silně: *Before Sunrise* (94), *Her* (97), *Brokeback Mountain* (92), *Past Lives* (88).
+
+**Obraz, zvuk, hudba (váha velká).** Silný obraz a prostor je častý společný jmenovatel špičky. Hudba jako posedlost nebo záchrana funguje: *Amadeus* (99), *The Piano* (96), *The Beat That My Heart Skipped* (95), *Love & Mercy* (94), *Whiplash* (84). Není to jistota: *Almost Famous* (71), *Three Colors: Blue* (74), *Tár* (42). Krásný či velkolepý obraz sám nestačí: *Life of Pi* (30), *The Brutalist* (44).
+
+**Struktura (váha střední).** Mozaika, elipsa i volné plynutí jsou v pohodě: *Pulp Fiction* (100), *Magnolia* (95), *Y tu mamá también* (96). Volná kronika bez náboje ne: *Boyhood* (46). Formální inovace sama body nepřidává: *Citizen Kane* (67), *Rashômon* (58).
+
+**Ambivalence vs. didaktičnost (váha velká).** Otevřenost a morální šeď pomáhají: *Mulholland Dr.* (100), *Unforgiven* (96), *A History of Violence* (93). Teze, alegorie a společenský komentář na tabuli škodí: *V for Vendetta* (36), *American Fiction* (30), *A Clockwork Orange* (39), *Triangle of Sadness* (70). Protipříklady: *Network* (94), *American Beauty* (98), *Parasite* (84), kde komentář nesou živé postavy, vztek a spád.
+
+**Humor (váha střední).** Vřelý, trapný, absurdní a černý, vyrůstající z lidí: *Harold and Maude* (98), *The Band's Visit* (99), *Groundhog Day* (93), *Fargo* (89), *Little Miss Sunshine* (82). Chladná nebo mudrující satira slabší: *Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb* (38), *American Fiction* (30); výjimka *Network* (94). Čistých komedií je v žebříčku málo.
+
+**Žánr.** Žánr není mínus; nízko je žánr bez osobitého světa a postav.
+- *Krimi a thriller:* silná zóna, hlavně když je o lidech a prostředí: *GoodFellas* (96), *Blue Velvet* (93), *Heat* (89), *Drive* (89), *Reservoir Dogs* (88), *No Country for Old Men* (86). Solidní řemeslo *The Fugitive* (76), *Die Hard* (65, kotva).
+- *Puzzle a mindfuck:* nahoře jsou ty, kde je záhada hlavně **nálada, identita nebo bolest**: *Mulholland Dr.* (100), *Donnie Darko* (92), *Oldboy* (87), *Moon* (86). Hádanka jako chytrý mechanismus končí zhruba 76–80: *Fight Club* (80), *The Game* (79), *Inception* (77), *K-PAX* (77), *Eternal Sunshine of the Spotless Mind* (76). Bez silné atmosféry níž: *Pi* (48). Samotný zvrat tedy není důvod k 85+, ale ani ke srážce; poctivý, dobře šlapající puzzle patří do 70, rutinní níž.
+- *Sci-fi:* miluje ho, ale rozptyl je obrovský (34 filmů se štítkem sci-fi, průměr 76, medián 84). Nahoře pohlcující světy a existenciální samota: *Alien* (100), *Blade Runner 2049* (97), *Children of Men* (93), *Dune: Part Two* (93), *Prometheus* (88), *Solaris* (87). Střed *Minority Report* (83), *Blade Runner* (79), *Arrival* (69). Dole akční nebo konceptové béčko: *Waterworld* (52), *Predator* (51), *Upgrade* (32), *Restore Point* (30). Pozor, *The Thing* (55) je nízko navzdory atmosféře.
+- *Velké dobrodružství:* dětské okouzlení má plnou váhu: *Star Wars: Episode VI -Return of the Jedi* (100) stojí nad *Star Wars: Episode V -The Empire Strikes Back* (87). Nostalgii nelze automaticky přenášet na jiné franšízy.
+- *Válka:* jako zážitek a rozklad člověka výborná: *Platoon* (97), *Das Boot* (95), *Full Metal Jacket* (92). Historická svědectví a velké životopisy častěji střed až dno: *Oppenheimer* (60), *Waltz with Bashir* (49); proti tomu *The Last King of Scotland* (78) a *United 93* (77).
+- *Horor, animace, western:* málo dat. Horor jen atmosférický či s monstrem, animace v podstatě *Spirited Away* (81), westerny tři a všechny vysoko.
+
+**Doba a stárnutí (váha střední).** 60. až 80. léta mu nestárnou, pokud působí živě: průměry jsou 82, 84 a 83, u 90. let 84. Osm filmů před rokem 1960 má průměr 63 a nejvýš je *The 400 Blows* (76), dál *Christian* (72). Rok sám není strop: *Persona* (91) i *The Silence* (90) drží. Sráží spíš divadelnost, vysvětlování a úctyhodnost. Nové filmy bonus nemají: 2020+ má průměr 66 ze 14 filmů, od *Dune: Part Two* (93) po *American Fiction* (30).
+
+**Režiséři: nápověda, ne záruka.** Stabilně silní: Forman (100, 99), Nichols (99, 98), Paul Thomas Anderson (95, 95, 94, 81, 71), Ridley Scott (100, 98, 88, 79), Villeneuve (97, 93, 85, 69), Vinterberg (99, 87, 74). Dvojpólový Kubrick (100, 100, 92, 90, 39, 38), Lynch (100, 93, 40), Trier (99, 71, 31), Bergman (91, 91, 90, 90, 61, 56). Fincher stojí spolehlivě na 78–88, Haneke na 41–72.
 
 #### Rozchod s kánonem
 
-- **Satira, groteska a ironický odstup** dopadají špatně i u milovaných autorů. Kubrick má 2001 100, Shining 96 a FMJ s EWS po 90, ale Dr. Strangelove 48 a A Clockwork Orange 46 (konsenzus by dal přes 85). Dál American Fiction 30 a V for Vendetta 35. Výjimky: Network 90 (satira se vzteklým lidským jádrem) a Triangle of Sadness 72.
-- **Chladná distance a intelektuální hra s divákem:** Caché 42 (ale Haneke Amour 76), Under the Skin 50 (ale Glazer Zone of Interest 77).
-- **Hravá, poetická, rozvláčně snivá forma:** Wings of Desire 67 (konsenzus 85+), Chungking Express 54 (ale In the Mood for Love a 2046 po 75), Life of Pi 58, The Tree of Life 68.
-- **„Důležitý" oscarový historický film:** 12 Years a Slave 30, The Last King of Scotland 40 (kotva), Brutalist 52, Oppenheimer 70 (kotva). The Pianist 73 a United 93 70 se drží ve středu.
-- **Klasici před rokem 1960** sedí solidně, ale ne nahoře: 400 Blows 78, Vertigo 77, Citizen Kane 71, Rashomon a Ikiru 68, Apur Sansar 61. Není to strop. Šedesátky už na vrchol dosáhnou (Graduate, Virginia Woolf, Persona) a The Godfather (1972) dostal jen 70 (kotva). Rozhoduje tedy živost zážitku, ne rok.
-- **Nostalgie mládí** tlačí nahoru: Return of the Jedi 100, Waterworld 63, K-PAX 71.
+Pověst body nepřidává, ale ani neubírá; spousta kánonu je na stovce. Pod pověstí jsou hlavně:
+- **Klasika a „důležité" filmy:** *Vertigo* (68), *Citizen Kane* (67), *Ikiru* (59), *Rashômon* (58), *The Seventh Seal* (56), *Apur Sansar* (45).
+- **Uznávané 70. roky, které ho nevzaly naplno:** *The Godfather* (80, kotva), *Taxi Driver* (72), *The Conversation* (69), *Dog Day Afternoon* (64).
+- **Festivaloví a kritičtí miláčci:** *Boyhood* (46), *The Brutalist* (44), *Tár* (42), *Caché* (41), *Under the Skin* (35), *Chungking Express* (34).
+- **Opačně, nad běžným konsenzem:** *Prometheus* (88), *Love & Mercy* (94), *The Beat That My Heart Skipped* (95), *The Band's Visit* (99), *Star Wars: Episode VI -Return of the Jedi* (100).
 
 #### Kalibrace škály
 
-Neviděný průměrný solidní film začíná **~60–65**. Pásma podle kotev: **100** = srdeční filmy (Cuckoo's Nest, Paris Texas, Festen), **90** = silná láska (American Beauty, Network, Donnie Darko, Stalker), **80** = velmi dobré (A Separation), **70–75** = respekt bez nadšení (Godfather, Oppenheimer, Dune), **65** = příjemný žánr (Die Hard), **45–50** = nesedí (Under the Skin, Dancer in the Dark), **30–40** = odpor (12 Years a Slave, Last King of Scotland). Horní třetina žebříčku je hustá (přes 60 filmů v pásmu 85–100), takže Bob rozlišuje hlavně nahoře. Na 90+ potřebuje film konkrétní důvod z Jádra. Vysoký kritický konsenzus sám o sobě dává spíš 70–78.
+Filmové kotvy: 100 (#13), 90 (#66), 80 (#105), 70 (#134), 65 (#148), 30 (#176). Zbytek je dopočet, takže rozdíl 2–3 bodů nic neznamená a pořadí je přesnější. Prvních 15 filmů má shodně 100.
+
+Rozložení 179 filmů: 90+ má 67, 80–89 má 39, 70–79 má 29, 60–69 má 17, 50–59 má 8, 40–49 má 8 a pod 40 je 11. Medián je 84, ale **jde o filmy, které si sám vybral, a hodně z nich jsou milované**. Medián se proto nesmí přenášet na databázi: neviděný průměrný solidní film začíná **kolem 60–65** a nahoru i dolů jde až za konkrétní důvody.
+
+- **95–100** životní film: svět, postavy i emoce naráz. U neviděného vzácně.
+- **88–94** silný zásah, víc blízkých sousedů nahoře.
+- **80–87** výborný, chce ho vidět, drobná výhrada.
+- **70–79** dobrý, zajímavý, ale nepohltil (chytrý puzzle, uznávaný art).
+- **60–69** solidní řemeslo nebo respekt bez lásky.
+- **45–59** nesedlo, zestárlo, chladné nebo rutinní.
+- **30–44** aktivně míjí: teze, vystavené utrpení, póza, prázdná akce. Pod 30 v žebříčku nic není, pro opravdu slabé filmy je tam ale místo.
+
+Mezi #148 a #176 padá skóre z 65 na 30 během 28 míst, takže čísla v tomhle pásmu jsou roztažená a nejistá. Používej celou škálu, neshlukuj vše kolem 70.
 
 #### Seriály a dokumenty
 
-Seriály: Dekalog 90 (kotva), Vinyl 75 (kotva), Babylon Berlin 30 (kotva, přestože má IMDb 8.4). Platí stejná osa jako u filmů: komorní morální drama vede, vyleštěná žánrová dobovka bez pravdivého jádra padá na dno. Dokumenty mají úzké pásmo 70–75: Grizzly Man 75 (kotva), Man on Wire 72, Koyaanisqatsi 70 (kotva). Portrét posedlého člověka vede před čistě smyslovou formou. Neviděný dokument proto odhaduj kolem 65–72 a nad 80 jen výjimečně.
+Každý druh má jen tři tituly a vlastní škálu, takže jde o náznaky. **Seriály:** *Dekalog* (90, kotva), *Vinyl* (75, kotva), *Babylon Berlin* (30, kotva). Morálně otevřené lidské příběhy a hudební energie fungují víc než výpravná historická krimi; z jednoho propadáku ale nedělej pravidlo o seriálech ani o historii. **Dokumenty:** *Grizzly Man* (75, kotva), *Man on Wire* (72), *Koyaanisqatsi - Life Out of Balance* (70, kotva). Posedlý jednotlivec na hraně a čistě audiovizuální zážitek fungují podobně dobře, úzké pásmo 70–75 o stropu nic neříká. Na politické, přírodní a výkladové dokumenty data nejsou.
 
 #### Nejistoty
 
-- 17 filmů na 100 má dopočtené skóre (nad nejvyšší kotvou se dopočet nerozlišuje), takže jejich vzájemné pořadí znamená víc než samotné číslo.
-- Pásmo 85–90 se dopočítává mezi dvěma kotvami 90 (Donnie Darko, Stalker), takže 4 Bergmani a dalších asi 20 filmů mají 90 „zadarmo". Skutečná diferenciace uvnitř pásma je neznámá.
-- Komedie, animace, horor, muzikál a neanglofonní mainstream mají v žebříčku 1–3 zástupce. Tendence jsou tam slabé.
-- Satira dopadá nízko jen v 5 případech a Network jde proti. Za pravidlo ji neber, je to spíš podezření.
-- Seriály a dokumenty mají po třech titulech, takže jde o odhad, ne profil.
+- **Stejný režisér, opačný výsledek** (Kubrick, Lynch, Trier, Linklater, Ang Lee): jméno režiséra nesmí samo zvednout ani srazit odhad.
+- **Těžko vysvětlitelné výjimky:** *Chungking Express* (34), *The Thing* (55), *The Elephant Man* (40), *Apur Sansar* (45) by podle jiných tendencí mohly být výš; *Prometheus* (88) níž. Ber je jako sousedy, ne jako zákon.
+- **Teze vs. vášeň:** hranice mezi *Network* (94) a *American Fiction* (30) se dá předem odhadnout jen zhruba.
+- **Málo dat:** film před rokem 1960 (8), horor (7), western (3), animace (2), muzikál (1), česká tvorba (*Christian* (72), *Restore Point* (30)), superhrdinové a komiks, čistá komedie, rodinný film, němý film (0).
+- **Výběrové zkreslení:** průměrné a slabé žánrovky Bob většinou nezařadil. U puzzle thrillerů a sci-fi, kterých v databázi přibývá, proto žebříček ukazuje spíš to lepší z žánru; neznámý kus bez silných sousedů drž u 55–68.
 <!-- ZEBRICEK-PROFIL:END -->
 
 Estetický profil – hudba (rock, soul, folk, psychedelie)

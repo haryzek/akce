@@ -27,7 +27,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Robert Aramayo, Maxine Peake, Somerled Campbell, Michael Dylan, David Carlyle, Christina Ashford, Scott Ellis Watson, Sanjeev Kohli, Steven Cree, Ethan Stewart",
+      "scenar": "Kirk Jones",
+      "kamera": "James Blann"
     },
     {
       "nazevCz": "Pouta",
@@ -54,7 +57,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic, Slovakia"
+      "zeme": "Czech Republic, Slovakia",
+      "hraji": "Ondřej Malý, Kristína Farkašová, Martin Finger, Lukáš Latinák, Oldřich Kaiser, Ivana Uhlířová, Roman Zach, Iva Pazderková, Jiří Štrébl, Jana Janěková",
+      "scenar": "Ondřej Štindl",
+      "kamera": "Jaromír Kačer"
     },
     {
       "nazevCz": "Volha",
@@ -81,7 +87,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic"
+      "zeme": "Czech Republic",
+      "hraji": "Kryštof Hádek, Tomáš Jeřábek, Anna Geislerová, Klára Melíšková, Stanislav Majer, Eliska Krenková, Jiří Lábus, Jiří Dvořák, Bohumil Klepl, Martin Pechlát",
+      "scenar": "Jan Pachl, Jan Novák, Karel Hynie",
+      "kamera": "Marek Janda"
     },
     {
       "nazevCz": "Velryba",
@@ -108,7 +117,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Brendan Fraser, Hong Chau, Sadie Sink, Samantha Morton, Ty Simpkins",
+      "scenar": "Samuel D. Hunter",
+      "kamera": "Matthew Libatique"
     },
     {
       "nazevCz": "V ústech šílenství",
@@ -135,7 +147,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Canada, United States"
+      "zeme": "Canada, United States",
+      "hraji": "Sam Neill, Jürgen Prochnow, David Warner, John Glover, Charlton Heston, Julie Carmen, Bernie Casey, Frances Bay, Norbert Grupe, Hayden Christensen",
+      "scenar": "Michael De Luca",
+      "kamera": "Gary B. Kibbe"
     },
     {
       "nazevCz": "Katka",
@@ -162,7 +177,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic"
+      "zeme": "Czech Republic",
+      "hraji": "Katerina Bradácová",
+      "scenar": "Helena Třeštíková",
+      "kamera": "Kristián Hynek, Martin Kubala, Ferdinand Mazurek, Brano Pazitka, Vlastimil Hamerník, Tomáš Třeštík, Miroslav Souček"
     },
     {
       "nazevCz": "Kurz sebeovládání",
@@ -189,7 +207,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Adam Sandler, Jack Nicholson, Marisa Tomei, John Turturro, Luis Gómez, Jonathan Loughran, Kurt Fuller, Krista Allen, January Jones, Woody Harrelson",
+      "scenar": "David Dorfman",
+      "kamera": "Donald McAlpine"
     },
     {
       "nazevCz": "Ta nejmladší",
@@ -216,7 +237,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "France, Germany"
+      "zeme": "France, Germany",
+      "hraji": "Nadia Melliti, Ji-min Park, Rita Benmannana, Mélissa Guers, Mouna Soualem",
+      "scenar": "Hafsia Herzi",
+      "kamera": null
     },
     {
       "nazevCz": "Bláznivě",
@@ -243,7 +267,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Italy"
+      "zeme": "Italy",
+      "hraji": "Edoardo Leo, Pilar Fogliati, Emanuela Fanelli, Maria Chiara Giannetta, Claudia Pandolfi, Vittoria Puccini, Marco Giallini, Maurizio Lastrico, Rocco Papaleo, Claudio Santamaria",
+      "scenar": "Paolo Costella",
+      "kamera": null
     },
     {
       "nazevCz": "36 komnat Šaolinu",
@@ -270,7 +297,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Hong Kong"
+      "zeme": "Hong Kong",
+      "hraji": "Gordon Liu, Lo Lieh, Wong Yue, Henry Yu Yang, Norman Chui, Wu Hang-Sheng, Lau Kar-wing, Hoi Sang Lee",
+      "scenar": "Ni Kuang",
+      "kamera": "Arthur Wong"
     },
     {
       "nazevCz": "Tmavomodrý svět",
@@ -297,7 +327,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic, United Kingdom, Germany, Denmark, Italy, France, United States"
+      "zeme": "Czech Republic, United Kingdom, Germany, Denmark, Italy, France, United States",
+      "hraji": "Tara Fitzgerald, Charles Dance, Ondřej Vetchý, Oldřich Kaiser, Kryštof Hádek, Linda Rybová, David Novotný, Miroslav Táborský, Thure Riefenstein, Anna Massey",
+      "scenar": "Zdeněk Svěrák",
+      "kamera": "Vladimír Smutný"
     },
     {
       "nazevCz": "Bod obnovy",
@@ -324,7 +357,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic, Slovakia, Poland, Serbia"
+      "zeme": "Czech Republic, Slovakia, Poland, Serbia",
+      "hraji": "Andrea Mohylová, Matěj Hádek, Václav Neužil, Milan Ondrík, Karel Dobrý, Agáta Červinková, Katarzyna Zawadzka, Jan Vlasák, Iveta Dušková, Richard Stanke",
+      "scenar": "Zdeněk Jecelín, Robert Hloz, Tomislav Čečka",
+      "kamera": "Filip Marek"
     },
     {
       "nazevCz": "Drahé tety a já",
@@ -351,7 +387,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Nataša Gollová, Iva Janžurová, Jiří Hrzán, Ota Sklenčka, Svatopluk Beneš, Jan Faltýnek, Miriam Kantorková, Jan Skopeček, Josef Hlinomaz, Mirko Musil",
+      "scenar": "Zdeněk Podskalský",
+      "kamera": "Miroslav Ondříček"
     },
     {
       "nazevCz": "Svatební cesta do Jiljí",
@@ -378,7 +417,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Libuše Šafránková, Josef Abrhám, Zdeněk Svěrák, Jiří Kodet, Václav Vydra, Josef Větrovec, Ladislav Smoljak, Jan Skopeček, Karel Augusta, Vlastimil Bedrna",
+      "scenar": "Miroslav Skála",
+      "kamera": "Jiří Tarantík"
     },
     {
       "nazevCz": "Malá mořská víla",
@@ -405,7 +447,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Miroslava Šafránková, Radovan Lukavský, Petr Svojtka, Marie Rosůlková, Milena Dvorská, Libuše Šafránková, Jiří Ornest, Dagmar Patrasová, Alexej Okuněv, Jaroslava Schallerová",
+      "scenar": "Karel Kachyňa, Ota Hofman",
+      "kamera": "Jaroslav Kučera"
     },
     {
       "nazevCz": "Světáci",
@@ -432,7 +477,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Jiří Sovák, Jan Libíček, Jiřina Bohdalová, Jiřina Jirásková, Iva Janžurová, Oldřich Nový, Ilja Prachař, Vladimír Menšík, Otto Šimánek, Jaroslav Moučka",
+      "scenar": "Vratislav Blažek",
+      "kamera": "František Valert"
     },
     {
       "nazevCz": "Bílá paní",
@@ -459,7 +507,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Vlastimil Brodský, Rudolf Hrušínský, Miloš Kopecký, Irena Kačírková, Jiřina Bohdalová, Josef Bek, Čestmír Řanda, Václav Voska, Vlasta Chramostová, Vladimír Hlavatý",
+      "scenar": "Karel Michal, Zdeněk Podskalský",
+      "kamera": "František Valert"
     },
     {
       "nazevCz": "Anděl Exit",
@@ -486,7 +537,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic"
+      "zeme": "Czech Republic",
+      "hraji": "Klára Issová, Zuzana Stivínová, Pavel Zajíček, Pavel Landovský, Eva Holubová, Věra Galatíková, Veronika Žilková, Martin Sitta, Markéta Tannerová, Jan Čechtický",
+      "scenar": "Jáchym Topol, Vladimír Michálek",
+      "kamera": "Martin Strba, Jan Malíř"
     },
     {
       "nazevCz": "Perníková věž",
@@ -513,7 +567,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic"
+      "zeme": "Czech Republic",
+      "hraji": "Jan Dolanský, Radek Kuchař, Michal Dočolomanský, Vítězslav Jandák, Dorota Nvotová, Tomáš Vorel, Zdeněk Vencl, Jiří Schmitzer, Otakáro Schmidt, Vladimír Marek",
+      "scenar": "Martin Němec",
+      "kamera": "Richard Řeřicha"
     },
     {
       "nazevCz": "Smrt krásných srnců",
@@ -540,7 +597,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Karel Heřmánek, Jiří Strach, Lubor Tokoš, Zuzana Geislerová, Marta Vančurová, Rudolf Hrušínský, Jan Jirásek, Jiří Krampol, Oldřich Vlach, Jan Přeučil",
+      "scenar": "Karel Kachyňa, Ota Pavel, Dušan Hamšík",
+      "kamera": "Vladimír Smutný"
     },
     {
       "nazevCz": "Příběhy obyčejného šílenství",
@@ -567,7 +627,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic, Germany, Slovakia"
+      "zeme": "Czech Republic, Germany, Slovakia",
+      "hraji": "Ivan Trojan, Zuzana Šulajová, Miroslav Krobot, Jiří Bartoška, Nina Divíšková, Karel Heřmánek, Zuzana Stivínová, Zuzana Bydžovská, Jana Hubinská, Marta Sládečková",
+      "scenar": "Petr Zelenka",
+      "kamera": "Miro Gábor"
     },
     {
       "nazevCz": "Sněženky a machři",
@@ -594,7 +657,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Václav Kopta, Michal Suchánek, Radoslav Brzobohatý, Veronika Freimanová, Eva Jeníčková, Valentina Thielová, Jan Antonín Duchoslav, Filip Smoljak, Jiřina Jelenská, Dan Šedivák",
+      "scenar": "Radek John, Ivo Pelant",
+      "kamera": "Richard Valenta"
     },
     {
       "nazevCz": "Jedna ruka netleská",
@@ -621,7 +687,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic"
+      "zeme": "Czech Republic",
+      "hraji": "Jiří Macháček, Ivan Trojan, Klára Pollertová, Jan Tříska, Vladimír Dlouhý, Radek Holub, Tatiana Vilhelmová, David Matásek, Lenka Krobotová, Marek Taclík",
+      "scenar": "David Ondříček, Jiří Macháček",
+      "kamera": "Richard Řeřicha"
     },
     {
       "nazevCz": "Skřítek",
@@ -648,7 +717,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic"
+      "zeme": "Czech Republic",
+      "hraji": "Bolek Polívka, Eva Holubová, Jiří Macháček, Marika Procházková, Milan Šteindler, Ivana Chýlková, Tomáš Hanák, Jan Kraus, Petr Čtvrtníček, Tomáš Vorel",
+      "scenar": "Tomáš Vorel",
+      "kamera": "Marek Jícha"
     },
     {
       "nazevCz": "Cesta z města",
@@ -675,7 +747,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic"
+      "zeme": "Czech Republic",
+      "hraji": "Tomáš Hanák, Michal Vorel, Luba Skořepová, Bolek Polívka, Eva Holubová, Milan Šteindler, Daniela Kolářová, Jiří Ornest, Leoš Suchařípa, Petr Čtvrtníček",
+      "scenar": "Tomáš Vorel, Barbora Nimcová, Petr Jarchovský, Ondřej Trojan, Jan Gogola, David Holub",
+      "kamera": "Marek Jícha"
     },
     {
       "nazevCz": "Cesta do lesa",
@@ -702,7 +777,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic"
+      "zeme": "Czech Republic",
+      "hraji": "Anna Linhartová, Tomáš Hanák, Bolek Polívka, Eva Holubová, Jiří Schmitzer, Marie Štípková, Milan Šteindler, David Vávra, Tomáš Vaněk, Václav Marhoul",
+      "scenar": "Tomáš Vorel, Barbora Nimcová",
+      "kamera": "Tomáš Vorel"
     },
     {
       "nazevCz": "Slavnosti sněženek",
@@ -729,7 +807,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Rudolf Hrušínský, Jaromír Hanzlík, Josef Somr, Petr Čepek, Miloslav Štibich, Petr Brukner, Rudolf Hrušínský Jr., Eugen Jegorov, Jiří Schmitzer, Blažena Holišová",
+      "scenar": "Bohumil Hrabal, Jiří Menzel",
+      "kamera": "Jiří Macák"
     },
     {
       "nazevCz": "Za trnkovým keřem",
@@ -756,7 +837,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Gustáv Valach, Tomáš Holý, Jana Brejchová, Josef Kemr, František Hanus, Václav Sloup, Jiří Pleskot, Adolf Filip, Eva Jiroušková, Ladislav Frej",
+      "scenar": "Václav Gajer, Josef Pohl",
+      "kamera": "Rudolf Milič"
     },
     {
       "nazevCz": "Pod Jezevčí skálou",
@@ -783,7 +867,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Gustáv Valach, Tomáš Holý, Jana Brejchová, Josef Vinklář, Zdeněk Buchvaldek, Jan Pohan, Milan Kindl, Vladimír Míka, Karel Bélohradsky",
+      "scenar": "Václav Gajer, Josef Pohl",
+      "kamera": "Rudolf Milič"
     },
     {
       "nazevCz": "Sedm životů",
@@ -810,7 +897,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Rosario Dawson, Michael Ealy, Barry Pepper, Woody Harrelson, Will Smith, Robinne Lee, Bill Smitrovich, Gina Hecht, Octavia Spencer, Sarah Jane Morris",
+      "scenar": "Grant Nieporte",
+      "kamera": "Philippe Le Sourd"
     },
     {
       "nazevCz": "Nejvyšší nabídka",
@@ -837,7 +927,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Italy"
+      "zeme": "Italy",
+      "hraji": "Geoffrey Rush, Jim Sturgess, Sylvia Hoeks, Donald Sutherland, Philip Jackson, Dermot Crowley, Kiruna Stamell, Liya Kebede, Gen Seto, John Benfield",
+      "scenar": "Giuseppe Tornatore",
+      "kamera": "Fabio Zamarion"
     },
     {
       "nazevCz": "Žert",
@@ -864,7 +957,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Josef Somr, Věra Křesadlová, Jaromír Hanzlík, Michal Pavlata, Josef Žluťák Hrubý, Jana Andresíková, Petr Pelzer, Vladimír Drha, Bohuslav Čáp, Iva Janžurová",
+      "scenar": "Jaromil Jireš, Milan Kundera",
+      "kamera": "Jan Čuřík"
     },
     {
       "nazevCz": "Já, truchlivý bůh",
@@ -891,7 +987,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Miloš Kopecký, Pavel Landovský, Jiřina Jirásková, Zdeněk Kryzánek, Milivoj Uzelac, Ilona Jirotková, Antonín Kachlík, Dana Syslová, Ivana Mixová, Pavla Maršálková",
+      "scenar": "Milan Kundera, Antonín Kachlík",
+      "kamera": "Jan Němeček"
     },
     {
       "nazevCz": "Na samotě u lesa",
@@ -918,7 +1017,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Josef Kemr, Zdeněk Svěrák, Daniela Kolářová, Ladislav Smoljak, Jan Tříska, Václav Trégl, Míla Myslíková, Vlastimil Brodský, Jaroslav Weigel, Naďa Urbánková",
+      "scenar": "Ladislav Smoljak, Zdeněk Svěrák",
+      "kamera": "Jaromír Šofr"
     },
     {
       "nazevCz": "Intimní osvětlení",
@@ -945,7 +1047,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Věra Křesadlová, Jan Vostrčil, Vlastimila Vlková, Jiří Růžička Sr., Karel Blažek, Zdeněk Bezušek, Jaroslava Štědrá, Karel Uhlík, Dagmar Ředinová, Miroslav Cvrk",
+      "scenar": "Ivan Passer, Jaroslav Papoušek, Václav Šašek",
+      "kamera": "Miroslav Ondříček, Josef Střecha"
     },
     {
       "nazevCz": "Černý Petr",
@@ -972,7 +1077,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Vladimír Pucholt, Pavel Sedláček, Jan Vostrčil, Jaroslav Bendl, Josef Abrhám, Ladislav Jakim, Josef Koza, Antonín Pokorný, Susan Kodicek, Jaroslav Kladrubský",
+      "scenar": "Miloš Forman, Jaroslav Papoušek",
+      "kamera": "Jan Němeček"
     },
     {
       "nazevCz": "Kristián",
@@ -999,7 +1107,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Oldřich Nový, Adina Mandlová, Nataša Gollová, Raoul Schránil, Bedrich Veverka, Jára Kohout, Anna Steimarová, Jaroslav Marvan, Čeněk Šlégl, Josef Bělský",
+      "scenar": "Josef Gruss, Eduard Šimáček, Martin Frič, Yvan Noé",
+      "kamera": "Ferdinand Pečenka"
     },
     {
       "nazevCz": "Saturnin",
@@ -1026,7 +1137,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czech Republic"
+      "zeme": "Czech Republic",
+      "hraji": "Oldřich Vízner, Ondřej Havelka, Lucie Zedníčková, Milan Lasica, Lubomír Lipský, Jana Synková, Petr Vacek, Jitka Molavcová, Ladislav Gerendáš, Jiří Bruder",
+      "scenar": "Jiří Věrčák, Magdalena Wagnerová",
+      "kamera": "Josef Spelda"
     },
     {
       "nazevCz": "Rozmarné léto",
@@ -1053,7 +1167,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Rudolf Hrušínský, Míla Myslíková, Vlastimil Brodský, František Řehák, Jana Preissová, Jiří Menzel, Bohuš Záhorský, Pavel Bošek, Karel Engel, Jaroslav Tomsa",
+      "scenar": "Václav Nývlt, Jiří Menzel",
+      "kamera": "Jaromír Šofr"
     },
     {
       "nazevCz": "Adéla ještě nevečeřela",
@@ -1080,7 +1197,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Rudolf Hrušínský, Michal Dočolomanský, Miloš Kopecký, Naďa Konvalinková, Olga Schoberová, Ladislav Pešek, Václav Lohniský, Květa Fialová, Martin Růžek, Karel Effa",
+      "scenar": "Jiří Brdečka, Oldřich Lipský",
+      "kamera": "Jaroslav Kučera"
     },
     {
       "nazevCz": "Tři barvy: Modrá",
@@ -1107,7 +1227,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "France, Poland, Switzerland"
+      "zeme": "France, Poland, Switzerland",
+      "hraji": "Juliette Binoche, Emmanuelle Riva, Julie Delpy, Benoît Régent, Florence Pernel, Guillaume de Tonquédec, Claude Duneton, Florence Vignon, Hélène Vincent, Hugues Quester",
+      "scenar": "Krzysztof Kieślowski, Krzysztof Piesiewicz, Sławomir Idziak, Agnieszka Holland, Edward Żebrowski",
+      "kamera": "Sławomir Idziak"
     },
     {
       "nazevCz": "Tři barvy: Bílá",
@@ -1134,7 +1257,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "France, Switzerland, Poland"
+      "zeme": "France, Switzerland, Poland",
+      "hraji": "Zbigniew Zamachowski, Julie Delpy, Janusz Gajos, Jerzy Stuhr, Aleksander Bardini, Juliette Binoche, Cezary Harasimowicz, Grzegorz Warchoł, Jerzy Nowak, Jerzy Trela",
+      "scenar": "Krzysztof Kieślowski, Krzysztof Piesiewicz, Agnieszka Holland, Edward Klosinski, Edward Żebrowski, Marcin Latałło",
+      "kamera": "Edward Klosinski"
     },
     {
       "nazevCz": "Tři barvy: Červená",
@@ -1161,7 +1287,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "France, Switzerland, Poland"
+      "zeme": "France, Switzerland, Poland",
+      "hraji": "Irène Jacob, Jean-Louis Trintignant, Samuel Le Bihan, Julie Delpy, Juliette Binoche, Jean-Pierre Lorit, Benoît Régent, Zbigniew Zamachowski, Roland Carey, Neige Dolsky",
+      "scenar": "Krzysztof Kieślowski, Krzysztof Piesiewicz",
+      "kamera": "Piotr Sobociński"
     },
     {
       "nazevCz": "Madagaskar",
@@ -1188,7 +1317,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Chris Rock, Ben Stiller, David Schwimmer",
+      "scenar": "Eric Darnell, Tom McGrath, Mark Burton",
+      "kamera": null
     },
     {
       "nazevCz": "Ex Machina",
@@ -1215,7 +1347,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Alicia Vikander, Corey Johnson, Domhnall Gleeson, Oscar Isaac, Sonoya Mizuno, Chelsea Li, Evie Wray, Tiffany Pisani, Deborah Rosan, Gana Bayarsaikhan",
+      "scenar": "Alex Garland",
+      "kamera": "Rob Hardy"
     },
     {
       "nazevCz": "Válka světů",
@@ -1242,7 +1377,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Tom Cruise, Dakota Fanning, Justin Chatwin, Miranda Otto, Tim Robbins, Rick Gonzalez, Lenny Venito, Lisa Ann Walter, David Alan Basche, Amy Ryan",
+      "scenar": "Josh Friedman, David Koepp",
+      "kamera": "Janusz Kamiński"
     },
     {
       "nazevCz": "Love & Mercy",
@@ -1269,7 +1407,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Brett Davern, Elizabeth Banks, Graham Rogers, John Cusack, Kenny Wormald, Paul Dano, Paul Giamatti, Jake Abel, Joanna Going, Bill Camp",
+      "scenar": "Oren Moverman, Michael Alan Lerner",
+      "kamera": "Robert Yeoman"
     },
     {
       "nazevCz": "Pátrání po Sugar Manovi",
@@ -1296,7 +1437,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Sweden, United Kingdom, Finland"
+      "zeme": "Sweden, United Kingdom, Finland",
+      "hraji": "Rodriguez, Stephen &apos;Sugar&apos; Segerman, Dennis Coffey",
+      "scenar": "Malik Bendjelloul",
+      "kamera": null
     },
     {
       "nazevCz": "Kill Bill",
@@ -1323,7 +1467,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Uma Thurman, Lucy Liu, Vivica A. Fox, Daryl Hannah, David Carradine, Michael Madsen, Julie Dreyfus, Chiaki Kuriyama, Sonny Chiba, Gordon Liu",
+      "scenar": "Quentin Tarantino",
+      "kamera": "Robert Richardson"
     },
     {
       "nazevCz": "Kill Bill 2",
@@ -1350,7 +1497,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Uma Thurman, David Carradine, Lucy Liu, Vivica A. Fox, Michael Madsen, Daryl Hannah, Gordon Liu, Michael Parks, Samuel L. Jackson, Perla Haney-Jardine",
+      "scenar": "Quentin Tarantino",
+      "kamera": "Robert Richardson"
     },
     {
       "nazevCz": "Pro pár dolarů navíc",
@@ -1377,7 +1527,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Italy, Spain, West Germany"
+      "zeme": "Italy, Spain, West Germany",
+      "hraji": "Clint Eastwood, Lee Van Cleef, Gian Maria Volonte, Mario Brega, Luigi Pistilli, Klaus Kinski, Joseph Egger, Benito Stefanelli, Aldo Sambrell, Lorenzo Robledo",
+      "scenar": "Luciano Vincenzoni, Sergio Donati, Sergio Leone, Fernando Di Leo",
+      "kamera": "Massimo Dallamano"
     },
     {
       "nazevCz": "Miami Vice",
@@ -1404,7 +1557,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States, Germany"
+      "zeme": "United States, Germany",
+      "hraji": "Colin Farrell, Jamie Foxx, Gong Li, Naomie Harris, Ciarán Hinds, Barry Shabaka Henley, Justin Theroux, John Ortiz, Luis Tosar, Oleg Taktarov",
+      "scenar": "Michael Mann",
+      "kamera": "Dion Beebe"
     },
     {
       "nazevCz": "The Offer",
@@ -1431,7 +1587,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States, United Kingdom, Italy, Canada"
+      "zeme": "United States, United Kingdom, Italy, Canada",
+      "hraji": "Miles Teller, Matthew Goode, Giovanni Ribisi, Colin Hanks, Dan Fogler, Juno Temple, Burn Gorman",
+      "scenar": "Michael Tolkin",
+      "kamera": null
     },
     {
       "nazevCz": "Clarksonova farma",
@@ -1458,7 +1617,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Jeremy Clarkson, Kaleb Cooper, Charlie Ireland",
+      "scenar": null,
+      "kamera": null
     },
     {
       "nazevCz": "Babylon Berlin",
@@ -1485,7 +1647,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Germany"
+      "zeme": "Germany",
+      "hraji": "Volker Bruch, Liv Lisa Fries, Benno Fürmann, Hannah Herzsprung, Matthias Brandt, Lars Eidinger, Fritzi Haberlandt, Sebastian Urzendowsky, Karl Markovics, Christian Friedel",
+      "scenar": "Tom Tykwer, Achim von Borries, Hendrik Handloegten",
+      "kamera": "Bernd Fischer, Frank Griebe, Philipp Haberlandt"
     },
     {
       "nazevCz": "Chalupáři",
@@ -1512,7 +1677,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Jiří Sovák, Josef Kemr, Jana Hlaváčová, Josef Vinklář, Jiří Schmitzer, Jiřina Bohdalová, Ilja Prachař, Josef Větrovec, Mahulena Bočanová, František Filipovský",
+      "scenar": "František Vlček, Václav Pavel Borovička",
+      "kamera": "Rudolf Stahl"
     },
     {
       "nazevCz": "Vinyl",
@@ -1539,7 +1707,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Bobby Cannavale, Olivia Wilde, Ray Romano, Ato Essandoh, Max Casella, P.J. Byrne, J. C. MacKenzie, Birgitte Hjort Sørensen, Juno Temple, Jack Quaid",
+      "scenar": "Rich Cohen, Mick Jagger, Martin Scorsese",
+      "kamera": null
     },
     {
       "nazevCz": "Merlin",
@@ -1566,7 +1737,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Sam Neill, Daniel Brocklebank, Miranda Richardson, Isabella Rossellini, Martin Short, Helena Bonham Carter, Rutger Hauer, James Earl Jones, John Gielgud, Billie Whitelaw",
+      "scenar": "David Stevens",
+      "kamera": "Sergey Kozlov"
     },
     {
       "nazevCz": "Bad Thoughts",
@@ -1593,7 +1767,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Tom Segura, Robert Iler, Johnny Pemberton",
+      "scenar": "Tom Segura",
+      "kamera": null
     },
     {
       "nazevCz": "Volání rodu",
@@ -1620,7 +1797,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-08",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Jiří Bartoška, Ludvík Hradílek, Gabriela Osvaldová, Milada Janderová-Kratochvílová, Vladimír Hrabánek, Jaroslava Pokorná, Miroslav Moravec, Vladimír Kudla, Jiří Wohanka, Ivo Hrdina",
+      "scenar": "Milan Pavlík",
+      "kamera": "Jiří Macák"
     },
     {
       "nazevCz": "Paprika",
@@ -1647,7 +1827,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Japan"
+      "zeme": "Japan",
+      "hraji": "Megumi Hayashibara, Tôru Emori, Katsunosuke Hori",
+      "scenar": "Satoshi Kon, Seishi Minakami",
+      "kamera": "Michiya Katō"
     },
     {
       "nazevCz": "Je těžké být bohem",
@@ -1674,7 +1857,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Russia"
+      "zeme": "Russia",
+      "hraji": "Leonid Yarmolnik, Yuriy Tsurilo, Evgeniy Gerchakov, Valentin Golubenko, Yevgeny Vazhenin, Pyotr Merkuryev, Valery Boltyshev, Mikhail Guro, Yuriy Dumchev, Juris Lautsinsh",
+      "scenar": "Aleksei Yuryevich German, Svetlana Karmalita, Boris Strugatsky, Arkady Strugatsky",
+      "kamera": "Vladimir Ilin, Yuri Klimenko"
     },
     {
       "nazevCz": "Aniara",
@@ -1701,7 +1887,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Sweden, Denmark, United States"
+      "zeme": "Sweden, Denmark, United States",
+      "hraji": "Emelie Garbers, Bianca Cruzeiro, Arvin Kananian, Anneli Martini, Jennie Silfverhjelm, Emma Broomé, Jamil Drissi, Leon Jiber, Peter Carlberg, Juan Rodríguez",
+      "scenar": "Pella Kågerman, Hugo Lilja",
+      "kamera": "Sophie Winqvist Loggins"
     },
     {
       "nazevCz": "Coherence",
@@ -1728,7 +1917,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Emily Baldoni, Nicholas Brendon, Elizabeth Gracen, Lorene Scafaria, Maury Sterling",
+      "scenar": "James Ward Byrkit",
+      "kamera": "Nic Sadler"
     },
     {
       "nazevCz": "Temné město",
@@ -1755,7 +1947,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Australia, United States"
+      "zeme": "Australia, United States",
+      "hraji": "Rufus Sewell, William Hurt, Kiefer Sutherland, Jennifer Connelly, Richard O'Brien, Bruce Spence, Melissa George, David Wenham, Ian Richardson, Colin Friels",
+      "scenar": "David S. Goyer, Lem Dobbs, Alex Proyas",
+      "kamera": "Dariusz Wolski"
     },
     {
       "nazevCz": "High Life",
@@ -1782,7 +1977,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France, United Kingdom, Germany, Poland, United States"
+      "zeme": "France, United Kingdom, Germany, Poland, United States",
+      "hraji": "Robert Pattinson, Mia Goth, Juliette Binoche, André 3000, Lars Eidinger, Agata Buzek, Claire Tran, Victor Banerjee",
+      "scenar": "Claire Denis, Jean-Pol Fargeau",
+      "kamera": "Yorick Le Saux"
     },
     {
       "nazevCz": "Svět na drátě",
@@ -1809,7 +2007,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "West Germany"
+      "zeme": "West Germany",
+      "hraji": "Klaus Löwitsch, Barbara Valentin, Mascha Rabben, Karl-Heinz Vosgerau, Wolfgang Schenck, Günter Lamprecht, Ulli Lommel, Adrian Hoven, Ivan Desny, Joachim Hansen",
+      "scenar": "Daniel F. Galouye, Rainer Werner Fassbinder, Fritz Müller-Scherz",
+      "kamera": "Michael Ballhaus"
     },
     {
       "nazevCz": "Altered States",
@@ -1836,7 +2037,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "William Hurt, Blair Brown, Bob Balaban, Charles Haid, Thaao Penghlis, Drew Barrymore, George Gaynes, John Larroquette, Paul Larsson, Francis X. McCarthy",
+      "scenar": "Paddy Chayefsky",
+      "kamera": "Jordan Cronenweth"
     },
     {
       "nazevCz": "Divoká planeta",
@@ -1863,7 +2067,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France, Czechoslovakia"
+      "zeme": "France, Czechoslovakia",
+      "hraji": "Jennifer Drake, Eric Baugin, Jean Topart",
+      "scenar": "Roland Topor, René Laloux, Stefan Wul",
+      "kamera": "Dick Elliott, Boris Baromykin, Lubomír Rejthar"
     },
     {
       "nazevCz": "Svatá hora",
@@ -1890,7 +2097,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Mexico"
+      "zeme": "Mexico",
+      "hraji": "Alejandro Jodorowsky, Horacio Salinas, Richard Rutowski, David Silva, Juan Ferrara, Blanca Sánchez",
+      "scenar": "Alejandro Jodorowsky",
+      "kamera": "Rafael Corkidi"
     },
     {
       "nazevCz": "Memoria",
@@ -1917,7 +2127,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Colombia, Thailand, France, Germany, Mexico, Qatar, United Kingdom, China, Switzerland, United States, Taiwan, Japan, Netherlands, Hong Kong"
+      "zeme": "Colombia, Thailand, France, Germany, Mexico, Qatar, United Kingdom, China, Switzerland, United States, Taiwan, Japan, Netherlands, Hong Kong",
+      "hraji": "Tilda Swinton, Daniel Giménez Cacho, Jeanne Balibar, Juan Pablo Urrego",
+      "scenar": "Apichatpong Weerasethakul",
+      "kamera": "Sayombhu Mukdeeprom"
     },
     {
       "nazevCz": "Temný obraz",
@@ -1944,7 +2157,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Keanu Reeves, Robert Downey Jr., Woody Harrelson, Winona Ryder, Rory Cochrane, Alex Jones, Jason Douglas",
+      "scenar": "Richard Linklater",
+      "kamera": "Shane F. Kelly"
     },
     {
       "nazevCz": "Kin-dza-dza!",
@@ -1971,7 +2187,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Soviet Union"
+      "zeme": "Soviet Union",
+      "hraji": "Stanislav Lyubshin, Levan Gabriadze, Yevgeny Leonov, Yury Yakovlev, Nikolay Garo",
+      "scenar": "Revaz Gabriadze, Georgiy Daneliya",
+      "kamera": "Pavel Lebeshev"
     },
     {
       "nazevCz": "Na stříbrné planetě",
@@ -1998,7 +2217,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Poland"
+      "zeme": "Poland",
+      "hraji": "Andrzej Seweryn, Jerzy Trela, Krystyna Janda, Leszek Długosz, Henryk Bista, Iwona Bielska, Wiesław Komasa, Jerzy Gralek, Elżbieta Karkoszka, Grażyna Dyląg",
+      "scenar": "Andrzej Żuławski, Jerzy Żuławski",
+      "kamera": "Andrzej J. Jaroszewicz"
     },
     {
       "nazevCz": "Neopouštěj mě",
@@ -2025,7 +2247,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Carey Mulligan, Keira Knightley, Andrew Garfield, Sally Hawkins, Charlotte Rampling, Andrea Riseborough, Domhnall Gleeson, Charlie Rowe, Nathalie Richard, Ella Purnell",
+      "scenar": "Alex Garland",
+      "kamera": null
     },
     {
       "nazevCz": "Kongres",
@@ -2052,7 +2277,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Israel, Germany, Poland, Luxembourg, Belgium, France, United States, India"
+      "zeme": "Israel, Germany, Poland, Luxembourg, Belgium, France, United States, India",
+      "hraji": "Robin Wright, Paul Giamatti, Danny Huston, Harvey Keitel, Kodi Smit-McPhee, Sami Gayle",
+      "scenar": "Ari Folman",
+      "kamera": "Michał Englert"
     },
     {
       "nazevCz": "Dopisy mrtvého muže",
@@ -2079,7 +2307,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Soviet Union"
+      "zeme": "Soviet Union",
+      "hraji": "Rolan Bykov, Wacław Dworzecki, Vera Mayorova, Vadim Lobanov, Viktor Mikhaylov, Svetlana Smirnova",
+      "scenar": "Konstantin Lopushansky, Vyacheslav Rybakov, Boris Strugatsky, Aleksei Yuryevich German",
+      "kamera": "Nikolay Pokoptsev"
     },
     {
       "nazevCz": "Návštěvník muzea",
@@ -2106,7 +2337,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Soviet Union, West Germany, Switzerland"
+      "zeme": "Soviet Union, West Germany, Switzerland",
+      "hraji": "Viktor Mikhaylov, Vera Mayorova, Vadim Lobanov",
+      "scenar": "Konstantin Lopushansky",
+      "kamera": null
     },
     {
       "nazevCz": "The Ugly Swans",
@@ -2133,7 +2367,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Russia, France, Switzerland"
+      "zeme": "Russia, France, Switzerland",
+      "hraji": "Gregory Hlady, Leonid Mozgovoy, Alexei Kortnev, Laura Pitskhelauri, Sergey Barkovsky, Andrey Shimko, Viktor Mikhaylov, Irina Osnovina",
+      "scenar": "Konstantin Lopushansky, Vyacheslav Rybakov",
+      "kamera": null
     },
     {
       "nazevCz": "Ikarie XB 1",
@@ -2160,7 +2397,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Zdeněk Štěpánek, Jiři Vršťala, František Smolík, Radovan Lukavský, Otto Lackovič, Jozef Adamovič, Miroslav Macháček, Irena Kačírková, Svatava Hubeňáková, Dana Medřická",
+      "scenar": "Jindřich Polák, Pavel Juráček, Stanisław Lem",
+      "kamera": "Jan Kališ"
     },
     {
       "nazevCz": "Třinácté patro",
@@ -2187,7 +2427,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Germany, United States"
+      "zeme": "Germany, United States",
+      "hraji": "Craig Bierko, Gretchen Mol, Vincent D'Onofrio, Dennis Haysbert, Armin Mueller-Stahl, Shiri Appleby, Janet MacLachlan, Leon Rippy, Rif Hutton, Alison Lohman",
+      "scenar": "Josef Rusnak",
+      "kamera": "Wedigo von Schultzendorff"
     },
     {
       "nazevCz": "I Origins",
@@ -2214,7 +2457,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Archie Panjabi, Astrid Berges-Frisbey, Brit Marling, Cara Seymour, Michael Pitt, Steven Yeun, William Mapother, Charles W. Gray, Venida Evans, Victor Varnado",
+      "scenar": "Mike Cahill",
+      "kamera": "Markus Förderer"
     },
     {
       "nazevCz": "Perfect Sense",
@@ -2241,7 +2487,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, Sweden, Denmark, Ireland"
+      "zeme": "United Kingdom, Sweden, Denmark, Ireland",
+      "hraji": "Eva Green, Ewan McGregor, Ewen Bremner, Stephen Dillane, Connie Nielsen, Alastair Mackenzie, Anamaria Marinca, Denis Lawson, James Watson, Duncan Airlie James",
+      "scenar": "Kim Fupz Aakeson",
+      "kamera": "Giles Nuttgens"
     },
     {
       "nazevCz": "Predestinace",
@@ -2268,7 +2517,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Australia, United States"
+      "zeme": "Australia, United States",
+      "hraji": "Ethan Hawke, Sarah Snook, Noah Taylor, Christopher Kirby, Jim Knobeloch",
+      "scenar": "Michael Spierig, Peter Spierig",
+      "kamera": null
     },
     {
       "nazevCz": "Otevři oči",
@@ -2295,7 +2547,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Spain, France, Italy"
+      "zeme": "Spain, France, Italy",
+      "hraji": "Eduardo Noriega, Penélope Cruz, Fele Martínez, Najwa Nimri, Gérard Barray, Tristán Ulloa, Chete Lera, Jorge de Juan, Miguel Palenzuela, Ion Gabella",
+      "scenar": "Alejandro Amenábar, Mateo Gil",
+      "kamera": "Hans Burmann"
     },
     {
       "nazevCz": "Páni času",
@@ -2322,7 +2577,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France, Switzerland, West Germany, United Kingdom, Hungary"
+      "zeme": "France, Switzerland, West Germany, United Kingdom, Hungary",
+      "hraji": "Jean Valmont, Michel Elias, Frédéric Legros",
+      "scenar": "Jean-Patrick Manchette, Jean Giraud, René Laloux, Stefan Wul",
+      "kamera": null
     },
     {
       "nazevCz": "Poslední boj",
@@ -2349,7 +2607,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Fritz Wepper, Jean Reno, Jean Bouise, Pierre Jolivet, Maurice Lamy, Petra Schersing, Christiane Krüger, Michel D'Oz",
+      "scenar": "Pierre Jolivet, Luc Besson",
+      "kamera": "Carlo Varini"
     },
     {
       "nazevCz": "Kód 46",
@@ -2376,7 +2637,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States, India"
+      "zeme": "United Kingdom, United States, India",
+      "hraji": "Tim Robbins, Samantha Morton, Jeanne Balibar, Om Puri, Jacob O'Reiley, Natalie Mendoza, Togo Igawa, Emil Marwa, Essie Davis, Benedict Wong",
+      "scenar": "Frank Cottrell-Boyce",
+      "kamera": "Alwin H. Küchler, Marcel Zyskind"
     },
     {
       "nazevCz": "The Quiet Earth",
@@ -2403,7 +2667,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "New Zealand"
+      "zeme": "New Zealand",
+      "hraji": "Bruno Lawrence, Alison Routledge, Pete Smith",
+      "scenar": "Craig Harrison, Bill Baer, Bruno Lawrence",
+      "kamera": "James Bartle"
     },
     {
       "nazevCz": "The Vast of Night",
@@ -2430,7 +2697,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Sierra McCormick, Jake Horowitz, Gail Cronauer",
+      "scenar": "Andrew Patterson, Craig W. Sanger",
+      "kamera": null
     },
     {
       "nazevCz": "Prospect",
@@ -2457,7 +2727,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada, United States"
+      "zeme": "Canada, United States",
+      "hraji": "Sophie Thatcher, Jay Duplass, Pedro Pascal",
+      "scenar": "Christopher Caldwell, Zeek Earl",
+      "kamera": null
     },
     {
       "nazevCz": "Jiná Země",
@@ -2484,7 +2757,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "William Mapother, Brit Marling, Kumar Pallana, Rupert Reid",
+      "scenar": "Mike Cahill, Brit Marling",
+      "kamera": "Mike Cahill"
     },
     {
       "nazevCz": "Sound of My Voice",
@@ -2511,7 +2787,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Brit Marling, Christopher Denham, Davenia McFadden, Constance Wu, James Urbaniak",
+      "scenar": "Zal Batmanglij",
+      "kamera": "Rachel Morrison"
     },
     {
       "nazevCz": "The Endless",
@@ -2538,7 +2817,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Aaron Moorhead, Justin Benson, Callie Hernandez",
+      "scenar": "Justin Benson",
+      "kamera": "Aaron Moorhead"
     },
     {
       "nazevCz": "Resolution",
@@ -2565,7 +2847,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Peter Cilella, Vinny Curran, Zahn McClarnon, Bill Oberst Jr.",
+      "scenar": "Justin Benson",
+      "kamera": "Aaron Moorhead"
     },
     {
       "nazevCz": "Timecrimes",
@@ -2592,7 +2877,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Spain"
+      "zeme": "Spain",
+      "hraji": "Nacho Vigalondo, Barbara Goenaga, Karra Elejalde",
+      "scenar": "Nacho Vigalondo",
+      "kamera": "Flavio Martínez Labiano"
     },
     {
       "nazevCz": "Europa Report",
@@ -2619,7 +2907,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Anamaria Marinca, Karolina Wydra, Michael Nyqvist, Daniel Wu, Sharlto Copley, Christian Camargo, Dan Fogler, Embeth Davidtz, Neil deGrasse Tyson, Isiah Whitlock Jr.",
+      "scenar": "Philip Gelatt",
+      "kamera": "Enrique Chediak"
     },
     {
       "nazevCz": "Ne!",
@@ -2646,7 +2937,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Japan, Canada"
+      "zeme": "United States, Japan, Canada",
+      "hraji": "Daniel Kaluuya, Keke Palmer, Steven Yeun, Barbie Ferreira, Brandon Perea, Michael Wincott, Wrenn Schmidt, Keith David, Donna Mills, Eddie Jemison",
+      "scenar": "Jordan Peele",
+      "kamera": "Hoyte van Hoytema"
     },
     {
       "nazevCz": "Midnight Special",
@@ -2673,7 +2967,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Michael Shannon, Joel Edgerton, Kirsten Dunst, Adam Driver, Sam Shepard, Wayne Pére, David Jensen, Jaeden Martell, Bill Camp, Paul Sparks",
+      "scenar": "Jeff Nichols",
+      "kamera": "Adam Stone"
     },
     {
       "nazevCz": "Město ztracených dětí",
@@ -2700,7 +2997,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France, Germany, Spain, Belgium"
+      "zeme": "France, Germany, Spain, Belgium",
+      "hraji": "Ron Perlman, Daniel Emilfork, Judith Vittet, Dominique Pinon, Jean-Claude Dreyfus, Geneviève Brunet, Odile Mallet, Mireille Mossé, Serge Merlin, François Hadji-Lazaro",
+      "scenar": "Jean-Pierre Jeunet, Marc Caro, Gilles Adrien, Guillaume Laurant",
+      "kamera": "Darius Khondji, Adrien Angliviel, Sophie Cadet, Philippe Le Sourd, Phillipe Léotard, Marc Koninckx, Roland Savoye, Éric Caro, Michel Amathieu"
     },
     {
       "nazevCz": "Liquid Sky",
@@ -2727,7 +3027,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Anne Carlisle, Paula E. Sheppard, Susan Doukas",
+      "scenar": "Slava Tsukerman",
+      "kamera": "Yuri Neyman"
     },
     {
       "nazevCz": "Zvláštní dny",
@@ -2754,7 +3057,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Ralph Fiennes, Angela Bassett, Juliette Lewis, Tom Sizemore, Vincent D'Onofrio, Michael Wincott, Glenn E. Plummer, Brigitte Bako, Josef Sommer, William Fichtner",
+      "scenar": "Jay Cocks, James Cameron",
+      "kamera": "Matthew F. Leonetti"
     },
     {
       "nazevCz": "Avalon",
@@ -2781,7 +3087,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Japan, Poland"
+      "zeme": "Japan, Poland",
+      "hraji": "Małgorzata Foremniak, Władysław Kowalski, Jerzy Gudejko, Adam Szyszkowski, Katarzyna Bargiełowska, Zdzisław Szymborski",
+      "scenar": "Kazunori Itō",
+      "kamera": "Grzegorz Kędzierski"
     },
     {
       "nazevCz": "Blame!",
@@ -2808,7 +3117,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Japan"
+      "zeme": "Japan",
+      "hraji": "Takahiro Sakurai, Kana Hanazawa, Sora Amamiya",
+      "scenar": "Tsutomu Nihei",
+      "kamera": "Mitsunori Kataama"
     },
     {
       "nazevCz": "Summer Wars",
@@ -2835,7 +3147,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Japan"
+      "zeme": "Japan",
+      "hraji": "Ryûnosuke Kamiki, Nanami Sakuraba, Mitsuki Tanimura",
+      "scenar": "Satoko Okudera, Mamoru Hosoda",
+      "kamera": "Yukihiro Matsumoto"
     },
     {
       "nazevCz": "Bunker Palace Hôtel",
@@ -2862,7 +3177,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Jean-Louis Trintignant, Carole Bouquet, Benoît Régent, Hans Meyer, Jean-Pierre Léaud, Jezabelle Amato, Maria Schneider, Philippe Morier-Genoud, Roger Dumas, Yann Collette",
+      "scenar": "Enki Bilal, Pierre Christin",
+      "kamera": null
     },
     {
       "nazevCz": "The Zero Theorem",
@@ -2889,7 +3207,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, Romania, France, United States"
+      "zeme": "United Kingdom, Romania, France, United States",
+      "hraji": "Christoph Waltz, Ben Whishaw, David Thewlis, Matt Damon, Mélanie Thierry, Peter Stormare, Rupert Friend, Sanjeev Bhaskar, Tilda Swinton, Gwendoline Christie",
+      "scenar": "Terry Gilliam, Pat Rushin",
+      "kamera": "Nicola Pecorini"
     },
     {
       "nazevCz": "Colossus: The Forbin Project",
@@ -2916,7 +3237,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Eric Braeden, Susan Clark, Gordon Pinsent, William Schallert, Georg Stanford Brown, Marion Ross, Byron Morrow, Dolph Sweet, Robert Cornthwaite, James Hong",
+      "scenar": "James Bridges, Dennis Feltham Jones",
+      "kamera": "Gene Polito"
     },
     {
       "nazevCz": "Kmen Andromeda",
@@ -2943,7 +3267,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Arthur Hill, James Olson, Kate Reid, David Wayne, Paula Kelly, George Mitchell, Eric Christmas, John Carter, Ramon Bieri, Richard O'Brien",
+      "scenar": "Nelson Gidding, Michael Crichton",
+      "kamera": "Richard H. Kline"
     },
     {
       "nazevCz": "Zdrojový kód",
@@ -2970,7 +3297,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Canada, France, Germany"
+      "zeme": "United States, Canada, France, Germany",
+      "hraji": "Jake Gyllenhaal, Michelle Monaghan, Vera Farmiga, Jeffrey Wright, Russell Peters, Frédérick De Grandpré, Scott Bakula, Cas Anvar, Michael Arden, Brent Skagford",
+      "scenar": "Ben Ripley",
+      "kamera": "Don Burgess"
     },
     {
       "nazevCz": "41",
@@ -2997,7 +3327,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Australia"
+      "zeme": "Australia",
+      "hraji": "Chris Gibson, Dafna Kronental, David Macrae",
+      "scenar": "Glenn Triggs",
+      "kamera": null
     },
     {
       "nazevCz": "A Boy and His Dog",
@@ -3024,7 +3357,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Don Johnson, Susanne Benton, Tiger, Charles McGraw, Jason Robards, Alvy Moore, Tim McIntire",
+      "scenar": "Harlan Ellison, L. Q. Jones",
+      "kamera": null
     },
     {
       "nazevCz": "Alien Code",
@@ -3051,7 +3387,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Kyle Gallner, Azura Skye, Mary McCormack",
+      "scenar": "Michael G. Cooney",
+      "kamera": null
     },
     {
       "nazevCz": "Alien Nation",
@@ -3078,7 +3417,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "James Caan, Mandy Patinkin, Terence Stamp, Brian Thompson, Jeff Kober, Leslie Bevis, Roger Aaron Brown",
+      "scenar": "Rockne S. O'Bannon",
+      "kamera": "Adam Greenberg"
     },
     {
       "nazevCz": "Alita: Bojový Anděl",
@@ -3105,7 +3447,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Japan, Canada, United Kingdom"
+      "zeme": "United States, Japan, Canada, United Kingdom",
+      "hraji": "Rosa Salazar, Christoph Waltz, Keean Johnson, Mahershala Ali, Ed Skrein, Jackie Earle Haley, Jennifer Connelly, Lana Condor, Eiza Gonzalez, Marko Zaror",
+      "scenar": "Laeta Kalogridis, James Cameron, Robert Rodriguez",
+      "kamera": "Bill Pope"
     },
     {
       "nazevCz": "Člověk obojživelník",
@@ -3132,7 +3477,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Soviet Union"
+      "zeme": "Soviet Union",
+      "hraji": "Vladimir Korenev, Anastasiya Vertinskaya, Mikhail Kozakov, Nikolai Simonov, Anatoly Smiranin, Vladlen Davydov, Nikolay Kuzmin",
+      "scenar": "Akiba Gol'burt, Aleksei Kapler, Aleksandr Ksenofontov",
+      "kamera": "Eduard Rozovsky"
     },
     {
       "nazevCz": "April and the Extraordinary World",
@@ -3159,7 +3507,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France, Canada, Belgium"
+      "zeme": "France, Canada, Belgium",
+      "hraji": "Marion Cotillard, Marc-André Grondin, Philippe Katerine",
+      "scenar": "Franck Ekinci, Benjamin Legrand",
+      "kamera": null
     },
     {
       "nazevCz": "Armageddon",
@@ -3186,7 +3537,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Bruce Willis, Steve Buscemi, Liv Tyler, Billy Bob Thornton, Will Patton, Keith David, Ben Affleck, Michael Clarke Duncan, William Fichtner, Peter Stormare",
+      "scenar": "Jonathan Hensleigh, J. J. Abrams, Tony Gilroy, Shane Salerno",
+      "kamera": "John Schwartzman"
     },
     {
       "nazevCz": "Attack the Block",
@@ -3213,7 +3567,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, France"
+      "zeme": "United Kingdom, France",
+      "hraji": "Jodie Whittaker, John Boyega, Alex Esmail, Franz Drameh, Leeon Jones, Simon Howard, Luke Treadaway, Nick Frost, Joey Ansah, Karl Collins",
+      "scenar": "Joe Cornish",
+      "kamera": null
     },
     {
       "nazevCz": "Automata",
@@ -3240,7 +3597,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Spain, Bulgaria, United States"
+      "zeme": "Spain, Bulgaria, United States",
+      "hraji": "Birgitte Hjort Sørensen, Melanie Griffith, Dylan McDermott, Robert Forster, Tim McInnerny, Andrew Tiernan, Antonio Banderas, Andy Nyman, David Ryall, Christa Campbell",
+      "scenar": "Gabe Ibáñez, Igor Legarreta",
+      "kamera": "Alejandro Martínez"
     },
     {
       "nazevCz": "Bad Taste",
@@ -3267,7 +3627,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "New Zealand"
+      "zeme": "New Zealand",
+      "hraji": "Terry Potter, Pete O&apos;Herne, Craig Smith",
+      "scenar": "Peter Jackson",
+      "kamera": "Peter Jackson"
     },
     {
       "nazevCz": "Bojiště Země",
@@ -3294,7 +3657,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Canada"
+      "zeme": "United States, Canada",
+      "hraji": "Barry Pepper, Forest Whitaker, Kim Coates, Sabine Karsenti, Richard Tyson, John Travolta, Kelly Preston, Jim Meskimen, Marie-Josée Croze, Michael Byrne",
+      "scenar": "J. David Shapiro",
+      "kamera": "Giles Nuttgens"
     },
     {
       "nazevCz": "Beyond the Infinite Two Minutes",
@@ -3321,7 +3687,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Japan"
+      "zeme": "Japan",
+      "hraji": "Kazunari Tosa, Aki Asakura, Riko Fujitani, Gōta Ishida, Yoshifumi Sakai, Takashi Sumita, Haruki Nakagawa, Munenori Nagano, Chikara Honda",
+      "scenar": "Makoto Ueda",
+      "kamera": null
     },
     {
       "nazevCz": "Člověk dvoustého tisíciletí",
@@ -3348,7 +3717,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Germany"
+      "zeme": "United States, Germany",
+      "hraji": "Robin Williams, Sam Neill, Wendy Crewson, Hallie Eisenberg, Embeth Davidtz, Lindze Letherman, Oliver Platt, Kiersten Warren, Stephen Root, Lynne Thigpen",
+      "scenar": "Nicholas Kazan",
+      "kamera": "Phil Méheux"
     },
     {
       "nazevCz": "Blade Runner: Black Out 2022",
@@ -3375,7 +3747,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Japan"
+      "zeme": "United States, Japan",
+      "hraji": "Jovan Jackson, Luci Christian, Bryson Baugus, Edward James Olmos",
+      "scenar": "Shin'ichirō Watanabe",
+      "kamera": null
     },
     {
       "nazevCz": "BLKNWS: Terms & Conditions",
@@ -3402,7 +3777,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Penny Johnson Jerald, Shaunette Renée Wilson, Bria Samoné Henderson",
+      "scenar": "Onye Anyanwu, Sheba Anyanwu, Kristen Adele Calhoun",
+      "kamera": "Bradford Young"
     },
     {
       "nazevCz": "Brainstorm",
@@ -3429,7 +3807,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Christopher Walken, Natalie Wood, Louise Fletcher, Cliff Robertson, Alan Fudge, Bill Morey",
+      "scenar": "Bruce Joel Rubin",
+      "kamera": "Richard Yuricich"
     },
     {
       "nazevCz": "Brave New World",
@@ -3456,7 +3837,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Kristoffer Tabori, Bud Cort, Keir Dullea, Julie Cobb, Ron O'Neal, Marcia Strassman, Dick Anthony Williams, Reb Brown, Tara Buckman, Beatrice Colen",
+      "scenar": "Doran William Cannon",
+      "kamera": null
     },
     {
       "nazevCz": "Bumblebee",
@@ -3483,7 +3867,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, China, Canada"
+      "zeme": "United States, China, Canada",
+      "hraji": "Hailee Steinfeld, John Cena, Gracie Dzienny, John Ortiz, Pamela Adlon, Dylan O'Brien, Justin Theroux, Angela Bassett, Megyn Price, Peter Cullen",
+      "scenar": "Christina Hodson",
+      "kamera": "Enrique Chediak"
     },
     {
       "nazevCz": "Cargo",
@@ -3510,7 +3897,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Switzerland"
+      "zeme": "Switzerland",
+      "hraji": "Yangzom Brauen, Gilles Tschudi, Pierre Semmler, Martin Rapold, Regula Grauwiller, Claude-Oliver Rudolph",
+      "scenar": "Arnold Bucher, Ivan Engler, Patrik Steinmann",
+      "kamera": null
     },
     {
       "nazevCz": "Cherry 2000",
@@ -3537,7 +3927,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Melanie Griffith, David Andrews, Tim Thomerson, Pamela Gidley, Laurence Fishburne, Brion James, Ben Johnson, Harry Carey, Marshall Bell, Robert Z'Dar",
+      "scenar": "Michael Almereyda",
+      "kamera": "Jacques Haitkin"
     },
     {
       "nazevCz": "Chronicle",
@@ -3564,7 +3957,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Dane DeHaan, Michael Kelly, Alex Russell, Michael B. Jordan, Ashley Hinshaw, Anna Wood",
+      "scenar": "Max Landis",
+      "kamera": "Matthew Jensen"
     },
     {
       "nazevCz": "Chronovisor",
@@ -3591,7 +3987,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Anne Laure Sellier",
+      "scenar": "Jack Auen, Kevin Walker",
+      "kamera": null
     },
     {
       "nazevCz": "Clara",
@@ -3618,7 +4017,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada, United States"
+      "zeme": "Canada, United States",
+      "hraji": "Patrick J. Adams, Troian Bellisario, Ennis Esmer",
+      "scenar": "Akash Sherman, James Ewasiuk",
+      "kamera": null
     },
     {
       "nazevCz": "Colossal",
@@ -3645,7 +4047,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Spain, Canada, South Korea"
+      "zeme": "United States, Spain, Canada, South Korea",
+      "hraji": "Anne Hathaway, Dan Stevens, Jason Sudeikis, Austin Stowell, Tim Blake Nelson, Agam Darshi, Rukiya Bernard",
+      "scenar": "Nacho Vigalondo",
+      "kamera": "Eric Kress"
     },
     {
       "nazevCz": "Coneheads",
@@ -3672,7 +4077,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Jane Curtin, Dan Aykroyd, Michelle Burke, Ellen DeGeneres, Michael McKean, Phil Hartman, Jason Alexander, Adam Sandler, Kevin Nealon, Joey Lauren Adams",
+      "scenar": "Dan Aykroyd, Bonnie Turner",
+      "kamera": "Francis Kenny"
     },
     {
       "nazevCz": "Cosmos",
@@ -3699,7 +4107,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Tom England, Joshua Ford, Arjun Singh Panam",
+      "scenar": "Elliot Weaver, Zander Weaver",
+      "kamera": null
     },
     {
       "nazevCz": "Cowboy Bebop: The Movie",
@@ -3726,7 +4137,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Japan, United States"
+      "zeme": "Japan, United States",
+      "hraji": "Koichi Yamadera, Unsho Ishizuka, Megumi Hayashibara",
+      "scenar": "Keiko Nobumoto, Hajime Yatate",
+      "kamera": null
     },
     {
       "nazevCz": "Zločiny budoucnosti",
@@ -3753,7 +4167,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada, Greece, United Kingdom, France"
+      "zeme": "Canada, Greece, United Kingdom, France",
+      "hraji": "Viggo Mortensen, Léa Seydoux, Kristen Stewart, Scott Speedman, Don McKellar, Tanaya Beatty, Nadia Litz, Denise Capezza, Lihi Kornowski, Welket Bunguê",
+      "scenar": "David Cronenberg",
+      "kamera": "Douglas Koch"
     },
     {
       "nazevCz": "Cube Zero",
@@ -3780,7 +4197,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada"
+      "zeme": "Canada",
+      "hraji": "Zachary Bennett, Stephanie Moore, Michael Riley, Martin Roach, Diego Klattenhoff, David Huband, Terrie Hawkes",
+      "scenar": "Ernie Barbarash",
+      "kamera": null
     },
     {
       "nazevCz": "Cypher",
@@ -3807,7 +4227,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Jeremy Northam, Lucy Liu, Nigel Bennett, David Hewlett, Kari Matchett, Peter Mensah, Timothy Webber",
+      "scenar": "Brian King",
+      "kamera": null
     },
     {
       "nazevCz": "Úsvit planety opic",
@@ -3834,7 +4257,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom, Canada"
+      "zeme": "United States, United Kingdom, Canada",
+      "hraji": "Andy Serkis, Gary Oldman, Jason Clarke, Kodi Smit-McPhee, Keri Russell, Judy Greer, Kirk Acevedo, Enrique Murciano, Toby Kebbell, Doc Shaw",
+      "scenar": "Scott Z. Burns, Mark Bomback, Rick Jaffa, Amanda Silver",
+      "kamera": "Michael Seresin"
     },
     {
       "nazevCz": "Závod smrti 2000",
@@ -3861,7 +4287,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "David Carradine, Simone Griffeth, Sylvester Stallone, Louisa Moritz, Don Steele, Martin Kove, John Landis, Paul Bartel, Klaus Kindler, Mary Woronov",
+      "scenar": "Robert Thom, Charles B. Griffith, Ib Melchior",
+      "kamera": "Tak Fujimoto"
     },
     {
       "nazevCz": "Demolition Man",
@@ -3888,7 +4317,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Sylvester Stallone, Wesley Snipes, Sandra Bullock, Nigel Hawthorne, Benjamin Bratt, Bob Gunton, Denis Leary, Glenn Shadix, Rob Schneider, Bill Cobbs",
+      "scenar": "Daniel Waters, Peter M. Lenkov",
+      "kamera": "Alex Thomson"
     },
     {
       "nazevCz": "Demon Seed",
@@ -3915,7 +4347,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Julie Christie, Fritz Weaver, Gerrit Graham, Robert Vaughn, Lisa Lu, John O'Leary, Dana Laurita, Berry Kroeger, Larry J. Blake",
+      "scenar": "Roger O. Hirson, Robert Jaffe",
+      "kamera": "Bill Butler"
     },
     {
       "nazevCz": "Divine Love",
@@ -3942,7 +4377,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Brazil, Uruguay, Denmark, Norway, Chile, Sweden"
+      "zeme": "Brazil, Uruguay, Denmark, Norway, Chile, Sweden",
+      "hraji": "Dira Paes, Julio Machado, Antonio Pastich",
+      "scenar": "Gabriel Mascaro, Rachel Daisy Ellis, Esdras Bezerra",
+      "kamera": null
     },
     {
       "nazevCz": "Dreamscape",
@@ -3969,7 +4407,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Dennis Quaid, Max von Sydow, Christopher Plummer, Kate Capshaw, David Patrick Kelly, Eddie Albert, George Wendt, Chris Mulkey, Larry Gelman",
+      "scenar": "David Loughery, Chuck Russell",
+      "kamera": "Brian Tufano"
     },
     {
       "nazevCz": "Dredd",
@@ -3996,7 +4437,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, South Africa, United States, India"
+      "zeme": "United Kingdom, South Africa, United States, India",
+      "hraji": "Karl Urban, Olivia Thirlby, Wood Harris, Lena Headey, Domhnall Gleeson, Joe Vaz, Jason Cope, Francis Chouler, Rakie Ayola, Langley Kirkwood",
+      "scenar": "Alex Garland",
+      "kamera": "Anthony Dod Mantle"
     },
     {
       "nazevCz": "Déjà vu",
@@ -4023,7 +4467,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Denzel Washington, Paula Patton, Val Kilmer, Jim Caviezel, Adam Goldberg, Elden Henson, Erika Alexander, Bruce Greenwood, Matt Craven, Brian Howe",
+      "scenar": "Terry Rossio, Bill Marsilii",
+      "kamera": "Paul Cameron"
     },
     {
       "nazevCz": "Eolomea",
@@ -4050,7 +4497,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "East Germany, Soviet Union, Bulgaria"
+      "zeme": "East Germany, Soviet Union, Bulgaria",
+      "hraji": "Cox Habbema, Ivan Andonov, Rolf Hoppe, Peter Slabakov, Wolfgang Greese, Holger Mahlich, Evelyn Opoczynski, Heidemarie Schneider, Harald Wandel, Vsevolod Sanayev",
+      "scenar": "Angel Wagenstein",
+      "kamera": "Günter Jaeuthe"
     },
     {
       "nazevCz": "Equals",
@@ -4077,7 +4527,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Indonesia"
+      "zeme": "United States, Indonesia",
+      "hraji": "Nicholas Hoult, Kristen Stewart, Guy Pearce, Jacki Weaver, Toby Huss, David Selby, Kate Lyn Sheil, Rebecca Hazlewood, Aurora Perrineau, Scott Lawrence",
+      "scenar": "Nathan Parker",
+      "kamera": "John Guleserian"
     },
     {
       "nazevCz": "Equilibrium",
@@ -4104,7 +4557,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Christian Bale, Emily Watson, Taye Diggs, Angus Macfadyen, Sean Bean, William Fichtner, Dominic Purcell, Francesco Cabras, Brian Conley, Christian Kahrmann",
+      "scenar": "Kurt Wimmer",
+      "kamera": "Dion Beebe"
     },
     {
       "nazevCz": "Horizont události",
@@ -4131,7 +4587,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Laurence Fishburne, Sam Neill, Kathleen Quinlan, Joely Richardson, Jason Isaacs, Richard T. Jones, Jack Noseworthy, Noah Huntley, Sean Pertwee, Emily Booth",
+      "scenar": "Philip Eisner",
+      "kamera": "Adrian Biddle"
     },
     {
       "nazevCz": "Fantastická cesta",
@@ -4158,7 +4617,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Stephen Boyd, Raquel Welch, Edmond O'Brien, Donald Pleasence, Arthur Kennedy, Arthur O'Connell, James Brolin, Jean Del Val, William Redfield",
+      "scenar": "David Duncan, Harry Kleiner, Jerome Bixby",
+      "kamera": "Ernest Laszlo"
     },
     {
       "nazevCz": "Der schweigende Stern",
@@ -4185,7 +4647,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "East Germany, Poland"
+      "zeme": "East Germany, Poland",
+      "hraji": "Yoko Tani, Günther Simon, Ruth-Maria Kubitschek, Lucyna Winnicka, Eva-Maria Hagen, Eduard von Winterstein, Ignacy Machowski, Oldřich Lukeš, Werner Senftleben, Vera Oelschlegel",
+      "scenar": "Jan Fethke, Wolfgang Kohlhaase, Günter Reisch, Günther Rücker, Alexander Stenbock-Fermor, Kurt Maetzig",
+      "kamera": "Joachim Hasler"
     },
     {
       "nazevCz": "Flatland",
@@ -4212,7 +4677,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Ashley Blackwell, Chris Carter, Denise Carter, Juliana Carter",
+      "scenar": "Tom Whalen",
+      "kamera": null
     },
     {
       "nazevCz": "Let navigátora",
@@ -4239,7 +4707,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Joey Cramer, Paul Reubens, Veronica Cartwright, Cliff DeYoung, Sarah Jessica Parker, Howard Hesseman, Richard Liberty, Julio Oscar Mechoso, Matt Adler, Jonathan Sanger",
+      "scenar": "Phil Joanou",
+      "kamera": "James Glennon"
     },
     {
       "nazevCz": "Freejack",
@@ -4266,7 +4737,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Emilio Estevez, Mick Jagger, Rene Russo, Anthony Hopkins, Jonathan Banks, David Johansen, Amanda Plummer, Esai Morales, Frankie Faison, Grand L. Bush",
+      "scenar": "Steven Pressfield, Dan Gilroy, Ronald Shusett",
+      "kamera": "Victor Nelli Jr., Amir Mokri"
     },
     {
       "nazevCz": "Frequently Asked Questions About Time Travel",
@@ -4293,7 +4767,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Chris O'Dowd, Dean Lennox Kelly, Marc Wootton, Anna Faris",
+      "scenar": "Jamie Mathieson",
+      "kamera": null
     },
     {
       "nazevCz": "Galaxy Quest",
@@ -4320,7 +4797,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Sigourney Weaver, Alan Rickman, Tony Shalhoub, Tim Allen, Missi Pyle, Justin Long, Sam Rockwell, Enrico Colantoni, Daryl Mitchell, Robin Sachs",
+      "scenar": "Robert Gordon, David Howard",
+      "kamera": "Jerzy Zieliński"
     },
     {
       "nazevCz": "Gandahar",
@@ -4347,7 +4827,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France, United States, North Korea"
+      "zeme": "France, United States, North Korea",
+      "hraji": "Glenn Close, Christopher Plummer, Pierre-Marie Escourrou",
+      "scenar": "René Laloux",
+      "kamera": null
     },
     {
       "nazevCz": "Hackeři",
@@ -4374,7 +4857,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Jonny Lee Miller, Angelina Jolie, Jesse Bradford, Matthew Lillard, Fisher Stevens, Lorraine Bracco, Renoly Santiago, Laurence Mason, Alberta Watson, Marc Anthony",
+      "scenar": "Rafael Moreu",
+      "kamera": "Andrzej Sekuła"
     },
     {
       "nazevCz": "Hardware",
@@ -4401,7 +4887,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Dylan McDermott, Stacey Travis, Iggy Pop, Carl McCoy, Lemmy, John Lynch, William Hootkins, Oscar James, Mac McDonald",
+      "scenar": "Steve MacManus, Kevin O&apos;Neill, Richard Stanley",
+      "kamera": null
     },
     {
       "nazevCz": "Heavy Metal",
@@ -4428,7 +4917,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada, United States, United Kingdom"
+      "zeme": "Canada, United States, United Kingdom",
+      "hraji": "Richard Romanus, John Candy, Joe Flaherty",
+      "scenar": "Daniel Goldberg, Len Blum, Richard Corben, Juan Giménez, Bernie Wrightson, Dan O'Bannon",
+      "kamera": "Brian Tufano"
     },
     {
       "nazevCz": "Já, legenda",
@@ -4455,7 +4947,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Will Smith, Alice Braga, Charlie Tahan, Salli Richardson, Willow Smith, Dash Mihok, Emma Thompson, April Grace, Mike Patton, Marin Ireland",
+      "scenar": "Mark Protosevich, Akiva Goldsman, Joyce Hooper Corrington",
+      "kamera": "Andrew Lesnie"
     },
     {
       "nazevCz": "Přicházím v míru",
@@ -4482,7 +4977,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Dolph Lundgren, Brian Benben, Matthias Hues, David Ackroyd, Michael J. Pollard, Betsy Brantley, Jay Bilas, Sam Anderson, Jesse Vint, Sherman Howard",
+      "scenar": "David Koepp",
+      "kamera": "Mark Irwin"
     },
     {
       "nazevCz": "The Ice Pirates",
@@ -4509,7 +5007,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Robert Urich, Mary Crosby, Michael D. Roberts, Anjelica Huston, Ron Perlman, Bruce Vilanch, John Carradine, John Matuszak, Marcia Lewis, Alan Caillou",
+      "scenar": "Stewart Raffill, Stanford Sherman",
+      "kamera": "Matthew F. Leonetti"
     },
     {
       "nazevCz": "Idiocracy",
@@ -4536,7 +5037,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Luke Wilson, Maya Rudolph, Dax Shepard, Terry Crews, Justin Long, David Herman, Patrick Fischler, Heather Kafka, Thomas Haden Church, Sara Rue",
+      "scenar": "Etan Cohen, Mike Judge",
+      "kamera": "Tim Suhrstedt"
     },
     {
       "nazevCz": "Immortal",
@@ -4563,7 +5067,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France, Italy, United Kingdom"
+      "zeme": "France, Italy, United Kingdom",
+      "hraji": "Linda Hardy, Thomas Kretschmann, Charlotte Rampling, Frédéric Pierrot, Jean-Louis Trintignant, Thomas M. Pollard, Yann Collette, Jacques Bonnaffé",
+      "scenar": "Enki Bilal, Serge Lehman",
+      "kamera": "Pascal Gennesseaux"
     },
     {
       "nazevCz": "Impostor",
@@ -4590,7 +5097,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Madeleine Stowe, Vincent D'Onofrio, Gary Sinise, Tony Shalhoub, Tim Guinee, Mekhi Phifer, Gary Dourdan, Lindsay Crouse, Adam Rodríguez, Elizabeth Peña",
+      "scenar": "Ehren Kruger, David Twohy",
+      "kamera": "Robert Elswit"
     },
     {
       "nazevCz": "In My Room",
@@ -4617,7 +5127,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Germany, Italy"
+      "zeme": "Germany, Italy",
+      "hraji": "Hans Löw, Elena Radonicich, Kathrin Resetarits, Felix Knopp, Michael Wittenborn, Ruth Bickelhaupt, Emma Bading",
+      "scenar": "Ulrich Köhler",
+      "kamera": null
     },
     {
       "nazevCz": "Infinity Chamber",
@@ -4644,7 +5157,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Christopher Soren Kelly, Cassandra Clark, Cajardo Lindsey",
+      "scenar": "Travis Milloy",
+      "kamera": null
     },
     {
       "nazevCz": "Iron Sky: The Coming Race",
@@ -4671,7 +5187,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Finland, Germany, Belgium"
+      "zeme": "Finland, Germany, Belgium",
+      "hraji": "Julia Dietze, Udo Kier, Thom Green, Stephanie Paul, Lloyd Kaufman, Jukka Hildén, Kari Ketonen, Vladimir Burlakov, Hans Doodkorte",
+      "scenar": "Dalan Musson, Johanna Sinisalo, Timo Vuorensola",
+      "kamera": "Mika Orasmaa"
     },
     {
       "nazevCz": "John Carter: Mezi dvěma světy",
@@ -4698,7 +5217,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Taylor Kitsch, Lynn Collins, Willem Dafoe, Thomas Haden Church, Samantha Morton, Dominic West, James Purefoy, Mark Strong, Ciarán Hinds, Bryan Cranston",
+      "scenar": "Mark Andrews, Michael Chabon, Andrew Stanton",
+      "kamera": "Dan Mindel"
     },
     {
       "nazevCz": "John Dies at the End",
@@ -4725,7 +5247,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Paul Giamatti, Clancy Brown, Glynn Turman, Daniel Roebuck, Jimmy Wong, Doug Jones, Fabianne Therese, Angus Scrimm, Jonny Weston, Chase Williamson",
+      "scenar": "Don Coscarelli",
+      "kamera": "Mike Gioulakis"
     },
     {
       "nazevCz": "K-PAX",
@@ -4752,7 +5277,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Germany, United States"
+      "zeme": "Germany, United States",
+      "hraji": "Kevin Spacey, Jeff Bridges, Mary McCormack, Alfre Woodard, Celia Weston, Brian Howe, David Patrick Kelly, Peter Gerety, Saul Williams, William Lucking",
+      "scenar": "Charles Leavitt, Gene Brewer",
+      "kamera": "John Mathieson"
     },
     {
       "nazevCz": "Život",
@@ -4779,7 +5307,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Ryan Reynolds, Jake Gyllenhaal, Rebecca Ferguson, Hiroyuki Sanada, Ariyon Bakare, Olga Dykhovichnaya, Naoko Mori",
+      "scenar": "Paul Wernick, Rhett Reese",
+      "kamera": "Seamus McGarvey"
     },
     {
       "nazevCz": "Všemohoucí",
@@ -4806,7 +5337,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Bradley Cooper, Abbie Cornish, Robert De Niro, Anna Friel, Johnny Whitworth, Tomas Arana, Robert John Burke, Caroline Winberg, Andrew Howard, Patricia Kalember",
+      "scenar": "Leslie Dixon, Alan Glynn",
+      "kamera": "Jo Willems"
     },
     {
       "nazevCz": "Loganův útěk",
@@ -4833,7 +5367,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Michael York, Jenny Agutter, Richard Jordan, Roscoe Lee Browne, Farrah Fawcett, Peter Ustinov, Michael Anderson Jr.",
+      "scenar": "David Zelag Goodman, George Clayton Johnson, William F. Nolan",
+      "kamera": "Ernest Laszlo"
     },
     {
       "nazevCz": "M3GAN",
@@ -4860,7 +5397,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, New Zealand"
+      "zeme": "United States, New Zealand",
+      "hraji": "Allison Williams, Ronny Chieng, Brian Jordan Alvarez, Lori Dungey, Amie Donald, Violet McGraw",
+      "scenar": "Akela Cooper",
+      "kamera": "Peter McCaffrey, Simon Raby"
     },
     {
       "nazevCz": "Mars útočí!",
@@ -4887,7 +5427,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Lukas Haas, Jack Nicholson, Sylvia Sidney, Jim Brown, Pam Grier, Glenn Close, Annette Bening, Tom Jones, Rod Steiger, Pierce Brosnan",
+      "scenar": "Jonathan Gems",
+      "kamera": "Peter Suschitzky"
     },
     {
       "nazevCz": "Metropia",
@@ -4914,7 +5457,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Sweden, Denmark, Norway"
+      "zeme": "Sweden, Denmark, Norway",
+      "hraji": "Vincent Gallo, Juliette Lewis, Udo Kier",
+      "scenar": "Stig Larsson, Fredrik Edin, Tarik Saleh",
+      "kamera": null
     },
     {
       "nazevCz": "Mimic",
@@ -4941,7 +5487,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Mira Sorvino, Jeremy Northam, Josh Brolin, Charles S. Dutton, Giancarlo Giannini, F. Murray Abraham, Alexander Goodwin, Alix Koromzay, Norman Reedus, Julian Richings",
+      "scenar": "Matthew Robbins, Guillermo del Toro, John Sayles",
+      "kamera": "Dan Laustsen"
     },
     {
       "nazevCz": "Mom and Dad Save the World",
@@ -4968,7 +5517,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Teri Garr, Jeffrey Jones, Jon Lovitz, Thalmus Rasulala, Wallace Shawn, Eric Idle, Danny Cooksey, Ed Solomon, Jeff Doucette, Kathy Ireland",
+      "scenar": "Ed Solomon",
+      "kamera": "Jacques Haitkin"
     },
     {
       "nazevCz": "Mystery Science Theater 3000: The Movie",
@@ -4995,7 +5547,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Trace Beaulieu, Michael J. Nelson, Jim Mallon",
+      "scenar": "Michael J. Nelson, Trace Beaulieu, Kevin Murphy, Mary Jo Pehl, Paul Chaplin, Bridget Jones Nelson",
+      "kamera": null
     },
     {
       "nazevCz": "Noc komety",
@@ -5022,7 +5577,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Catherine Mary Stewart, Kelli Maroney, Robert Beltran, Geoffrey Lewis, Michael Bowen, Janice Kawaye, Mary Woronov, Sharon Farrell",
+      "scenar": "Thom Eberhardt",
+      "kamera": "Arthur Albert"
     },
     {
       "nazevCz": "O-bi, O-ba: The End of Civilization",
@@ -5049,7 +5607,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Poland"
+      "zeme": "Poland",
+      "hraji": "Jerzy Stuhr, Krystyna Janda, Mariusz Dmochowski, Marek Walczewski, Jan Nowicki, Henryk Bista, Leon Niemczyk, Krzysztof Majchrzak, Adam Ferency, Mariusz Benoit",
+      "scenar": "Piotr Szulkin",
+      "kamera": "Witold Sobociński"
     },
     {
       "nazevCz": "Nevědomí",
@@ -5076,7 +5637,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom, Japan, Iceland"
+      "zeme": "United States, United Kingdom, Japan, Iceland",
+      "hraji": "Tom Cruise, Morgan Freeman, Olga Kurylenko, Andrea Riseborough, Nikolaj Coster-Waldau, Zoë Bell, Melissa Leo",
+      "scenar": "Joseph Kosinski, William Monahan, Michael Arndt",
+      "kamera": "Claudio Miranda"
     },
     {
       "nazevCz": "Okja",
@@ -5103,7 +5667,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "South Korea, United States"
+      "zeme": "South Korea, United States",
+      "hraji": "Ahn Seo-hyun, Jake Gyllenhaal, Tilda Swinton, Paul Dano, Steven Yeun, Lily Collins, Shirley Henderson, Kelly Macdonald, Giancarlo Esposito, Devon Bostick",
+      "scenar": "Bong Joon-ho",
+      "kamera": "Darius Khondji"
     },
     {
       "nazevCz": "Na kometě",
@@ -5130,7 +5697,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Emil Horváth, Magdaléna Vášáryová, František Filipovský, Josef Větrovec, Čestmír Řanda, Vladimír Menšík, Jiřina Jirásková, Karel Effa, Jaroslav Mareš, Steva Maršálek",
+      "scenar": "Karel Zeman, Jan Procházka",
+      "kamera": "Bohuslav Pikhart, Rudolf Stahl"
     },
     {
       "nazevCz": "Outland",
@@ -5157,7 +5727,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Sean Connery, Peter Boyle, Frances Sternhagen, Kika Markham, James Sikking, Steven Berkoff, John Ratzenberger, Clarke Peters, Eugene Lipinski, Gary Olsen",
+      "scenar": "Peter Hyams",
+      "kamera": "Stephen Goldblatt"
     },
     {
       "nazevCz": "Outlander",
@@ -5184,7 +5757,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Czech Republic, France, Germany, United States"
+      "zeme": "Czech Republic, France, Germany, United States",
+      "hraji": "Jim Caviezel, Sophia Myles, Jack Huston, Ron Perlman, John Hurt, Aidan Devine",
+      "scenar": "Howard McCain",
+      "kamera": "Pierre Gill"
     },
     {
       "nazevCz": "Pandorum",
@@ -5211,7 +5787,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, Germany"
+      "zeme": "United Kingdom, Germany",
+      "hraji": "Dennis Quaid, Ben Foster, Cam Gigandet, Antje Traue, Cung Le, Norman Reedus, André Hennicke, Delphine Chuillot, Friederike Kempter, Wotan Wilke Möhring",
+      "scenar": "Christian Alvart",
+      "kamera": "Wedigo von Schultzendorff"
     },
     {
       "nazevCz": "Pasažéři",
@@ -5238,7 +5817,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Hong Kong"
+      "zeme": "United States, Hong Kong",
+      "hraji": "Jennifer Lawrence, Chris Pratt, Michael Sheen, Laurence Fishburne, Andy Garcia, Aurora Perrineau, Fred Melamed, Julee Cerda, Nazanin Boniadi",
+      "scenar": "Jon Spaihts",
+      "kamera": "Rodrigo Prieto"
     },
     {
       "nazevCz": "Paul",
@@ -5265,7 +5847,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Seth Rogen, Kristen Wiig, Jason Bateman, Bill Hader, Joe Lo Truglio, Blythe Danner, Sigourney Weaver, Jeffrey Tambor, Simon Pegg, Nick Frost",
+      "scenar": "Simon Pegg, Nick Frost",
+      "kamera": "Lawrence Sher"
     },
     {
       "nazevCz": "Phase IV",
@@ -5292,7 +5877,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Michael Murphy, Nigel Davenport, Lynne Frederick, Helen Horton, Alan Gifford, Robert Henderson",
+      "scenar": "Barry N. Malzberg, Mayo Simon",
+      "kamera": "Dick Bush, Ken Middleham"
     },
     {
       "nazevCz": "Fenomén",
@@ -5319,7 +5907,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "John Travolta, Kyra Sedgwick, Forest Whitaker, Robert Duvall, Jeffrey DeMunn, Richard Kiley, Brent Spiner, Elisabeth Nunziato, Bruce A. Young, David Gallagher",
+      "scenar": "Gerald Di Pego",
+      "kamera": "Phedon Papamichael"
     },
     {
       "nazevCz": "Černočerná tma",
@@ -5346,7 +5937,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Vin Diesel, Radha Mitchell, Cole Hauser, Lewis Fitz-Gerald, Claudia Black, Keith David",
+      "scenar": "Ken Wheat, David Twohy",
+      "kamera": "David Eggby"
     },
     {
       "nazevCz": "Planeta bouří",
@@ -5373,7 +5967,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Soviet Union"
+      "zeme": "Soviet Union",
+      "hraji": "Georgiy Zhzhonov, Vladimir Yemelyanov, Yuriy Sarantsev, Kyunna Ignatova, Georgy Teykh, Boris Prudkovsky",
+      "scenar": "Alexander Kazantsev",
+      "kamera": "Arkady Klimov"
     },
     {
       "nazevCz": "Prometheus",
@@ -5400,7 +5997,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Noomi Rapace, Michael Fassbender, Guy Pearce, Idris Elba, Logan Marshall-Green, Charlize Theron, Rafe Spall, Patrick Wilson, Peter O'Toole, Sean Harris",
+      "scenar": "Damon Lindelof, Jon Spaihts",
+      "kamera": "Dariusz Wolski"
     },
     {
       "nazevCz": "Quatermass and the Pit",
@@ -5427,7 +6027,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "James Donald, Andrew Keir, Barbara Shelley, Julian Glover, Duncan Lamont, Bryan Marshall, Hugh Manning, Roger Avon, Robert Morris",
+      "scenar": "Nigel Kneale",
+      "kamera": "Arthur Grant"
     },
     {
       "nazevCz": "Ready Player One: Hra začíná",
@@ -5454,7 +6057,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, India, Singapore, Canada, United Kingdom, Japan, Australia"
+      "zeme": "United States, India, Singapore, Canada, United Kingdom, Japan, Australia",
+      "hraji": "Olivia Cooke, Ben Mendelsohn, T. J. Miller, Tye Sheridan, Mark Rylance, Lena Waithe, Simon Pegg, Win Morisaki, Hannah John-Kamen, Susan Lynch",
+      "scenar": "Zak Penn, Ernest Cline",
+      "kamera": "Janusz Kamiński"
     },
     {
       "nazevCz": "Renaissance",
@@ -5481,7 +6087,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France, Luxembourg, United Kingdom, Belgium, United States"
+      "zeme": "France, Luxembourg, United Kingdom, Belgium, United States",
+      "hraji": "Daniel Craig, Catherine McCormack, Jonathan Pryce",
+      "scenar": "Alexandre de La Patellière, Matthieu Delaporte",
+      "kamera": null
     },
     {
       "nazevCz": "Repo Men",
@@ -5508,7 +6117,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, Canada, Japan, United States"
+      "zeme": "United Kingdom, Canada, Japan, United States",
+      "hraji": "Jude Law, Forest Whitaker, Alice Braga, Liev Schreiber, Carice van Houten, Chandler Canterbury, Liza Lapira, Yvette Nicole Brown, RZA, Carlos Diaz",
+      "scenar": "Eric Garcia, Garrett Lerner",
+      "kamera": "Enrique Chediak"
     },
     {
       "nazevCz": "Riddick",
@@ -5535,7 +6147,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada, United States"
+      "zeme": "Canada, United States",
+      "hraji": "Vin Diesel, Karl Urban, Katee Sackhoff, Jordi Mollà, Bokeem Woodbine, Dave Bautista, Nolan Gerard Funk, Noah Danby, Keri Hilson, Matthew Nable",
+      "scenar": "David Twohy",
+      "kamera": "David Eggby"
     },
     {
       "nazevCz": "Zrození Planety opic",
@@ -5562,7 +6177,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom, Canada"
+      "zeme": "United States, United Kingdom, Canada",
+      "hraji": "James Franco, Freida Pinto, John Lithgow, Brian Cox, Tom Felton, David Oyelowo, Andy Serkis, Tyler Labine, David Hewlett, Jamie Harris",
+      "scenar": "Rick Jaffa, Amanda Silver",
+      "kamera": "Andrew Lesnie"
     },
     {
       "nazevCz": "Robot & Frank",
@@ -5589,7 +6207,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Frank Langella, James Marsden, Liv Tyler, Susan Sarandon, Jeremy Sisto, Peter Sarsgaard, Ana Gasteyer, Katherine Waterston, Jeremy Strong, Bonnie Bentley",
+      "scenar": "Christopher Ford",
+      "kamera": "Matthew J. Lloyd"
     },
     {
       "nazevCz": "Robot Jox",
@@ -5616,7 +6237,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Italy"
+      "zeme": "United States, Italy",
+      "hraji": "Gary Graham, Anne-Marie Johnson, Paul Koslo, Jeffrey Combs, Jason Marsden, Carolyn Purdy, Russel Case, Robert Sampson, Hilary Mason, Ian Patrick Williams",
+      "scenar": "Joe Haldeman",
+      "kamera": "Mac Ahlberg"
     },
     {
       "nazevCz": "Rogue One: Star Wars Story",
@@ -5643,7 +6267,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Felicity Jones, Diego Luna, Riz Ahmed, Ben Mendelsohn, Donnie Yen, Jiang Wen, Forest Whitaker, Mads Mikkelsen, Alan Tudyk, Jonathan Aris",
+      "scenar": "Tony Gilroy, Chris Weitz, Gary Whitta, John Knoll",
+      "kamera": "Greig Fraser"
     },
     {
       "nazevCz": "Rollerball",
@@ -5670,7 +6297,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, Canada, United States"
+      "zeme": "United Kingdom, Canada, United States",
+      "hraji": "James Caan, John Houseman, Maud Adams, John Beck, Moses Gunn, Ralph Richardson, Richard LeParmentier, Pamela Hensley, Shane Rimmer, Burt Kwouk",
+      "scenar": "William Harrison, Norman Jewison",
+      "kamera": "Douglas Slocombe"
     },
     {
       "nazevCz": "Rose of Nevada",
@@ -5697,7 +6327,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "George MacKay, Callum Turner, Rosalind Eleazar, Francis Magee, Mary Woodvine, Edward Rowe",
+      "scenar": "Mark Jenkin",
+      "kamera": null
     },
     {
       "nazevCz": "Safety Not Guaranteed",
@@ -5724,7 +6357,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Aubrey Plaza, Mark Duplass, Jake Johnson, Jeff Garlin, Mary Lynn Rajskub, Kristen Bell, Karan Soni, Lynn Shelton, Derek Connolly, Jenica Bergere",
+      "scenar": "Derek Connolly",
+      "kamera": null
     },
     {
       "nazevCz": "Saturn 3",
@@ -5751,7 +6387,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Farrah Fawcett, Kirk Douglas, Harvey Keitel",
+      "scenar": "Martin Amis, John Barry",
+      "kamera": "Billy Williams"
     },
     {
       "nazevCz": "Scanners",
@@ -5778,7 +6417,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada"
+      "zeme": "Canada",
+      "hraji": "Stephen Lack, Jennifer O'Neill, Patrick McGoohan, Michael Ironside, Heiner Lauterbach, Niels Clausnitzer, Manfred Schott, Lawrence Dane, Fred Döderlein, William Hope",
+      "scenar": "David Cronenberg",
+      "kamera": "Mark Irwin"
     },
     {
       "nazevCz": "Screamers",
@@ -5805,7 +6447,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada, Japan"
+      "zeme": "Canada, Japan",
+      "hraji": "Peter Weller, Roy Dupuis, Jennifer Rubin, Charles Powell, Michael Caloz, Henry Ramer, Leni Parker, Liliana Komorowska, Andrew Lauer, Ron White",
+      "scenar": "Dan O'Bannon, Miguel Tejada-Flores, Philip K. Dick",
+      "kamera": "Rodney Gibbons"
     },
     {
       "nazevCz": "Serenity",
@@ -5832,7 +6477,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Nathan Fillion, Gina Torres, Alan Tudyk, Morena Baccarin, Adam Baldwin, Jewel Staite, Sean Maher, Summer Glau, Ron Glass, Chiwetel Ejiofor",
+      "scenar": "Joss Whedon",
+      "kamera": "Jack N. Green"
     },
     {
       "nazevCz": "Sexmise",
@@ -5859,7 +6507,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Poland"
+      "zeme": "Poland",
+      "hraji": "Jerzy Stuhr, Olgierd Łukaszewicz, Beata Tyszkiewicz, Bozena Stryjkówna, Boguslawa Pawelec, Hanna Stankówna, Wiesław Michnikowski, Ryszarda Hanin, Ewa Szykulska, Alicja Zommer",
+      "scenar": "Juliusz Machulski, Pavel Hajný",
+      "kamera": "Jerzy Łukaszewicz"
     },
     {
       "nazevCz": "Shin Godzilla",
@@ -5886,7 +6537,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Japan"
+      "zeme": "Japan",
+      "hraji": "Hiroki Hasegawa, Yutaka Takenouchi, Satomi Ishihara",
+      "scenar": "Hideaki Anno",
+      "kamera": "Kōsuke Yamada"
     },
     {
       "nazevCz": "Shin Ultraman",
@@ -5913,7 +6567,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Japan"
+      "zeme": "Japan",
+      "hraji": "Takumi Saito, Masami Nagasawa, Hidetoshi Nishijima",
+      "scenar": "Hideaki Anno",
+      "kamera": null
     },
     {
       "nazevCz": "Znamení",
@@ -5940,7 +6597,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Mel Gibson, Joaquin Phoenix, Abigail Breslin, Rory Culkin, Cherry Jones, M. Night Shyamalan, Angela Eckert, Merritt Wever, Michael Showalter, Patricia Kalember",
+      "scenar": "M. Night Shyamalan",
+      "kamera": "Tak Fujimoto"
     },
     {
       "nazevCz": "Malí vojáci",
@@ -5967,7 +6627,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Kirsten Dunst, Gregory Smith, Jay Mohr, Phil Hartman, Kevin Dunn, Denis Leary, Frank Langella, Tommy Lee Jones, David Cross, Dick Miller",
+      "scenar": "Ted Elliott, Terry Rossio",
+      "kamera": "Jamie Anderson"
     },
     {
       "nazevCz": "Voják",
@@ -5994,7 +6657,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Kurt Russell, Jason Scott Lee, Connie Nielsen, Michael Chiklis, Gary Busey, Jason Isaacs, Corbin Bleu, Paul Dillon, Carsten Norgaard, Sean Pertwee",
+      "scenar": "David Peoples",
+      "kamera": "David Tattersall"
     },
     {
       "nazevCz": "Sorcerer",
@@ -6021,7 +6687,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Mexico"
+      "zeme": "United States, Mexico",
+      "hraji": "Roy Scheider, Bruno Cremer, Francisco Rabal, Amidou, Peter Capell, Karl John, Friedrich von Ledebur, Jacques François, Jean-Luc Bideau, Joe Spinell",
+      "scenar": "Walon Green",
+      "kamera": "Dick Bush, John M. Stephens"
     },
     {
       "nazevCz": "Soylent Green",
@@ -6048,7 +6717,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Charlton Heston, Edward G. Robinson, Leigh Taylor-Young, Chuck Connors, Joseph Cotten, Whit Bissell, Brock Peters, Paula Kelly, Celia Lovsky, Cyril Delevanti",
+      "scenar": "Stanley R. Greenberg, Harry Harrison",
+      "kamera": "Richard H. Kline"
     },
     {
       "nazevCz": "Spaceballs",
@@ -6075,7 +6747,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Bill Pullman, John Candy, Rick Moranis, Daphne Zuniga, Dick Van Patten, Joan Rivers, Mel Brooks, Jim J. Bullock, Bubba Smith, Dom DeLuise",
+      "scenar": "Mel Brooks, Ronny Graham, Thomas Meehan",
+      "kamera": "Nick McLean"
     },
     {
       "nazevCz": "Koule",
@@ -6102,7 +6777,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Dustin Hoffman, Sharon Stone, Samuel L. Jackson, Liev Schreiber, Peter Coyote, Queen Latifah, Huey Lewis, James Pickens Jr.",
+      "scenar": "Kurt Wimmer, Paul Attanasio",
+      "kamera": "Adam Greenberg"
     },
     {
       "nazevCz": "Spider-Man: Napříč paralelními světy",
@@ -6129,7 +6807,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Shameik Moore, Hailee Steinfeld, Brian Tyree Henry",
+      "scenar": "David Callaham",
+      "kamera": null
     },
     {
       "nazevCz": "Splice",
@@ -6156,7 +6837,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada, France, United States"
+      "zeme": "Canada, France, United States",
+      "hraji": "Adrien Brody, Sarah Polley, Delphine Chanéac, David Hewlett",
+      "scenar": "Vincenzo Natali",
+      "kamera": "Tetsuo Nagata"
     },
     {
       "nazevCz": "Split Second",
@@ -6183,7 +6867,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Rutger Hauer, Kim Cattrall, Alastair Duncan, Michael J. Pollard, Alun Armstrong, Pete Postlethwaite, Ian Dury",
+      "scenar": "Gary Scott Thompson",
+      "kamera": "Clive Tickner"
     },
     {
       "nazevCz": "Spring",
@@ -6210,7 +6897,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Italy"
+      "zeme": "United States, Italy",
+      "hraji": "Lou Taylor Pucci, Nadia Hilker, Francesco Carnelutti, Holly Hawkins",
+      "scenar": "Justin Benson",
+      "kamera": "Aaron Moorhead"
     },
     {
       "nazevCz": "Star Trek III: Pátrání po Spockovi",
@@ -6237,7 +6927,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Leonard Nimoy, DeForest Kelley, James Doohan, George Takei, Walter Koenig, Nichelle Nichols, Christopher Lloyd, Merritt Butrick, Robin Curtis, Judith Anderson",
+      "scenar": "Leonard Nimoy, Harve Bennett",
+      "kamera": "Charles Correll"
     },
     {
       "nazevCz": "Star Trek: První kontakt",
@@ -6264,7 +6957,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Gates McFadden, James Cromwell, Brent Spiner, LeVar Burton, Michael Dorn, Alfre Woodard, Patrick Stewart, Jonathan Frakes, Alice Krige, Neal McDonough",
+      "scenar": "Brannon Braga, Ronald D. Moore",
+      "kamera": "Matthew F. Leonetti"
     },
     {
       "nazevCz": "Star Trek: Film",
@@ -6291,7 +6987,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "DeForest Kelley, James Doohan, Nichelle Nichols, George Takei, Persis Khambatta, Stephen Collins, William Shatner, Leonard Nimoy, Majel Barrett, Grace Lee Whitney",
+      "scenar": "Harold Livingston, Alan Dean Foster, Gene Roddenberry",
+      "kamera": "Richard H. Kline"
     },
     {
       "nazevCz": "Hvězdná brána",
@@ -6318,7 +7017,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France, United States"
+      "zeme": "France, United States",
+      "hraji": "Kurt Russell, Mili Avital, Viveca Lindfors, James Spader, Jaye Davidson, John Diehl, Erick Avari, Alexis Cruz, Djimon Hounsou, Frank Welker",
+      "scenar": "Roland Emmerich, Dean Devlin",
+      "kamera": "Karl Walter Lindenlaub"
     },
     {
       "nazevCz": "Stray Dog: Kerberos Panzer Cops",
@@ -6345,7 +7047,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Japan"
+      "zeme": "Japan",
+      "hraji": "Yoshikatsu Fujiki, Shigeru Chiba, Takashi Matsuyama",
+      "scenar": "Mamoru Oshii",
+      "kamera": null
     },
     {
       "nazevCz": "Super 8",
@@ -6372,7 +7077,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Joel Courtney, Elle Fanning, Kyle Chandler, Riley Griffiths, Ryan Lee, Ron Eldard, Noah Emmerich, David Gallagher, AJ Michalka, Amanda Foreman",
+      "scenar": "J. J. Abrams",
+      "kamera": "Larry Fong"
     },
     {
       "nazevCz": "Synchronicity",
@@ -6399,7 +7107,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "A. J. Bowen, Brianne Davis, Michael Ironside, Chad McKnight",
+      "scenar": "Jacob Gentry",
+      "kamera": null
     },
     {
       "nazevCz": "Tenet",
@@ -6426,7 +7137,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "John David Washington, Robert Pattinson, Elizabeth Debicki, Dimple Kapadia, Aaron Taylor-Johnson, Clémence Poésy, Michael Caine, Kenneth Branagh, Martin Donovan, Andrew Howard",
+      "scenar": "Christopher Nolan",
+      "kamera": "Hoyte van Hoytema"
     },
     {
       "nazevCz": "Propast",
@@ -6453,7 +7167,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Ed Harris, Mary Elizabeth Mastrantonio, Michael Biehn, Leo Burmester, Todd Graff, J. C. Quinn, Adam Nelson, Dick Warlock, J. Kenneth Campbell, Ken Jenkins",
+      "scenar": "James Cameron",
+      "kamera": "Mikael Salomon"
     },
     {
       "nazevCz": "Správci osudu",
@@ -6480,7 +7197,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Matt Damon, Emily Blunt, Anthony Mackie, John Slattery, Terence Stamp, Michael Kelly, Anthony Ruivivar, David Alan Basche, Lauren Hodges, Jon Stewart",
+      "scenar": "George Nolfi",
+      "kamera": "John Toll"
     },
     {
       "nazevCz": "The Adventures of Buckaroo Banzai Across the 8th Dimension",
@@ -6507,7 +7227,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Peter Weller, Ellen Barkin, John Lithgow, Jeff Goldblum, Christopher Lloyd, Lewis Smith, Carl Lumbly, Clancy Brown, Matt Clark, Robert Ito",
+      "scenar": "Earl Mac Rauch",
+      "kamera": "Fred Koenekamp, Jordan Cronenweth"
     },
     {
       "nazevCz": "The Arrival",
@@ -6534,7 +7257,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Mexico, United States"
+      "zeme": "Mexico, United States",
+      "hraji": "Charlie Sheen, Lindsay Crouse, Richard Schiff, Ron Silver, Teri Polo, Buddy Joe Hooker, Leon Rippy",
+      "scenar": "David Twohy",
+      "kamera": "Hiro Narita"
     },
     {
       "nazevCz": "Černá díra",
@@ -6561,7 +7287,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Maximilian Schell, Anthony Perkins, Robert Forster, Joseph Bottoms, Yvette Mimieux, Ernest Borgnine, Roddy McDowall, Slim Pickens, Wolfgang Ziffer, Gary Nelson",
+      "scenar": "Gerry Day, Jeb Rosebrook",
+      "kamera": "Frank V. Phillips"
     },
     {
       "nazevCz": "The Blob",
@@ -6588,7 +7317,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Steve McQueen, Aneta Corsaut, Olin Howland, Earl Rowe, Hugh Graham 1st Baron Atholstan, Pamela Curran",
+      "scenar": "Kay Linaker",
+      "kamera": null
     },
     {
       "nazevCz": "The Blob",
@@ -6615,7 +7347,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Kevin Dillon, Shawnee Smith, Donovan Leitch, Jeffrey DeMunn, Candy Clark, Joe Seneca, Donovan, Paul McCrane, Art LaFleur, Ricky Paull Goldin",
+      "scenar": "Frank Darabont, Chuck Russell, Kay Linaker",
+      "kamera": "Mark Irwin"
     },
     {
       "nazevCz": "The Brother from Another Planet",
@@ -6642,7 +7377,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Joe Morton, Steve James, Bill Cobbs, David Strathairn, Dee Dee Bridgewater, Caroline Aaron, John Sayles, Fisher Stevens, Renn Woods, Rosetta LeNoire",
+      "scenar": "John Sayles",
+      "kamera": "Ernest Dickerson"
     },
     {
       "nazevCz": "Osudový dotek",
@@ -6669,7 +7407,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Ashton Kutcher, Amy Smart, Elden Henson, William Lee Scott, Melora Walters, Eric Stoltz, Ethan Suplee, Logan Lerman, Callum Keith Rennie, John Patrick Amedori",
+      "scenar": "Eric Bress, J. Mackye Gruber",
+      "kamera": "Matthew F. Leonetti"
     },
     {
       "nazevCz": "Cela",
@@ -6696,7 +7437,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Germany, United States"
+      "zeme": "Germany, United States",
+      "hraji": "Jennifer Lopez, Vince Vaughn, Vincent D'Onofrio, Jake Weber, Dylan Baker, Marianne Jean-Baptiste, Jake Thomas, Patrick Bauchau, Gerry Becker, Tara Subkoff",
+      "scenar": "Mark Protosevich",
+      "kamera": null
     },
     {
       "nazevCz": "Riddick: Kronika temna",
@@ -6723,7 +7467,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Karl Urban, Judi Dench, Thandiwe Newton, Nick Chinlund, Colm Feore, Alexa Davalos, Keith David, Vin Diesel, Linus Roache, Christina Cox",
+      "scenar": "David Twohy",
+      "kamera": "Hugh Johnson"
     },
     {
       "nazevCz": "The Chronicles of Riddick: Dark Fury",
@@ -6750,7 +7497,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Vin Diesel, Rhiana Griffith, Keith David, Roger Jackson",
+      "scenar": "David Twohy, Ken Wheat, Tress MacNeille",
+      "kamera": null
     },
     {
       "nazevCz": "The Circle",
@@ -6777,7 +7527,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Arab Emirates, United States, France"
+      "zeme": "United Arab Emirates, United States, France",
+      "hraji": "Tom Hanks, Emma Watson, John Boyega, Karen Gillan, Patton Oswalt, Bill Paxton, Glenne Headly, Ellar Coltrane, Poorna Jagannathan, Jimmy Wong",
+      "scenar": "James Ponsoldt, Dave Eggers",
+      "kamera": "Matthew Libatique"
     },
     {
       "nazevCz": "Paradox Cloverfield",
@@ -6804,7 +7557,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Daniel Brühl, Elizabeth Debicki, Aksel Hennie, Gugu Mbatha-Raw, Chris O'Dowd, John Ortiz, David Oyelowo, Zhang Ziyi, Donal Logue, Suzanne Cryer",
+      "scenar": "Oren Uziel, Doug Jung",
+      "kamera": "Dan Mindel"
     },
     {
       "nazevCz": "Temný krystal",
@@ -6831,7 +7587,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Lisa Maxwell, Billie Whitelaw, Steve Whitmire, Barry Dennen, Michael Kilgarriff",
+      "scenar": "David Odell, Jim Henson",
+      "kamera": "Oswald Morris"
     },
     {
       "nazevCz": "Den poté",
@@ -6858,7 +7617,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Dennis Quaid, Jake Gyllenhaal, Emmy Rossum, Ian Holm, Sela Ward, Dash Mihok, Jay O. Sanders, Austin Nichols, Arjay Smith, Tamlyn Tomita",
+      "scenar": "Roland Emmerich, Jeffrey Nachmanoff, Whitley Strieber",
+      "kamera": "Ueli Steiger"
     },
     {
       "nazevCz": "Den trifidů",
@@ -6885,7 +7647,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Howard Keel, Kieron Moore, Janette Scott, Nicole Maurey, Mervyn Johns, Carole Ann Ford",
+      "scenar": "Philip Yordan, John Wyndham",
+      "kamera": "Ted Moore"
     },
     {
       "nazevCz": "The Discovery",
@@ -6912,7 +7677,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Rooney Mara, Jason Segel, Robert Redford, Riley Keough, Jesse Plemons, Ron Canada",
+      "scenar": "Charlie McDowell",
+      "kamera": "Sturla Brandth Grøvlen"
     },
     {
       "nazevCz": "Vynález zkázy",
@@ -6939,7 +7707,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Lubor Tokoš, František Šlégr, Miloslav Holub, Otto Šimánek, Felix le Breux, František Řehák, Alena Kreuzmannová, Arnošt Navrátil, Václav Kyzlink, Václav Babka",
+      "scenar": "František Hrubín, Karel Zeman, Jiří Brdečka",
+      "kamera": "Jiří Tarantík"
     },
     {
       "nazevCz": "The Fare",
@@ -6966,7 +7737,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Gino Anthony Pesi, Brinna Kelly, Jason Stuart",
+      "scenar": "Brinna Kelly",
+      "kamera": null
     },
     {
       "nazevCz": "The Frame",
@@ -6993,7 +7767,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "David Carranza, Tiffany Mualem, Cal Bartlett",
+      "scenar": "Jamin Winans",
+      "kamera": null
     },
     {
       "nazevCz": "The Hidden",
@@ -7020,7 +7797,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Kyle MacLachlan, Michael Nouri, Claudia Christian, Ed O'Ross, Larry Cedar, Chris Mulkey, James Luisi, Branscombe Richmond, Clu Gulager, Danny Trejo",
+      "scenar": "Jim Kouf",
+      "kamera": "Jacques Haitkin"
     },
     {
       "nazevCz": "The History of Time Travel",
@@ -7047,7 +7827,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Stephen Adami, Krista Ales, Valerie Black",
+      "scenar": "Ricky Kennedy",
+      "kamera": null
     },
     {
       "nazevCz": "Stopařův průvodce po Galaxii",
@@ -7074,7 +7857,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Zooey Deschanel, Yasiin Bey, Sam Rockwell, Bill Nighy, Anna Chancellor, John Malkovich, Alan Rickman, Warwick Davis, Stephen Fry, Helen Mirren",
+      "scenar": "Karey Kirkpatrick, Douglas Adams",
+      "kamera": "Igor Jadue-Lillo"
     },
     {
       "nazevCz": "Hunger Games",
@@ -7101,7 +7887,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Josh Hutcherson, Liam Hemsworth, Woody Harrelson, Lenny Kravitz, Stanley Tucci, Willow Shields, Isabelle Fuhrman, Amandla Stenberg, Alexander Ludwig, Toby Jones",
+      "scenar": "Billy Ray, Gary Ross, Suzanne Collins",
+      "kamera": "Tom Stern"
     },
     {
       "nazevCz": "The Infinite Man",
@@ -7128,7 +7917,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Australia"
+      "zeme": "Australia",
+      "hraji": "Josh McConville, Hannah Marshall, Alex Dimitriades",
+      "scenar": "Hugh Sullivan",
+      "kamera": null
     },
     {
       "nazevCz": "Ztracený svět: Jurský park",
@@ -7155,7 +7947,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Jeff Goldblum, Julianne Moore, Pete Postlethwaite, Vince Vaughn, Richard Schiff, Peter Stormare, Vanessa Lee Chester, Arliss Howard, Harvey Jason, Thomas F. Duffy",
+      "scenar": "David Koepp",
+      "kamera": "Janusz Kamiński"
     },
     {
       "nazevCz": "Matrix Reloaded",
@@ -7182,7 +7977,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Laurence Fishburne, Carrie-Anne Moss, Hugo Weaving, Gloria Foster, Lambert Wilson, Monica Bellucci, Daniel Bernhardt, Jada Pinkett Smith, Harold Perrineau, Leigh Whannell",
+      "scenar": "Lilly Wachowski, Lana Wachowski",
+      "kamera": "Bill Pope"
     },
     {
       "nazevCz": "Platforma",
@@ -7209,7 +8007,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Spain"
+      "zeme": "Spain",
+      "hraji": "Emilio Buale, Zorion Egileor, Alexandra Masangkay, Antonia San Juan, Iván Massagué",
+      "scenar": "David Desola",
+      "kamera": "Jon D. Domínguez"
     },
     {
       "nazevCz": "The Puppet Masters",
@@ -7236,7 +8037,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Donald Sutherland, Eric Thal, Julie Warner, Keith David, Andrew Robinson, Dale Dye, Marshall Bell, Richard Belzer, Will Patton, Yaphet Kotto",
+      "scenar": "Ted Elliott, Terry Rossio, David S. Goyer",
+      "kamera": "Clive Tickner"
     },
     {
       "nazevCz": "The Red Spectacles",
@@ -7263,7 +8067,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Japan"
+      "zeme": "Japan",
+      "hraji": "Shigeru Chiba, Machiko Washio, Hideyuki Tanaka, Tesshō Genda, Mako Hyōdō, Hideyo Amamoto, Ichirō Nagai",
+      "scenar": "Mamoru Oshii",
+      "kamera": null
     },
     {
       "nazevCz": "Running Man",
@@ -7290,7 +8097,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Arnold Schwarzenegger, María Conchita Alonso, Yaphet Kotto, Jim Brown, Jesse Ventura, Charles Kalani, Dweezil Zappa, Richard Dawson, Erland van Lidth, Mick Fleetwood",
+      "scenar": "Steven E. de Souza, Stephen King",
+      "kamera": "Thomas Del Ruth"
     },
     {
       "nazevCz": "Tajemství Ocelového města",
@@ -7317,7 +8127,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Czechoslovakia"
+      "zeme": "Czechoslovakia",
+      "hraji": "Jaromír Hanzlík, Martin Růžek, Josef Vinklář, Petr Kostka, Jan Potměšil, Taťjana Medvecká, Josef Somr, Petr Čepek, Tomáš Holý, Vilém Besser",
+      "scenar": "Ondřej Vogeltanz, Ludvík Ráža",
+      "kamera": "Jan Němeček"
     },
     {
       "nazevCz": "The Signal",
@@ -7344,7 +8157,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Laurence Fishburne, Brenton Thwaites, Lin Shaye, Olivia Cooke, Beau Knapp, Sarah Clarke",
+      "scenar": "William Eubank, Carlyle Eubank, David Frigerio, Sebastian Gutierrez",
+      "kamera": "David Lanzenberg"
     },
     {
       "nazevCz": "Stroj času",
@@ -7371,7 +8187,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Rod Taylor, Alan Young, Yvette Mimieux, Sebastian Cabot, Whit Bissell, Tom Helmore, Sabine Eggerth, Alfred Balthoff, Curt Ackermann, Kurt Waitzmann",
+      "scenar": "David Duncan",
+      "kamera": "Paul Vogel"
     },
     {
       "nazevCz": "Stroj času",
@@ -7398,7 +8217,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Arab Emirates, United States"
+      "zeme": "United Arab Emirates, United States",
+      "hraji": "Guy Pearce, Mark Addy, Samantha Mumba, Phyllida Law, Sienna Guillory, Jeremy Irons, Alan Young, Orlando Jones, Doug Jones",
+      "scenar": "John Logan, David Duncan",
+      "kamera": "Donald McAlpine"
     },
     {
       "nazevCz": "Putující Země",
@@ -7425,7 +8247,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "China"
+      "zeme": "China",
+      "hraji": "Qu Chuxiao, Li Guangjie, Ng Man-tat, Zhao Jinmai, Wu Jing, Qu Jingjing",
+      "scenar": "Frant Gwo, Gong Geer, Ye Ruchang, Ye Junce, Yan Dongxu",
+      "kamera": "Michael Liu, Linke Zhang"
     },
     {
       "nazevCz": "Válka světů",
@@ -7452,7 +8277,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Gene Barry, Ann Robinson, Cedric Hardwicke, Les Tremayne, Edgar Barrier, Henry Brandon, Ivan Lebedeff, Jack Kruschen, Paul Frees, Robert Cornthwaite",
+      "scenar": "H. G. Wells, Barré Lyndon",
+      "kamera": "George Barnes"
     },
     {
       "nazevCz": "Divoký robot",
@@ -7479,7 +8307,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Japan"
+      "zeme": "United States, Japan",
+      "hraji": "Lupita Nyong&apos;o, Pedro Pascal, Kit Connor",
+      "scenar": "Chris Sanders",
+      "kamera": null
     },
     {
       "nazevCz": "Them!",
@@ -7506,7 +8337,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "James Whitmore, Edmund Gwenn, Joan Weldon, James Arness, Fess Parker, Onslow Stevens, Leonard Nimoy, Richard Bellis, Ann Doran, Charles Meredith",
+      "scenar": "Ted Sherdeman",
+      "kamera": "Sidney Hickox"
     },
     {
       "nazevCz": "They Cloned Tyrone",
@@ -7533,7 +8367,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "John Boyega, Jamie Foxx, Teyonah Parris",
+      "scenar": "Tony Rettenmaier, Juel Taylor",
+      "kamera": "Ken Seng"
     },
     {
       "nazevCz": "Oni žijí",
@@ -7560,7 +8397,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Netherlands"
+      "zeme": "United States, Netherlands",
+      "hraji": "Roddy Piper, Keith David, Meg Foster, Raymond St. Jacques, George Buck Flower, Sy Richardson, Tommy Morrison, Norman Alden, Kerry Rossall",
+      "scenar": "John Carpenter",
+      "kamera": "Gary B. Kibbe"
     },
     {
       "nazevCz": "This Island Earth",
@@ -7587,7 +8427,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Jeff Morrow, Faith Domergue, Rex Reason, Russell David Johnson, Lance Fuller, Douglas Spencer, Olan Soule, Orangey, Richard Deacon, Robert Nichols",
+      "scenar": "Raymond F. Jones",
+      "kamera": "Clifford Stine"
     },
     {
       "nazevCz": "Time After Time",
@@ -7614,7 +8457,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Malcolm McDowell, David Warner, Mary Steenburgen, Charles Cioffi, Patti D'Arbanville, Laurie Main, Joseph Maher, Corey Feldman, Albert Augier, Byron Webster",
+      "scenar": "Nicholas Meyer",
+      "kamera": "Paul Lohmann"
     },
     {
       "nazevCz": "Time Trap",
@@ -7641,7 +8487,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Reiley McClendon, Cassidy Gifford, Brianne Howey",
+      "scenar": "Mark Dennis",
+      "kamera": "Mike Simpson"
     },
     {
       "nazevCz": "Titan A.E.",
@@ -7668,7 +8517,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, United Kingdom"
+      "zeme": "United States, United Kingdom",
+      "hraji": "Matt Damon, Drew Barrymore, Bill Pullman",
+      "scenar": "Joss Whedon, Ben Edlund, John August",
+      "kamera": null
     },
     {
       "nazevCz": "Triangle",
@@ -7695,7 +8547,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, Australia"
+      "zeme": "United Kingdom, Australia",
+      "hraji": "Melissa George, Liam Hemsworth, Rachael Carpani, Jack Taylor, Michael Dorman, Henry Nixon, Emma Lung",
+      "scenar": "Christopher Smith",
+      "kamera": "Robert Humphreys"
     },
     {
       "nazevCz": "Turbo Kid",
@@ -7722,7 +8577,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada, New Zealand, United States"
+      "zeme": "Canada, New Zealand, United States",
+      "hraji": "Munro Chambers, Laurence Leboeuf, Michael Ironside, Aaron Jeffery, Romano Orzari, Yves Corbeil, David Rigby, Jason Eisener, Rob deLeeuw, Jodie Rimmer",
+      "scenar": "François Simard, Anouk Whissell, Yoann-Karl Whissell",
+      "kamera": "Sylvain Lemaitre"
     },
     {
       "nazevCz": "Tykho Moon",
@@ -7749,7 +8607,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "France, Germany, United Kingdom"
+      "zeme": "France, Germany, United Kingdom",
+      "hraji": "Frédéric Gorny, Jean-Louis Trintignant, Johan Leysen, Julie Delpy, Marie Laforêt, Marilyne Canto, Michel Piccoli, Richard Bohringer, Roger Dumas, Yann Collette",
+      "scenar": "Enki Bilal, Dan Franck",
+      "kamera": "Éric Gautier"
     },
     {
       "nazevCz": "Underwater",
@@ -7776,7 +8637,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Kristen Stewart, Jessica Henwick, T. J. Miller, Vincent Cassel, John Gallagher Jr., Gunner Wright, Mamoudou Athie",
+      "scenar": "Brian Duffield, Adam Cozad",
+      "kamera": "Bojan Bazelli"
     },
     {
       "nazevCz": "Upgrade",
@@ -7803,7 +8667,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Australia"
+      "zeme": "United States, Australia",
+      "hraji": "Logan Marshall-Green, Richard Cawthorne, Linda Cropper, Betty Gabriel, Harrison Sloan Gilbertson, Clayton Jacobson, Sachin Joab, Christopher Kirby, Melanie Vallejo",
+      "scenar": "Leigh Whannell",
+      "kamera": "Stefan Duscio"
     },
     {
       "nazevCz": "Upside Down",
@@ -7830,7 +8697,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Canada, France"
+      "zeme": "Canada, France",
+      "hraji": "Jim Sturgess, Kirsten Dunst, Timothy Spall, Jayne Heitmeyer, Blu Mankuma, Neil Napier, Stella Maeve, James Kidnie, Kate Trotter, John Maclaren",
+      "scenar": "Juan Diego Solanas, Santiago Amigorena",
+      "kamera": "Pierre Gill"
     },
     {
       "nazevCz": "Válka o planetu opic",
@@ -7857,7 +8727,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States, Canada"
+      "zeme": "United States, Canada",
+      "hraji": "Andy Serkis, Judy Greer, Woody Harrelson, Steve Zahn, Karin Konoval, Terry Notary, Sara Canning, Max Lloyd-Jones, Alessandro Juliani, Ty Olsson",
+      "scenar": "Mark Bomback, Matt Reeves",
+      "kamera": "Michael Seresin"
     },
     {
       "nazevCz": "Vodní svět",
@@ -7884,7 +8757,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Dennis Hopper, Jeanne Tripplehorn, Tina Majorino, Michael Jeter, Kevin Costner, Gerard Murphy, Jack Black, Kim Coates, Jack Kehler, Leonardo Cimino",
+      "scenar": "David Twohy, Peter Rader",
+      "kamera": "Dean Semler"
     },
     {
       "nazevCz": "Westworld",
@@ -7911,7 +8787,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Yul Brynner, Richard Benjamin, James Brolin, Alan Oppenheimer, Victoria Shaw, Dick Van Patten, Steven Franken, Majel Barrett, Anne Randall, Nora Marlowe",
+      "scenar": "Michael Crichton",
+      "kamera": "Gene Polito"
     },
     {
       "nazevCz": "Když se srazí světy",
@@ -7938,7 +8817,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Richard Derr, Barbara Rush, Peter Hansen, John Hoyt, Rachel Ames, Hayden Rorke, Sandro Giglio, Frank Cady, Larry Keating, Queenie Smith",
+      "scenar": "Sydney Boehm",
+      "kamera": "W. Howard Greene, John F. Seitz"
     },
     {
       "nazevCz": "Wir",
@@ -7965,7 +8847,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "West Germany"
+      "zeme": "West Germany",
+      "hraji": "Dieter Laser, Dietmar Mues, Sabine von Maydell, Wolfgang Kaven",
+      "scenar": "Claus Hubalek, Yevgeni Zamyatin",
+      "kamera": null
     },
     {
       "nazevCz": "Without Warning",
@@ -7992,7 +8877,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Jack Palance, Martin Landau, David Caruso, Kevin Peter Hall, Cameron Mitchell, Sue Ane Langdon, Neville Brand, Ralph Meeker, Larry Storch",
+      "scenar": "Lyn Freeman, Daniel Grodnik, Bennett Tramer",
+      "kamera": "Dean Cundey"
     },
     {
       "nazevCz": "Wizards",
@@ -8019,7 +8907,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Bob Holt, Jesse Welles, Richard Romanus",
+      "scenar": "Ralph Bakshi",
+      "kamera": null
     },
     {
       "nazevCz": "Medicated",
@@ -8046,7 +8937,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Finland"
+      "zeme": "Finland",
+      "hraji": "Tapio Kauma, Ville Väisänen, Heikki Kauma",
+      "scenar": "Tapio Kauma, Ville Väisänen",
+      "kamera": null
     },
     {
       "nazevCz": "La antena",
@@ -8073,7 +8967,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "Argentina"
+      "zeme": "Argentina",
+      "hraji": "Valeria Bertuccelli, Alejandro Urdapilleta, Julieta Cardinali, Rafael Ferro, Florencia Raggi, León Dogodny, Griselda Siciliani, Carlos Aurelio López Piñeiro, Gustavo Pastorini, Ricardo Merkin",
+      "scenar": "Esteban Sapir",
+      "kamera": null
     },
     {
       "nazevCz": "Resurrection",
@@ -8100,7 +8997,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "China, France, United States"
+      "zeme": "China, France, United States",
+      "hraji": "Jackson Yee, Shu Qi, Mark Chao, Li Gengxi",
+      "scenar": "Bi Gan",
+      "kamera": "Dong Jingsong"
     },
     {
       "nazevCz": "The World's End",
@@ -8127,7 +9027,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United Kingdom, Japan, United States"
+      "zeme": "United Kingdom, Japan, United States",
+      "hraji": "Nick Frost, Simon Pegg, Rosamund Pike, Paddy Considine, Martin Freeman, Eddie Marsan, Bill Nighy, Darren Boyd, David Bradley, Michael Smiley",
+      "scenar": "Edgar Wright, Simon Pegg",
+      "kamera": "Bill Pope"
     },
     {
       "nazevCz": "Akta X",
@@ -8154,7 +9057,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "David Duchovny, Gillian Anderson, Martin Landau, Mitch Pileggi, William B. Davis, Blythe Danner, John Neville, Armin Mueller-Stahl, Jeffrey DeMunn, Terry O'Quinn",
+      "scenar": "Chris Carter, Frank Spotnitz",
+      "kamera": "Ward Russell"
     },
     {
       "nazevCz": "Plan 9 from Outer Space",
@@ -8181,7 +9087,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-15",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Tom Keene, Tor Johnson, Bunny Breckinridge, Maila Nurmi, Bela Lugosi, Tom Mason, Ed Wood, Gregory Walcott, Dudley Manlove, Joanna Lee",
+      "scenar": "Ed Wood",
+      "kamera": "William C. Thompson"
     },
     {
       "nazevCz": "Wild Horse Nine",
@@ -8208,7 +9117,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "John Malkovich, Sam Rockwell, Steve Buscemi, Bastián Bodenhöfer, Luciano Reinoso, Sofía Chacón, Laura Vila, Djure Gasic, Isabel Noriega Inzunza, Mireya Sotoconil",
+      "scenar": "Martin McDonagh",
+      "kamera": "Ben Davis"
     },
     {
       "nazevCz": "Operace Hrom",
@@ -8235,7 +9147,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Sean Connery, Claudine Auger, Adolfo Celi, Luciana Paluzzi, Rik Van Nutter, Desmond Llewelyn, Bernard Lee, Lois Maxwell, Anthony Dawson, Martine Beswick",
+      "scenar": "Richard Maibaum, John Hopkins, Jack Whittingham, Kevin McClory, Ian Fleming, Jon Hopkins",
+      "kamera": "Ted Moore"
     },
     {
       "nazevCz": "Žiješ jenom dvakrát",
@@ -8262,7 +9177,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Sean Connery, Mie Hama, Donald Pleasence, Akiko Wakabayashi, Bernard Lee, Lois Maxwell, Desmond Llewelyn, Karin Dor, Charles Gray, Ed Bishop",
+      "scenar": "Roald Dahl",
+      "kamera": "Freddie Young"
     },
     {
       "nazevCz": "V tajné službě Jejího Veličenstva",
@@ -8289,7 +9207,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "George Lazenby, Diana Rigg, Telly Savalas, Bernard Lee, Gabriele Ferzetti, Lois Maxwell, Desmond Llewelyn, Angela Scoular, Ilse Steppat, Catherine Schell",
+      "scenar": "Richard Maibaum, Simon Raven",
+      "kamera": "Michael Reed"
     },
     {
       "nazevCz": "Diamanty jsou věčné",
@@ -8316,7 +9237,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Sean Connery, Jill St. John, Charles Gray, Lana Wood, Bernard Lee, Lois Maxwell, Bruce Cabot, Bruce Glover, Laurence Naismith, Desmond Llewelyn",
+      "scenar": "Richard Maibaum, Tom Mankiewicz",
+      "kamera": "Ted Moore"
     },
     {
       "nazevCz": "Žít a nechat zemřít",
@@ -8343,7 +9267,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Roger Moore, Yaphet Kotto, Jane Seymour, David Hedison, Bernard Lee, Lois Maxwell, Geoffrey Holder, Gloria Hendry, Clifton James, Julius Harris",
+      "scenar": "Tom Mankiewicz",
+      "kamera": "Ted Moore"
     },
     {
       "nazevCz": "Muž se zlatou zbraní",
@@ -8370,7 +9297,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom"
+      "zeme": "United Kingdom",
+      "hraji": "Roger Moore, Britt Ekland, Christopher Lee, Maud Adams, Hervé Villechaize, Bernard Lee, Desmond Llewelyn, Lois Maxwell, Richard Loo, Soon-Tek Oh",
+      "scenar": "Richard Maibaum, Tom Mankiewicz",
+      "kamera": "Ted Moore, Oswald Morris"
     },
     {
       "nazevCz": "Moonraker",
@@ -8397,7 +9327,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, France, United States"
+      "zeme": "United Kingdom, France, United States",
+      "hraji": "Roger Moore, Michael Lonsdale, Lois Chiles, Richard Kiel, Bernard Lee, Corinne Cléry, Desmond Llewelyn, Toshiro Suga, Lois Maxwell, Leila Shenna",
+      "scenar": "Christopher Wood",
+      "kamera": "Jean Tournier"
     },
     {
       "nazevCz": "Jen pro tvé oči",
@@ -8424,7 +9357,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Roger Moore, Julian Glover, Carole Bouquet, Chaim Topol, Lynn-Holly Johnson, Lois Maxwell, Desmond Llewelyn, Cassandra Harris, Michael Gothard, Eva Rueber-Staier",
+      "scenar": "Michael G. Wilson, Richard Maibaum",
+      "kamera": "Alan Hume"
     },
     {
       "nazevCz": "Chobotnička",
@@ -8451,7 +9387,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Roger Moore, Maud Adams, Louis Jourdan, Steven Berkoff, Desmond Llewelyn, Kristina Wayborn, Robert Brown, Lois Maxwell, Kabir Bedi, Vijay Amritraj",
+      "scenar": "George MacDonald Fraser, Michael G. Wilson, Richard Maibaum, Christopher Wood",
+      "kamera": "Alan Hume"
     },
     {
       "nazevCz": "Vyhlídka na vraždu",
@@ -8478,7 +9417,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Roger Moore, Tanya Roberts, Grace Jones, Patrick Macnee, Christopher Walken, Patrick Bauchau, Fiona Fullerton, Dolph Lundgren, Desmond Llewelyn, Robert Brown",
+      "scenar": "Richard Maibaum, Michael G. Wilson",
+      "kamera": "Alan Hume"
     },
     {
       "nazevCz": "Dech života",
@@ -8505,7 +9447,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Timothy Dalton, Maryam d'Abo, Desmond Llewelyn, Caroline Bliss, Robert Brown, John Terry, Art Malik, Jeroen Krabbé, John Rhys-Davies, Virginia Hey",
+      "scenar": "Richard Maibaum, Michael G. Wilson",
+      "kamera": "Alec Mills"
     },
     {
       "nazevCz": "Povolení zabíjet",
@@ -8532,7 +9477,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States, Mexico"
+      "zeme": "United Kingdom, United States, Mexico",
+      "hraji": "Timothy Dalton, Carey Lowell, Robert Davi, Talisa Soto, Caroline Bliss, Robert Brown, Desmond Llewelyn, David Hedison, Wayne Newton, Everett McGill",
+      "scenar": "Richard Maibaum, Michael G. Wilson",
+      "kamera": "Alec Mills"
     },
     {
       "nazevCz": "Zlaté oko",
@@ -8559,7 +9507,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States, Russia"
+      "zeme": "United Kingdom, United States, Russia",
+      "hraji": "Pierce Brosnan, Sean Bean, Izabella Scorupco, Famke Janssen, Judi Dench, Gottfried John, Desmond Llewelyn, Alan Cumming, Tchéky Karyo, Robbie Coltrane",
+      "scenar": "Michael France, Kevin Wade, Bruce Feirstein, Jeffrey Caine",
+      "kamera": "Phil Méheux"
     },
     {
       "nazevCz": "Zítřek nikdy neumírá",
@@ -8586,7 +9537,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States, Spain"
+      "zeme": "United Kingdom, United States, Spain",
+      "hraji": "Pierce Brosnan, Teri Hatcher, Jonathan Pryce, Judi Dench, Desmond Llewelyn, Michelle Yeoh, Ricky Jay, Vincent Schiavelli, Gerard Butler, Cecilie Thomsen",
+      "scenar": "Bruce Feirstein",
+      "kamera": "Robert Elswit"
     },
     {
       "nazevCz": "Jeden svět nestačí",
@@ -8613,7 +9567,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States, Spain"
+      "zeme": "United Kingdom, United States, Spain",
+      "hraji": "Pierce Brosnan, Sophie Marceau, Robert Carlyle, Denise Richards, Judi Dench, Robbie Coltrane, Desmond Llewelyn, John Cleese, Serena Scott Thomas, Goldie",
+      "scenar": "Bruce Feirstein, Neal Purvis, Robert Wade",
+      "kamera": "Adrian Biddle"
     },
     {
       "nazevCz": "Dnes neumírej",
@@ -8640,7 +9597,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Pierce Brosnan, Halle Berry, Toby Stephens, Rick Yune, Rosamund Pike, Judi Dench, Michael Madsen, John Cleese, Madonna, Colin Salmon",
+      "scenar": "Neal Purvis, Robert Wade",
+      "kamera": "David Tattersall"
     },
     {
       "nazevCz": "Quantum of Solace",
@@ -8667,7 +9627,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States, Italy"
+      "zeme": "United Kingdom, United States, Italy",
+      "hraji": "Daniel Craig, Olga Kurylenko, Mathieu Amalric, Gemma Arterton, Judi Dench, Jeffrey Wright, Giancarlo Giannini, Jesper Christensen, David Harbour, Fernando Guillén Cuervo",
+      "scenar": "Paul Haggis, Neal Purvis, Robert Wade",
+      "kamera": "Roberto Schaefer"
     },
     {
       "nazevCz": "Spectre",
@@ -8694,7 +9657,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States, Morocco, Italy, Austria, Canada, Mexico"
+      "zeme": "United Kingdom, United States, Morocco, Italy, Austria, Canada, Mexico",
+      "hraji": "Daniel Craig, Christoph Waltz, Monica Bellucci, Léa Seydoux, Andrew Scott, Dave Bautista, Ralph Fiennes, Naomie Harris, Ben Whishaw, Rory Kinnear",
+      "scenar": "John Logan, Jez Butterworth, Neal Purvis, Robert Wade",
+      "kamera": "Hoyte van Hoytema"
     },
     {
       "nazevCz": "Není čas zemřít",
@@ -8721,7 +9687,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-16",
-      "zeme": "United Kingdom, United States"
+      "zeme": "United Kingdom, United States",
+      "hraji": "Daniel Craig, Ralph Fiennes, Léa Seydoux, Rami Malek, Ana de Armas, Jeffrey Wright, Billy Magnussen, David Dencik, Ben Whishaw, Naomie Harris",
+      "scenar": "Phoebe Waller-Bridge, Neal Purvis, Robert Wade, Cary Joji Fukunaga",
+      "kamera": "Linus Sandgren"
     },
     {
       "nazevCz": "Brubaker",
@@ -8748,7 +9717,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "United States"
+      "zeme": "United States",
+      "hraji": "Robert Redford, Yaphet Kotto, Jane Alexander, Morgan Freeman, David Keith, Everett McGill, Murray Hamilton, Matt Clark, M. Emmet Walsh, Albert Salmi",
+      "scenar": "W. D. Richter, Arthur A. Ross",
+      "kamera": "Bruno Nuytten"
     },
     {
       "nazevCz": "Les Croix de bois",
@@ -8775,7 +9747,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Antonin Artaud, Charles Vanel, Christian-Jaque, Gabriel Gabrio, Géo Laby, Jean Galland, Jean-François Martial, Marc Valbel, Marcel Delaître, Paul Azaïs",
+      "scenar": "Raymond Bernard",
+      "kamera": null
     },
     {
       "nazevCz": "Van Gogh",
@@ -8802,7 +9777,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Jacques Dutronc, Elsa Zylberstein, Alexandra London, Bernard Le Coq, Christian Maes, Frédéric Bonpart, Gérard Séty, Leslie Azzoulai, Lise Lamétrie",
+      "scenar": "Maurice Pialat",
+      "kamera": "Gilles Henry, Jacques Loiseleux, Emmanuel Machuel"
     },
     {
       "nazevCz": "120 BPM",
@@ -8829,7 +9807,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Adèle Haenel, Antoine Reinartz, Nahuel Pérez Biscayart, Samuel Churin, Arnaud Valois, Félix Maritaud, Aloïse Sauvage, Ariel Borenstein, Coralie Russier, Simon Guélat",
+      "scenar": "Robin Campillo, Philippe Mangeot",
+      "kamera": "Jeanne Lapoirie"
     },
     {
       "nazevCz": "Buffet froid",
@@ -8856,7 +9837,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Gérard Depardieu, Bernard Blier, Jean Carmet, Carole Bouquet, Denise Gence, Geneviève Page, Jean Benguigui, Jean Rougerie, Liliane Rovère, Marco Perrin",
+      "scenar": "Bertrand Blier",
+      "kamera": "Jean Penzer"
     },
     {
       "nazevCz": "Erasmus a spol.",
@@ -8883,7 +9867,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France, Spain"
+      "zeme": "France, Spain",
+      "hraji": "Romain Duris, Judith Godrèche, Cécile de France, Kelly Reilly, Kevin Bishop, Audrey Tautou, Barnaby Metschurat, Cristina Brondo, Iddo Goldberg, Irene Montalà",
+      "scenar": "Cédric Klapisch",
+      "kamera": "Dominique Colin"
     },
     {
       "nazevCz": "Ztratil jsem své tělo",
@@ -8910,7 +9897,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France, United Kingdom, United States"
+      "zeme": "France, United Kingdom, United States",
+      "hraji": "Hakim Faris, Victoire Du Bois, Patrick d'Assumçao",
+      "scenar": "Jérémy Clapin, Guillaume Laurant",
+      "kamera": null
     },
     {
       "nazevCz": "Les Tontons flingueurs",
@@ -8937,7 +9927,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France, Italy, West Germany"
+      "zeme": "France, Italy, West Germany",
+      "hraji": "Lino Ventura, Bernard Blier, Jean Lefebvre, Francis Blanche, Venantino Venantini, Robert Dalban, Claude Rich, Béatrice Delfe, Charles Lavialle, Charles Régnier",
+      "scenar": "Albert Simonin, Georges Lautner, Michel Audiard",
+      "kamera": "Maurice Fellous"
     },
     {
       "nazevCz": "À nos amours",
@@ -8964,7 +9957,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Sandrine Bonnaire, Maurice Pialat, Dominique Besnehard, Christophe Odent, Cyril Collard, Éric Viellard, Évelyne Ker, Jacques Fieschi, Pierre-Loup Rajot",
+      "scenar": "Maurice Pialat, Arlette Langmann",
+      "kamera": "Jacques Loiseleux"
     },
     {
       "nazevCz": "La Peau douce",
@@ -8991,7 +9987,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Françoise Dorléac, Jean Desailly, Maurice Garrel, Daniel Ceccaldi, Sabine Haudepin, Charles Lavialle, Laurence Badie, Nelly Benedetti, Paule Emanuele, Philippe Dumat",
+      "scenar": "François Truffaut, Jean-Louis Richard",
+      "kamera": "Raoul Coutard"
     },
     {
       "nazevCz": "Maine Océan",
@@ -9018,7 +10017,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Bernard Dumaine, Bernard Menez, Christian Bouillette, Jean-Jacques Jelot-Blanc, Jean-Paul Bonnaire, Luis Rego, Mike Marshall, Pedro Armendáriz Jr., Yves Afonso, Lydia Feld",
+      "scenar": "Jacques Rozier, Lydia Feld",
+      "kamera": "Acácio de Almeida"
     },
     {
       "nazevCz": "De battre mon cœur s'est arrêté",
@@ -9045,7 +10047,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Romain Duris, Niels Arestrup, Linh Dan Pham, Emmanuelle Devos, Mélanie Laurent, Aure Atika, Jonathan Zaccaï, Gilles Cohen, Anton Yakovlev, Emmanuel Finkiel",
+      "scenar": "Tonino Benacquista, Jacques Audiard",
+      "kamera": "Stéphane Fontaine"
     },
     {
       "nazevCz": "L'Enfance nue",
@@ -9072,7 +10077,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Michel Terrazon, Linda Gutenberg, Raoul Billerey",
+      "scenar": "Maurice Pialat, Arlette Langmann",
+      "kamera": "Claude Beausoleil"
     },
     {
       "nazevCz": "Série noire",
@@ -9099,7 +10107,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Patrick Dewaere, Myriam Boyer, Marie Trintignant, Bernard Blier, Alain Chabat, Andreas Katsulas, Jeanne Herviale",
+      "scenar": "Alain Corneau, Georges Perec, Jim Thompson",
+      "kamera": "Pierre-William Glenn"
     },
     {
       "nazevCz": "Velký flám",
@@ -9126,7 +10137,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France, United Kingdom"
+      "zeme": "France, United Kingdom",
+      "hraji": "Bourvil, Louis de Funès, Terry-Thomas, Helmuth Schneider, Claudio Brook, Mike Marshall, Marie Dubois, Mary Marquet, Andréa Parisy, Benno Sterzenbach",
+      "scenar": "Gérard Oury, Danièle Thompson, Marcel Jullian",
+      "kamera": "Claude Renoir"
     },
     {
       "nazevCz": "Comment je me suis disputé… (ma vie sexuelle)",
@@ -9153,7 +10167,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Mathieu Amalric, Emmanuelle Devos, Chiara Mastroianni, Jeanne Balibar, Marion Cotillard, Thibault de Montalembert, Marianne Denicourt, Emmanuel Salinger, Denis Podalydès, Fabrice Desplechin",
+      "scenar": "Arnaud Desplechin, Emmanuel Bourdieu",
+      "kamera": "Éric Gautier, Stéphane Fontaine"
     },
     {
       "nazevCz": "Král a pták",
@@ -9180,7 +10197,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Jean Martin, Pascal Mazzotti, Raymond Bussières",
+      "scenar": "Jacques Prévert, Paul Grimault",
+      "kamera": null
     },
     {
       "nazevCz": "Une chambre en ville",
@@ -9207,7 +10227,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Dominique Sanda, Danielle Darrieux, Richard Berry, Michel Piccoli, Anna Gaylor, Fabienne Guyon, Georges Blaness, Jacques Revaux, Jean Porcher, Jean-François Stévenin",
+      "scenar": "Jacques Demy",
+      "kamera": "Jean Penzer"
     },
     {
       "nazevCz": "Le Goût des autres",
@@ -9234,7 +10257,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Agnès Jaoui, Jean-Pierre Bacri, Anne Alvaro, Alain Chabat, Gérard Lanvin, Brigitte Catillon, Christiane Millet",
+      "scenar": "Agnès Jaoui, Jean-Pierre Bacri",
+      "kamera": "Laurent Dailland"
     },
     {
       "nazevCz": "Le Plein de super",
@@ -9261,7 +10287,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Albert Dray, Alexandre Fabre, Béatrice Agenin, Daniel Colas, Étienne Chicot, Étienne Draber, Jean-Paul Bonnaire, Michel Mitrani, Nathalie Baye, Patrick Bouchitey",
+      "scenar": "Patrick Bouchitey, Etienne Chicot, Bernard Crombey",
+      "kamera": null
     },
     {
       "nazevCz": "La Classe américaine",
@@ -9288,7 +10317,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "John Wayne, Dustin Hoffman, Robert Redford, Paul Newman",
+      "scenar": "Michel Hazanavicius, Dominique Mézerette",
+      "kamera": null
     },
     {
       "nazevCz": "L'Esquive",
@@ -9315,7 +10347,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Sara Forestier, Sabrina Ouazani, Osman Elkharraz, Carole Franck, Mohamed Rachid Hami",
+      "scenar": "Abdellatif Kechiche, Ghalya Lacroix",
+      "kamera": "Lubomir Bakchev"
     },
     {
       "nazevCz": "Les Baisers de secours",
@@ -9342,7 +10377,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Anémone, Aurélien Recoing, Brigitte Sy, Jacques Kébadian, Louis Garrel, Maurice Garrel, Philippe Garrel, Pierre Romans, Valérie Dréville, Yvette Etiévant",
+      "scenar": "Marc Cholodenko, Philippe Garrel",
+      "kamera": "Jacques Loiseleux"
     },
     {
       "nazevCz": "Zlá krev",
@@ -9369,7 +10407,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "Switzerland, France"
+      "zeme": "Switzerland, France",
+      "hraji": "Michel Piccoli, Juliette Binoche, Denis Lavant, Julie Delpy, Hugo Pratt, Serge Reggiani, François Négret, Hans Meyer, Leos Carax, Mireille Perrier",
+      "scenar": "Leos Carax",
+      "kamera": "Jean-Yves Escoffier"
     },
     {
       "nazevCz": "Muž z Ria",
@@ -9396,7 +10437,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France, Italy"
+      "zeme": "France, Italy",
+      "hraji": "Jean-Paul Belmondo, Françoise Dorléac, Jean Servais, Simone Renant, Adolfo Celi, Daniel Ceccaldi, Roger Dumas, Louise Chevalier, Lucien Raimbourg, Max Elloy",
+      "scenar": "Daniel Boulanger, Philippe de Broca, Ariane Mnouchkine, Jean-Paul Rappeneau",
+      "kamera": "Edmond Séchan"
     },
     {
       "nazevCz": "Vincent, François, Paul… et les autres",
@@ -9423,7 +10467,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France, Italy"
+      "zeme": "France, Italy",
+      "hraji": "Yves Montand, Michel Piccoli, Serge Reggiani, Gérard Depardieu, Stéphane Audran, Umberto Orsini, Antonella Lualdi, Catherine Allégret, Ludmila Mikaël, Betty Beckers",
+      "scenar": "Jean-Loup Dabadie, Claude Sautet",
+      "kamera": "Jean Boffety"
     },
     {
       "nazevCz": "La Vie de Jésus",
@@ -9450,7 +10497,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "David Douche, Marjorie Cottreel, Geneviève Cottreel, Kader Chaatouf, Samuel Boidin, Fu'ad Aït Aattou",
+      "scenar": "Bruno Dumont",
+      "kamera": "Philippe Van Leeuw"
     },
     {
       "nazevCz": "Enter the Void",
@@ -9477,7 +10527,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France, Germany, Italy, Canada, Japan"
+      "zeme": "France, Germany, Italy, Canada, Japan",
+      "hraji": "Nathaniel Brown, Paz de la Huerta, Emily Alyn Lind, Gaspar Noé, Philippe Nahon, Olly Alexander",
+      "scenar": "Gaspar Noé, Lucile Hadžihalilović",
+      "kamera": "Benoît Debie"
     },
     {
       "nazevCz": "Bazén",
@@ -9504,7 +10557,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France, Italy"
+      "zeme": "France, Italy",
+      "hraji": "Alain Delon, Romy Schneider, Maurice Ronet, Jane Birkin, Paul Crauchet, Maddly Bamy, Steve Eckhardt, Thierry Chabert, Ruth Price",
+      "scenar": "Jean-Claude Carrière, Jacques Deray, Alain Page",
+      "kamera": "Jean-Jacques Tarbès"
     },
     {
       "nazevCz": "Remorques",
@@ -9531,7 +10587,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Jean Gabin, Alain Cuny, Anne Laurens, Charles Blavette, Fernand Ledoux, Henri Crémieux, Henri Pons, Henri Poupon, Jean Dasté, Jean Marchat",
+      "scenar": "Roger Vercel, Charles Spaak, André Cayatte, Jacques Prévert",
+      "kamera": "Armand Henri Julien Thirard"
     },
     {
       "nazevCz": "Du côté d'Orouët",
@@ -9558,7 +10617,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Bernard Menez, Caroline Cartier, Patrick Verde",
+      "scenar": "Jacques Rozier",
+      "kamera": null
     },
     {
       "nazevCz": "Je t'aime, je t'aime",
@@ -9585,7 +10647,10 @@
       "specialniPopis": null,
       "projekce": [],
       "pridanoAt": "2026-11-21",
-      "zeme": "France"
+      "zeme": "France",
+      "hraji": "Claude Rich, Olga Georges-Picot, Irène Tunc, Alain Robbe-Grillet, Bernard Fresson, Annie Fargue, Anouk Ferjac, Claire Duhamel, Dominique Rozan, Jean Martin",
+      "scenar": "Jacques Sternberg, Alain Resnais",
+      "kamera": "Jean Boffety"
     },
     {
       "nazevCz": "Out of the Blue",
@@ -9612,7 +10677,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Linda Manz, Dennis Hopper, Sharon Farrell, Don Gordon, Raymond Burr, Jim Byrnes, John Anderson",
+      "scenar": "Dennis Hopper",
+      "kamera": null
     },
     {
       "nazevCz": "Posedlost",
@@ -9639,7 +10707,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Isabelle Adjani, Sam Neill, Margit Carstensen, Heinz Bennent, Johanna Hofer, Shaun Lawton, Carl Duering, Ilse Trautschold",
+      "scenar": "Andrzej Żuławski, Frederic Tuten",
+      "kamera": "Bruno Nuytten"
     },
     {
       "nazevCz": "Shoot the Moon",
@@ -9666,7 +10737,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Albert Finney, Diane Keaton, Karen Allen, Peter Weller, Dana Hill, George Murdock, Leora Dana, Lou Cutell, Michael Alldredge, Nancy Fish",
+      "scenar": "Bo Goldman",
+      "kamera": "Michael Seresin"
     },
     {
       "nazevCz": "Cizinec",
@@ -9693,7 +10767,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Benjamin Voisin, Rebecca Marder, Pierre Lottin, Denis Lavant, Swann Arlaud, Christophe Malavoy, Nicolas Vaude, Jean-Charles Clichet, Mireille Perrier, Jérôme Pouly",
+      "scenar": "Albert Camus, François Ozon, Philippe Piazzo",
+      "kamera": "Manuel Dacosse"
     },
     {
       "nazevCz": "Absurdistán",
@@ -9720,7 +10797,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Maximilian Mauff, Otto Kuhnle, Hijran Nasirova, Adalet Zyadhanov, Hendrik Arnst, Vlasta Velisavljević, Matanat Atakishiyeva, Elxan Quliyev, Hélder Costa, Kazim Abdullayev",
+      "scenar": "Veit Helmer, Gordan Mihić, Servet Ahmet Golbol, Zaza Buadze",
+      "kamera": "Georgi Beridze"
     },
     {
       "nazevCz": "Mládí",
@@ -9747,7 +10827,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Michael Caine, Harvey Keitel, Jane Fonda, Rachel Weisz, Paul Dano, Ed Stoppard, Tom Lipinski, Mădălina Diana Ghenea, Mark Kozelek, Paloma Faith",
+      "scenar": "Paolo Sorrentino",
+      "kamera": "Luca Bigazzi"
     },
     {
       "nazevCz": "Duna: Část třetí",
@@ -9774,7 +10857,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Timothée Chalamet, Zendaya, Florence Pugh, Jason Momoa, Robert Pattinson, Anya Taylor-Joy, Rebecca Ferguson, Arman Ansari, Javier Bardem, Isaach de Bankolé",
+      "scenar": "Denis Villeneuve, Brian K. Vaughan",
+      "kamera": "Linus Sandgren"
     },
     {
       "nazevCz": "Grinch",
@@ -9801,7 +10887,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Benedict Cumberbatch, Cameron Seely, Rashida Jones",
+      "scenar": "Dr. Seuss",
+      "kamera": null
     },
     {
       "nazevCz": "Dokonalý trik",
@@ -9828,7 +10917,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Christian Bale, Hugh Jackman, Michael Caine, Scarlett Johansson, Rebecca Hall, Piper Perabo, David Bowie, Andy Serkis, Roger Rees, Daniel Davis",
+      "scenar": "Jonathan Nolan, Christopher Nolan, Christopher Priest",
+      "kamera": "Wally Pfister"
     },
     {
       "nazevCz": "Mechanik",
@@ -9855,7 +10947,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Christian Bale, Jennifer Jason Leigh, Aitana Sánchez-Gijón, Michael Ironside, Anna Massey, John Sharian, Lawrence Gilliard Jr., Reg E. Cathey, Colin Stinton",
+      "scenar": "Scott Kosar",
+      "kamera": "Xavi Giménez"
     },
     {
       "nazevCz": "Život Davida Galea",
@@ -9882,7 +10977,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Kevin Spacey, Kate Winslet, Laura Linney, Gabriel Mann, Matt Craven, Rhona Mitra, Jim Beaver, Leon Rippy, Melissa McCarthy, Julia Lashae",
+      "scenar": "Charles Randolph",
+      "kamera": "Michael Seresin"
     },
     {
       "nazevCz": "Prokletý ostrov",
@@ -9909,7 +11007,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Leonardo DiCaprio, Mark Ruffalo, Ben Kingsley, Michelle Williams, Patricia Clarkson, Max von Sydow, Emily Mortimer, Jackie Earle Haley, Ted Levine, John Carroll Lynch",
+      "scenar": "Laeta Kalogridis, Steven Knight",
+      "kamera": "Robert Richardson"
     },
     {
       "nazevCz": "Pan Nikdo",
@@ -9936,7 +11037,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Jared Leto, Sarah Polley, Diane Kruger, Linh Dan Pham, Rhys Ifans, Natasha Little, Toby Regbo, Juno Temple, Clare Stone, Thomas Byrne",
+      "scenar": "Jaco Van Dormael",
+      "kamera": "Christophe Beaucarne"
     },
     {
       "nazevCz": "Fontána",
@@ -9963,7 +11067,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Hugh Jackman, Rachel Weisz, Ellen Burstyn, Cliff Curtis, Mark Margolis, Sean Patrick Thomas, Stephen McHattie, Donna Murphy, Ethan Suplee, Alex Bisping",
+      "scenar": "Darren Aronofsky",
+      "kamera": "Matthew Libatique"
     },
     {
       "nazevCz": "Iluzionista",
@@ -9990,7 +11097,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Edward Norton, Paul Giamatti, Jessica Biel, Rufus Sewell, Eddie Marsan, Aaron Taylor-Johnson, Eleanor Tomlinson, Jake Wood, Vincent Franklin, Tom Fisher",
+      "scenar": "Neil Burger",
+      "kamera": "Dick Pope, Ervín Sanders"
     },
     {
       "nazevCz": "Interstellar",
@@ -10017,7 +11127,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Matthew McConaughey, Anne Hathaway, Jessica Chastain, Michael Caine, Bill Irwin, Ellen Burstyn, Wes Bentley, Matt Damon, David Gyasi, Josh Stewart",
+      "scenar": "Christopher Nolan, Jonathan Nolan",
+      "kamera": "Hoyte van Hoytema"
     },
     {
       "nazevCz": "Atlas mraků",
@@ -10044,7 +11157,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Tom Hanks, Hugh Grant, Halle Berry, Jim Broadbent, Hugo Weaving, Jim Sturgess, James D'Arcy, Ben Whishaw, Bae Doona, Susan Sarandon",
+      "scenar": "Tom Tykwer, Lana Wachowski, Lilly Wachowski",
+      "kamera": "John Toll, Frank Griebe"
     },
     {
       "nazevCz": "Pozemstan",
@@ -10071,7 +11187,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "John Billingsley, Tony Todd, David Lee Smith, William Katt, Richard Riehle, Alexis Thorpe, Ellen Crawford, Annika Peterson",
+      "scenar": "Jerome Bixby",
+      "kamera": "Afshin Shahidi"
     },
     {
       "nazevCz": "The Jacket",
@@ -10098,7 +11217,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Adrien Brody, Keira Knightley, Kris Kristofferson, Jennifer Jason Leigh, Kelly Lynch, Brad Renfro, Daniel Craig, Jason Lewis, Laura Marano, Mackenzie Phillips",
+      "scenar": "Massy Tadjedin",
+      "kamera": "Peter Deming"
     },
     {
       "nazevCz": "Exam",
@@ -10125,7 +11247,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Colin Salmon, Jimi Mistry, Luke Mably, Gemma Chan, Pollyanna McIntosh, Nathalie Cox",
+      "scenar": "Stuart Hazeldine",
+      "kamera": null
     },
     {
       "nazevCz": "Americké psycho",
@@ -10152,7 +11277,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Christian Bale, Justin Theroux, Jared Leto, Bill Sage, Josh Lucas, Chloë Sevigny, Reese Witherspoon, Samantha Mathis, Willem Dafoe, Cara Seymour",
+      "scenar": "Mary Harron, Guinevere Turner",
+      "kamera": "Andrzej Sekuła"
     },
     {
       "nazevCz": "Vesnice",
@@ -10179,7 +11307,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Bryce Dallas Howard, Joaquin Phoenix, Adrien Brody, William Hurt, Sigourney Weaver, Brendan Gleeson, Cherry Jones, Celia Weston, Judy Greer, Fran Kranz",
+      "scenar": "M. Night Shyamalan",
+      "kamera": "Roger Deakins"
     },
     {
       "nazevCz": "Vanilkové nebe",
@@ -10206,7 +11337,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Tom Cruise, Penélope Cruz, Cameron Diaz, Kurt Russell, Jason Lee, Noah Taylor, Timothy Spall, Tilda Swinton, Michael Shannon, Conan O'Brien",
+      "scenar": "Alejandro Amenábar, Cameron Crowe, Mateo Gil",
+      "kamera": "John Toll"
     },
     {
       "nazevCz": "Identita",
@@ -10233,7 +11367,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "John Cusack, Ray Liotta, Amanda Peet, Alfred Molina, Clea DuVall, Rebecca De Mornay, John Hawkes, John C. McGinley, Pruitt Taylor Vince, William Lee Scott",
+      "scenar": "Michael Cooney",
+      "kamera": "Phedon Papamichael"
     },
     {
       "nazevCz": "Frekvence",
@@ -10260,7 +11397,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Dennis Quaid, Jim Caviezel, Andre Braugher, Elizabeth Mitchell, Noah Emmerich, Shawn Doyle, Brian Greene, Michael Cera, Marin Hinkle, Jordan Bridges",
+      "scenar": "Toby Emmerich",
+      "kamera": "Alar Kivilo"
     },
     {
       "nazevCz": "The Sunset Limited",
@@ -10287,7 +11427,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Samuel L. Jackson, Tommy Lee Jones",
+      "scenar": "Cormac McCarthy",
+      "kamera": "Paul Elliott"
     },
     {
       "nazevCz": "A Tale of Two Sisters",
@@ -10314,7 +11457,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Im Su-jeong, Moon Geun-young, Yum Jung-ah, Kim Gap-su",
+      "scenar": "Kim Ji-woon",
+      "kamera": "Lee Mo-gae"
     },
     {
       "nazevCz": "Trans",
@@ -10341,7 +11487,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Rosario Dawson, Vincent Cassel, James McAvoy",
+      "scenar": "Joe Ahearne",
+      "kamera": "Anthony Dod Mantle"
     },
     {
       "nazevCz": "Hello Ghost",
@@ -10368,7 +11517,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Cha Tae-hyun, Kang Ye-won, Lee Moon-soo",
+      "scenar": "Kim Young-tak",
+      "kamera": null
     },
     {
       "nazevCz": "Sucker Punch",
@@ -10395,7 +11547,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Emily Browning, Abbie Cornish, Jena Malone, Vanessa Hudgens, Jamie Chung, Carla Gugino, Scott Glenn, Oscar Isaac, Jon Hamm, James Lafferty",
+      "scenar": "Steve Shibuya, Zack Snyder",
+      "kamera": "Larry Fong"
     },
     {
       "nazevCz": "Ledová archa",
@@ -10422,7 +11577,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Chris Evans, Song Kang-ho, Jamie Bell, Alison Pill, John Hurt, Tilda Swinton, Octavia Spencer, Ed Harris, Ewen Bremner, Ko A-sung",
+      "scenar": "Kelly Masterson, Bong Joon-ho",
+      "kamera": "Hong Kyung-pyo"
     },
     {
       "nazevCz": "Ben X",
@@ -10449,7 +11607,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Greg Timmermans, Dominique Van Malder, Gilles De Schrijver, Johan Heldenbergh, Marijke Pinoy, Wim Vandekeybus, Pol Goossen, Laura Verlinden, Maarten Claeyssens, Titus De Voogdt",
+      "scenar": "Nic Balthazar, Bram Renders",
+      "kamera": "Lou Berghmans"
     },
     {
       "nazevCz": "Nepřítel",
@@ -10476,7 +11637,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Jake Gyllenhaal, Mélanie Laurent, Isabella Rossellini, Sarah Gadon, Stephen R. Hart, Joshua Peace",
+      "scenar": "José Saramago, Javier Gullón",
+      "kamera": "Nicolas Bolduc"
     },
     {
       "nazevCz": "Tesis sobre un homicidio",
@@ -10503,7 +11667,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Ricardo Darín, Alberto Ammann, Calu Rivero, Arturo Puig, Fabián Arenillas, Antonio Ugo, Mateo Chiarino, Natalia Santiago, José Luis Mazza",
+      "scenar": "Diego Paszkowski",
+      "kamera": "Rodrigo Pulpeiro"
     },
     {
       "nazevCz": "E. A. Poe: Podivný experiment",
@@ -10530,7 +11697,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Kate Beckinsale, Jim Sturgess, Michael Caine, Ben Kingsley, David Thewlis, Brendan Gleeson, Sinéad Cusack, Sophie Kennedy Clark, Christopher Fulford, Jason Flemyng",
+      "scenar": "Joseph Gangemi",
+      "kamera": "Thomas Yatsko"
     },
     {
       "nazevCz": "Mysterious Skin",
@@ -10557,7 +11727,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Joseph Gordon-Levitt, Brady Corbet, Michelle Trachtenberg, Jeffrey Licon, Bill Sage, Mary Lynn Rajskub, Elisabeth Shue, Chase Ellison, Chris Mulkey, Billy Drago",
+      "scenar": "Gregg Araki",
+      "kamera": "Steve Gainer"
     },
     {
       "nazevCz": "Lucy",
@@ -10584,7 +11757,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Morgan Freeman, Choi Min-sik, Amr Waked, Julian Rhind-Tutt, Pilou Asbæk, Mason Lee, Lio Tipton, Frédéric Chau, Claire Tran, Jan Oliver Schroeder",
+      "scenar": "Luc Besson",
+      "kamera": "Thierry Arbogast"
     },
     {
       "nazevCz": "Die Tür",
@@ -10611,7 +11787,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Mads Mikkelsen, Jessica Schwarz, Heike Makatsch, Nele Trebs, Suzan Anbeh",
+      "scenar": "Jan Berger",
+      "kamera": "Bella Halben"
     },
     {
       "nazevCz": "Na hraně zítřka",
@@ -10638,7 +11817,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Tom Cruise, Bill Paxton, Brendan Gleeson, Charlotte Riley, Emily Blunt, Jonas Armstrong, Noah Taylor, Tony Way, Kick Gurry, Dragomir Mrsic",
+      "scenar": "Joby Harold, John-Henry Butterworth, Christopher McQuarrie, Jez Butterworth",
+      "kamera": "Dion Beebe"
     },
     {
       "nazevCz": "The Great Hypnotist",
@@ -10665,7 +11847,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Xu Zheng, Karen Mok, David Wang",
+      "scenar": "Leste Chen",
+      "kamera": "Charlie Lam"
     },
     {
       "nazevCz": "Dead End",
@@ -10692,7 +11877,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Alexandra Holden, Ray Wise, Lin Shaye, Mick Cain, Amber Smith, Jimmie F. Skaggs, Steve Valentine",
+      "scenar": "Jean-Baptiste Andrea",
+      "kamera": "Alexander Buono"
     },
     {
       "nazevCz": "Pouhá formalita",
@@ -10719,7 +11907,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Gérard Depardieu, Roman Polanski, Sergio Rubini, Nicola Di Pinto, Paolo Lombardi, Tano Cimarosa, Massimo Vanni, Alberto Sironi",
+      "scenar": "Giuseppe Tornatore",
+      "kamera": "Blasco Giurato"
     },
     {
       "nazevCz": "Fotky zítřka",
@@ -10746,7 +11937,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Danielle Panabaker, Matt O'Leary, George Finn, Sharon Maughan, John Rhys-Davies",
+      "scenar": "Bradley King",
+      "kamera": null
     },
     {
       "nazevCz": "Black Mirror: Bandersnatch",
@@ -10773,7 +11967,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Fionn Whitehead, Will Poulter, Asim Chaudhry, Craig Parkinson, Alice Lowe, Tallulah Haddon, Jonathan Aris, Paul Bradley, Alan Asaad, Suzanne Burden",
+      "scenar": "Charlie Brooker",
+      "kamera": "Aaron Morton"
     },
     {
       "nazevCz": "Elizabeth Harvest",
@@ -10800,7 +11997,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Abbey Lee, Dylan Baker, Stymie Beard, Carla Gugino, Ciarán Hinds",
+      "scenar": "Sebastian Gutierrez",
+      "kamera": null
     },
     {
       "nazevCz": "The 9th Life of Louis Drax",
@@ -10827,7 +12027,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Jamie Dornan, Sarah Gadon, Aaron Paul, Aiden Longworth, Oliver Platt, Molly Parker, Julian Wadham, Jane McGregor, Barbara Hershey",
+      "scenar": "Max Minghella",
+      "kamera": "Maxime Alexandre"
     },
     {
       "nazevCz": "Ticho před bouří",
@@ -10854,7 +12057,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Matthew McConaughey, Jason Clarke, Diane Lane, Djimon Hounsou, Jeremy Strong, Anne Hathaway",
+      "scenar": "Steven Knight",
+      "kamera": "Jess Hall"
     },
     {
       "nazevCz": "Kostka",
@@ -10881,7 +12087,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Nicole de Boer, Nicky Guadagni, David Hewlett, Andrew Miller, Julian Richings, Wayne Robson, Maurice Dean Wint",
+      "scenar": "Vincenzo Natali, Graeme Manson, André Bijelic",
+      "kamera": "Derek Rogers"
     },
     {
       "nazevCz": "After the Dark",
@@ -10908,7 +12117,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "James D'Arcy, Sophie Lowe, Daryl Sabara, Freddie Stroma, Rhys Wakefield, Bonnie Wright, Cinta Laura, George Blagden, Jacob Artist, Katie Findlay",
+      "scenar": "William Yeh",
+      "kamera": null
     },
     {
       "nazevCz": "Unsane",
@@ -10935,7 +12147,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Claire Foy, Juno Temple, Amy Irving, Joshua Leonard, Aimee Mullins",
+      "scenar": "Jonathan Bernstein, James Greer",
+      "kamera": "Steven Soderbergh"
     },
     {
       "nazevCz": "Stay",
@@ -10962,7 +12177,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Ewan McGregor, Ryan Gosling, Naomi Watts, Bob Hoskins, Janeane Garofalo, Elizabeth Reaser, BD Wong, Amy Sedaris, Kate Burton, John Tormey",
+      "scenar": "David Benioff",
+      "kamera": "Roberto Schaefer"
     },
     {
       "nazevCz": "eXistenZ",
@@ -10989,7 +12207,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Jennifer Jason Leigh, Jude Law, Ian Holm, Don McKellar, Callum Keith Rennie, Sarah Polley, Christopher Eccleston, Willem Dafoe, Vik Sahay, Kris Lemche",
+      "scenar": "David Cronenberg",
+      "kamera": "Peter Suschitzky"
     },
     {
       "nazevCz": "Ve stínu Měsíce",
@@ -11016,7 +12237,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Boyd Holbrook, Cleopatra Coleman, Bokeem Woodbine, Rudi Dharmalingam, Rachel Keller, Michael C. Hall",
+      "scenar": "Gregory Weidman, Geoffrey Tock",
+      "kamera": "David Lanzenberg"
     },
     {
       "nazevCz": "Jack staví dům",
@@ -11043,7 +12267,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Matt Dillon, Sofie Gråbøl, Uma Thurman, Bruno Ganz, Siobhan Fallon Hogan, Riley Keough, Jeremy Davies, Yoo Ji-tae, Ed Speleers, David Bailie",
+      "scenar": "Lars von Trier",
+      "kamera": "Manuel Alberto Claro"
     },
     {
       "nazevCz": "Chronesthesia",
@@ -11070,7 +12297,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Nick Blake, Bonnie Bryant, Colleen Cleary",
+      "scenar": "Hayden J. Weal",
+      "kamera": null
     },
     {
       "nazevCz": "Hallow Road",
@@ -11097,7 +12327,10 @@
       "specialniProjekce": false,
       "specialniPopis": null,
       "projekce": [],
-      "pridanoAt": "2026-12-19"
+      "pridanoAt": "2026-12-19",
+      "hraji": "Rosamund Pike, Matthew Rhys, Megan McDonnell, Paul Tylak, Stephen Jones, Tadhg Murphy",
+      "scenar": "William Gillies",
+      "kamera": "Kit Fraser"
     }
   ],
   "vygenerovanoAt": "2026-12-19T21:15:41"

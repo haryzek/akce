@@ -100,7 +100,15 @@ estetické skóre podle profilu, dobovou zátěž (dudlík), vážený průměr 
    Skript hlídá povinná pole, rozsahy a duplicity a doplní zbytek kontraktu
    (`projekce: []`, `pridanoAt` …).
 
-7. **Úklid a commit** — z `support/cekarna.txt` smaž zpracované řádky (nechej hlavičku
+   Pak doplň herce, scénář, kameru a filmografii režiséra (dělá to skript, nic nepiš ručně):
+   ```
+   python -I .claude/skills/cekarna/tvurci.py
+   ```
+   Vezme jen filmy, které pole `hraji` ještě nemají (Wikidata + OMDb). Projdi výpis, jestli
+   lidi sedí k filmu; `—` = zdroj to neví, nech to tak. Čerstvý film, který Wikidata
+   ještě neznají, jde obnovit později: stejný příkaz s jeho `tt…` ID.
+
+7. **Úklid a commit** (do commitu patří i `data/filmografie.json`) — z `support/cekarna.txt` smaž zpracované řádky (nechej hlavičku
    s komentářem a řádky, co se nepovedly), commitni (`Čekárna: +N filmů (…)`).
    **Nepushuj** — push jde po celcích (šetrně ke GitHubu), Bobovi jen řekni, že je to
    připravené.

@@ -391,6 +391,19 @@ se najde pod každou zemí. Země mimo tabulku = najde se jen anglicky (nová = 
 Filmotéka ji dostala jednorázově od AI (2026-11, po dávkách podle názvu+roku+režie),
 čekárna z OMDb; dolévá `support/pridej_zeme.py` (klíč `nazevOrig|rok`, hlídá, že se
 nic jiného nezmění), nové filmy z čekárny ji nesou rovnou (`/cekarna`, povinné pole).
+**Tvůrci a herci** (pole `hraji` max 10 jmen, `scenar`, `kamera`; "Jméno, Jméno" nebo null)
+a `imdbId` má každý film filmotéky i čekárny (2026-12; herci a scénář 99 %, kamera 91 %).
+Doplňuje je `.claude/skills/cekarna/tvurci.py` z Wikidat podle IMDb ID, díry z OMDb (kameru
+OMDb nemá). V detailu jsou řádky Režie / Scénář / Kamera / Hrají, klik na jméno ho nalije do
+hledání; všechna jména jsou v `hledaciDoma()`, takže jde psát „deakins" i „de niro, 1970-1980".
+Kinofilmy (`filmy.json`) tahle pole nemají, řádky se tam prostě nevykreslí. Pole `rezie`
+kvůli tomu nikdy neměň (stojí na něm ID srdíček a žebříčku), i když Wikidata píšou jméno jinak.
+**Filmografie režiséra** (`data/filmografie.json`, 1,2 MB, stahuje se až s prvním detailem):
+pás v detailu ukazuje všechny celovečerní filmy režiséra chronologicky, ty z filmotéky jako
+dlaždice se skóre, ostatní čárkovaně s odkazem na IMDb a součet „ve filmotéce 7 z 20".
+Klíčem je osoba z Wikidat (QID), ne jméno: režiséři George Miller jsou dva. Kraťasy,
+epizody a seriály filtruje `NEFILMY` v `tvurci.py`. Bez souboru zůstane starý seznam
+jen z filmotéky. Past: IMDb suggest při hromadných dotazech vrací 429, hromadně jen Wikidata.
 **Triáž filmotéky:** vedle štítku „čekárna" jsou tichá tlačítka **✓ beru** (štítek
 zmizí, film je dál normální člen filmotéky a vypadne z hledání „cekarna") a **✕ pryč**.
 Mazat jde **kterýkoli film** filmotéky — u běžných karet je ✕ pod srdíčkem, vynoří se
@@ -516,7 +529,7 @@ nezareaguje. Řeší `onload` kontrola `naturalWidth<=120` → přepnutí na `hq
   `extracts|pageimages|info`, **nutné `pilicense=any`** — filmové plakáty jsou non-free
   a bez toho nechodí), EN primárně, CS fallback, cache per film (`WIKI_CACHE`), async
   dolití s guardem na přepnutí filmu (`naplnWikiBox`). Selhání = decentní hláška.
-- **IMDb**: boxík v Profilech startuje jako fallback `imdb.com/find` a async se
+- **IMDb** (jen kinofilmy; filmotéka má `imdbId` v datech a nic nedohledává): boxík v Profilech startuje jako fallback `imdb.com/find` a async se
   přepne na přímý odkaz na film (`naplnImdbAStremio` → `imdbId`), přes IMDb vlastní
   **suggest endpoint** `v2.sg.media-imdb.com/suggestion/<písmeno>/<slug>.json`
   (CORS povolený — používá ho jejich vlastní našeptávač, bez klíče). Matchuje se

@@ -700,6 +700,45 @@ body.dashboard-otevreny {
   font-size: 0.95rem;
 }
 
+/* režie / scénář / kamera / hrají: popisek vlevo, klikací jména vpravo */
+.dash-tvurci {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 0.9rem;
+  margin: 0.6rem 0 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.dash-tvurci dt {
+  color: var(--text-tlumeny);
+}
+
+.dash-tvurci dd {
+  margin: 0;
+  min-width: 0;
+}
+
+.dash-jmeno-obal {
+  white-space: nowrap;
+}
+
+.dash-jmeno {
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dash-jmeno:hover {
+  color: var(--akcent);
+  text-decoration: underline;
+}
+
 .dash-zanry {
   display: flex;
   flex-wrap: wrap;
@@ -1042,6 +1081,30 @@ body.dashboard-otevreny {
 
 .dash-tile-meta strong {
   color: var(--akcent);
+}
+
+/* filmografie: film, který ve filmotéce není (odkaz na IMDb), a právě otevřený film */
+.dash-tile-chybi {
+  background: none;
+  border-style: dashed;
+  color: var(--text-tlumeny);
+  text-decoration: none;
+}
+
+.dash-tile-tenhle {
+  border-color: var(--akcent);
+  cursor: default;
+}
+
+.dash-pas-soucet {
+  margin: -0.3rem 0 0.7rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.78rem;
+  color: var(--text-tlumeny);
+}
+
+.dash-tiles + h3 {
+  margin-top: 1.6rem;
 }
 
 .dash-pas-prazdny {

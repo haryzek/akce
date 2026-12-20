@@ -928,6 +928,7 @@ async function nactiFilmyDoma() {
 function hledaciDoma(f) {
   return bezDiakritiky(
     [f.nazevCz, f.nazevOrig, f.rezie, f.rok, f.zanr,
+     f.hraji, f.scenar, f.kamera,
      f.cekarna && "cekarna", f.cesky && "cesky ceske cesko",
      f.zeme, zemeCesky(f.zeme)]
       .filter(Boolean).join(" ")
@@ -1350,6 +1351,7 @@ const IMDB_CACHE = new Map(); // domaId -> "tt1234567" | null
 
 async function imdbId(film, typ) {
   const id = akceId({ typAkce: typ, data: film });
+  if (film.imdbId) return film.imdbId; // filmotéka i čekárna ho nesou v datech, dohledávají se jen kina
   if (IMDB_CACHE.has(id)) return IMDB_CACHE.get(id);
   const nazev = (film.nazevOrig || film.nazevCz || "").trim();
   const slug = nazev.toLowerCase().replace(/[^a-z0-9]+/g, "");
@@ -1402,6 +1404,107 @@ async function naplnImdbAStremio(film, typ) {
   // si vybere zdroj sám; autoPlay=true by u nenainstalovaných/nenaladěných
   // addonů mohlo skončit prázdnou obrazovkou místo přehledu zdrojů
   if (stremioBox) stremioBox.href = `stremio:///detail/movie/${tt}/${tt}`;
+}
+
+// Řádky "Režie / Scénář / Kamera / Hrají" v hlavičce dashboardu. Pole `hraji`, `scenar`
+// a `kamera` jsou v datech jako "Jméno, Jméno" (doplňuje je tvurci.py z Wikidat a OMDb);
+// co chybí, se nevykreslí. Ve filmotéce je každé jméno klikací = vyhledá jeho filmy.
+function vykresliTvurce(film, typ) {
+  const jmena = (text) => (text || "").split(",").map((j) => j.trim()).filter(Boolean);
+  const radky = [
+    ["Režie", jmena(film.rezie)],
+    ["Scénář", jmena(film.scenar)],
+    ["Kamera", jmena(film.kamera)],
+    ["Hrají", jmena(film.hraji)],
+  ].filter(([, j]) => j.length);
+  return `<dl class="dash-tvurci">${radky
+    .map(([popisek, j]) => `<dt>${popisek}</dt><dd>${j
+      // jméno i s čárkou v jednom nezalomitelném kusu, ať čárka neuteče na nový řádek
+      .map((jm, i) => `<span class="dash-jmeno-obal">${typ === "filmy_doma"
+        ? `<button type="button" class="dash-jmeno" data-hledat="${escapeHtml(jm)}" title="Vyhledat ve filmotéce">${escapeHtml(jm)}</button>`
+        : escapeHtml(jm)}${i < j.length - 1 ? "," : ""}</span>`)
+      .join(" ")}</dd>`)
+    .join("")}</dl>`;
+}
+
+// ---- filmografie režisérů (data/filmografie.json) ----
+// {osoby: {"Q…": {jmeno, filmy: [[název, rok, imdbId], …]}}, filmy: {imdbId: ["Q…", …]}}
+// Klíčem je osoba z Wikidat, ne jméno — jinak by se slili třeba dva režiséři George Miller.
+// Soubor se stahuje až při prvním otevření detailu; když chybí, zůstane seznam jen z filmotéky.
+let FILMOGRAFIE = null; // Promise, ať se nestahuje dvakrát
+
+function nactiFilmografie() {
+  if (!FILMOGRAFIE) {
+    FILMOGRAFIE = fetch("data/filmografie.json", { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+  }
+  return FILMOGRAFIE;
+}
+
+function vykresliTile(p, typP) {
+  return `
+      <button type="button" class="dash-tile" data-film-id="${encodeURIComponent(akceId({ typAkce: typP, data: p }))}" data-typ="${escapeHtml(typP)}">
+        <span class="dash-tile-nazev">${escapeHtml(p.nazevCz)}</span>
+        <span class="dash-tile-meta">${escapeHtml(p.rok || "—")} · <strong>${escapeHtml(hodnotaNebo(typP === "filmy_doma" ? skoreDoma(p) : p.estetickeSkore))}</strong></span>
+      </button>`;
+}
+
+// Přepíše pás "Další od…" úplnou filmografií: chronologicky, filmy z filmotéky jako
+// normální dlaždice se skóre, ostatní ztlumeně s odkazem na IMDb.
+async function naplnFilmografii(film, typ) {
+  if (typ !== "filmy_doma" || !film.imdbId) return;
+  const id = akceId({ typAkce: typ, data: film });
+  const data = await nactiFilmografie();
+  const overlay = document.getElementById("dashboard-film");
+  // mezitím mohl Bob přejít na jiný film
+  if (overlay.hidden || decodeURIComponent(overlay.dataset.filmId || "") !== id) return;
+  // Stálé dvojice (Coenové, Wachowski) mají skoro totožný seznam → sloučit do jednoho:
+  // když se s už zařazeným překrývá aspoň z poloviny kratšího z nich.
+  const osoby = [];
+  for (const q of data?.filmy[film.imdbId] || []) {
+    const o = data.osoby[q];
+    if (!o) continue;
+    const spolu = osoby.find((x) => {
+      const ma = new Set(x.filmy.map((f) => f[2]));
+      const spolecne = o.filmy.filter((f) => ma.has(f[2])).length;
+      return spolecne > 1 && spolecne >= Math.min(x.filmy.length, o.filmy.length) / 2;
+    });
+    if (!spolu) {
+      osoby.push({ jmeno: o.jmeno, filmy: o.filmy });
+      continue;
+    }
+    const ma = new Set(spolu.filmy.map((f) => f[2]));
+    spolu.jmeno += `, ${o.jmeno}`;
+    spolu.filmy = [...spolu.filmy, ...o.filmy.filter((f) => !ma.has(f[2]))];
+  }
+  const pas = document.getElementById("dash-pas");
+  if (!osoby.length || !pas) return;
+
+  const mame = new Map(FILMY_DOMA.filter((f) => f.data.imdbId).map((f) => [f.data.imdbId, f.data]));
+  const vKosi = new Set([...KOS_MAPA.entries()].filter(([idK]) => SMAZANE.has(idK)).map(([, k]) => k.polozka.data.imdbId));
+  // u našich filmů platí náš rok (Wikidata ho občas nemají nebo berou jinou premiéru)
+  const rokFilmu = ([, rok, tt]) => Number(mame.get(tt)?.rok || rok) || 0;
+  pas.innerHTML = osoby
+    .map((o) => {
+      // aktuální film v seznamu zůstává (označený), ať je vidět, kde v jeho dráze leží
+      const nase = o.filmy.filter(([, , tt]) => mame.has(tt)).length;
+      const polozky = [...o.filmy]
+        .sort((a, b) => rokFilmu(a) - rokFilmu(b))
+        .map(([nazev, rok, tt]) => {
+          if (tt === film.imdbId) {
+            return `<div class="dash-tile dash-tile-tenhle"><span class="dash-tile-nazev">${escapeHtml(film.nazevCz)}</span><span class="dash-tile-meta">${escapeHtml(film.rok)} · tenhle film</span></div>`;
+          }
+          if (mame.has(tt)) return vykresliTile(mame.get(tt), "filmy_doma");
+          return `<a class="dash-tile dash-tile-chybi" href="https://www.imdb.com/title/${escapeHtml(tt)}/" target="_blank" rel="noopener" title="Otevřít na IMDb"><span class="dash-tile-nazev">${escapeHtml(nazev)}</span><span class="dash-tile-meta">${escapeHtml(rok || "—")} · ${vKosi.has(tt) ? "v koši" : "není ve filmotéce"} ↗</span></a>`;
+        })
+        .join("");
+      return `
+        <h3>Filmografie: ${escapeHtml(o.jmeno)}</h3>
+        <p class="dash-pas-soucet">ve filmotéce ${nase} z ${o.filmy.length}</p>
+        <div class="dash-tiles">${polozky}</div>`;
+    })
+    .join("");
 }
 
 function vykresliDashboard(film, typ) {
@@ -1462,14 +1565,10 @@ function vykresliDashboard(film, typ) {
 
   const pribuzne = dashPribuzne(film, typ);
   const tiles = pribuzne.polozky
-    .map(({ data: p, typ: typP }) => `
-      <button type="button" class="dash-tile" data-film-id="${encodeURIComponent(akceId({ typAkce: typP, data: p }))}" data-typ="${escapeHtml(typP)}">
-        <span class="dash-tile-nazev">${escapeHtml(p.nazevCz)}</span>
-        <span class="dash-tile-meta">${escapeHtml(p.rok || "—")} · <strong>${escapeHtml(hodnotaNebo(typP === "filmy_doma" ? skoreDoma(p) : p.estetickeSkore))}</strong></span>
-      </button>`)
+    .map(({ data: p, typ: typP }) => vykresliTile(p, typP))
     .join("");
   const hledatRezisera = pribuzne.rezie && typ === "filmy_doma"
-    ? `<button type="button" class="dash-hledat-rezisera" data-rezie="${escapeHtml(film.rezie)}">vyhledat ve filmotéce →</button>`
+    ? `<button type="button" class="dash-hledat-rezisera" data-hledat="${escapeHtml(film.rezie)}">vyhledat ve filmotéce →</button>`
     : "";
 
   const boxy = dashBoxy(film)
@@ -1494,7 +1593,8 @@ function vykresliDashboard(film, typ) {
         <div class="dash-titulky">
           <h2>${escapeHtml(film.nazevCz)}</h2>
           ${film.nazevOrig && film.nazevOrig !== film.nazevCz ? `<p class="dash-orig">${escapeHtml(film.nazevOrig)}</p>` : ""}
-          <p class="dash-meta">${escapeHtml(hodnotaNebo(film.rezie))}${film.rok ? ` · ${escapeHtml(film.rok)}` : ""}</p>
+          ${film.rok ? `<p class="dash-meta">${escapeHtml(film.rok)}</p>` : ""}
+          ${vykresliTvurce(film, typ)}
           <div class="dash-zanry">${zanry}</div>
         </div>
         <div class="dash-skore-blok">
@@ -1525,7 +1625,7 @@ function vykresliDashboard(film, typ) {
         </div>
         <aside class="dash-boxy">
           ${boxy}
-          <div class="dash-sekce dash-pas">
+          <div class="dash-sekce dash-pas" id="dash-pas">
             <h3>${escapeHtml(pribuzne.titulek)} ${hledatRezisera}</h3>
             ${tiles ? `<div class="dash-tiles">${tiles}</div>` : `<p class="dash-pas-prazdny">${typ === "filmy_doma" ? "V žebříčku není nic dalšího podobného — tenhle je prostě unikát." : "Nic podobného zrovna nehraje ani není ve filmotéce."}</p>`}
           </div>
@@ -1571,6 +1671,7 @@ function otevriDashboardFilmu(film, typ) {
   overlay.scrollTop = 0; // při brouzdání tile → tile začínat vždy nahoře
   document.body.classList.add("dashboard-otevreny"); // zamkne scroll pozadí
   naplnWikiBox(film, typ); // wiki box se dolije async, skeleton už stojí
+  naplnFilmografii(film, typ); // "Další od režiséra" → úplná filmografie
   naplnImdbAStremio(film, typ); // IMDb + Stremio odkazy se přepnou na přímé, jakmile se dohledá ID
 }
 
@@ -2497,7 +2598,8 @@ function nastavDashboard() {
     }
     // tile příbuzného filmu → otevřít jeho dashboard (brouzdání filmotékou i kartami
     // "Filmy" napříč); typ tile určuje, ve kterém datasetu se film hledá
-    const tile = e.target.closest(".dash-tile");
+    // (dlaždice filmu, co ve filmotéce není, je obyčejný odkaz na IMDb — bez data-typ)
+    const tile = e.target.closest(".dash-tile[data-typ]");
     if (tile) {
       const typTile = tile.dataset.typ;
       const idTile = decodeURIComponent(tile.dataset.filmId || "");
@@ -2508,12 +2610,12 @@ function nastavDashboard() {
       if (filmTile) otevriDashboardFilmu(filmTile, typTile);
       return;
     }
-    // „vyhledat ve filmotéce" → zavřít dashboard a nalít režiséra do fulltextu
-    const hledat = e.target.closest(".dash-hledat-rezisera");
+    // klik na jméno tvůrce / „vyhledat ve filmotéce" → zavřít dashboard a nalít jméno do fulltextu
+    const hledat = e.target.closest(".dash-hledat-rezisera, .dash-jmeno");
     if (hledat) {
       zavriDashboard();
       const vstup = document.getElementById("hledani-doma");
-      vstup.value = hledat.dataset.rezie || "";
+      vstup.value = hledat.dataset.hledat || "";
       vstup.dispatchEvent(new Event("input"));
       window.scrollTo(0, 0);
     }

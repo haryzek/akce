@@ -336,9 +336,12 @@ přes **infinite scroll** (zarážka `#doma-zarazka` + `DOMA_OBSERVER`, předsti
 Thumbnaily trailerů jsou `<img loading="lazy">` (ne background-image), takže se stahují
 až u viewportu. Fulltext (`#hledani-doma`) hledá substring bez diakritiky
 v předpočítaném řetězci název+režie+rok+žánr — schválně bez rozlišování polí.
-Jediná výjimka: rozmezí let „1950-1960" (i s en-dash/mezerami, prohozené meze se
+Výjimka jsou roky. Rozmezí let „1950-1960" (i s en-dash/mezerami, prohozené meze se
 srovnají) se z dotazu vyloupne jako číselný filtr roku (`rozeberDotazDoma`),
 zbytek jede dál substringem → funguje i „bergman 1950-1960".
+Holý rok `1968` = pětiletka 1968–1972 **nebo** číslo v názvu (jinak by „2001" nenašlo
+Vesmírnou odyseu); `"1968"` v uvozovkách (i „ “) = přísně jen ten rok. Holá čísla mimo
+1900..příští rok (2046, Blade Runner 2049) zůstávají obyčejný text.
 **Čárka = A ZÁROVEŇ** („cekarna, serial", „dokument, war"): každý kus musí sedět.
 Kus, který je přesně slovem druhu (`DRUH_SLOVA`: film/filmy, seriál/y, dokument/y,
 dokumentární…), nefiltruje substringem, ale podle **druhu** položky (`druhFilmuDoma`,

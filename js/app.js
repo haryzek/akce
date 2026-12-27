@@ -1687,14 +1687,33 @@ function zavriDashboard() {
 // Rozebere fulltextový dotaz filmotéky: rozmezí let ("1950-1960", i s pomlčkou/en-dash
 // a mezerami okolo) se vyloupne jako číselný filtr roku, zbytek jede dál substringem.
 // Díky tomu funguje i kombinace "bergman 1950-1960". Prohozené meze se srovnají.
+// Samotný rok: 1968 = pětiletka 1968–1972 NEBO číslo v názvu (rokVNazvu — jinak by "2001"
+// nenašlo Vesmírnou odyseu z 1968), "1968" v uvozovkách = přísně jen ten rok.
+// Holé číslo mimo 1900..příští rok (2046, Blade Runner 2049) zůstává obyčejný text.
 function rozeberDotazDoma(text) {
   let rozsahLet = null;
-  const zbytek = text.replace(/(\d{4})\s*[-–]\s*(\d{4})/, (_, od, do_) => {
+  let rokVNazvu = null;
+  let zbytek = text.replace(/(\d{4})\s*[-–]\s*(\d{4})/, (_, od, do_) => {
     od = Number(od);
     do_ = Number(do_);
     rozsahLet = od <= do_ ? [od, do_] : [do_, od];
     return " ";
   });
+  if (!rozsahLet) {
+    // stačí jedna uvozovka, ať výsledky neproblikávají při psaní; mobil je mění na „ “
+    zbytek = zbytek.replace(/(["„“”]?)(?<!\d)(\d{4})(?!\d)(["„“”]?)/g, (cele, pred, cislo, po) => {
+      const rok = Number(cislo);
+      if (rozsahLet) return cele;
+      if (pred || po) {
+        rozsahLet = [rok, rok];
+      } else {
+        if (rok < 1900 || rok > new Date().getFullYear() + 1) return cele;
+        rozsahLet = [rok, rok + 4];
+        rokVNazvu = cislo;
+      }
+      return " ";
+    });
+  }
   // čárka = A ZÁROVEŇ: "cekarna, serial" → obě podmínky musí platit. Termín, který je
   // přesně slovem druhu (film/seriál/dokument), nefiltruje substringem, ale podle druhu
   // — "film" by jinak chytal i žánry "Film-Noir"/"Period Film". Víc druhů = NEBO.
@@ -1706,7 +1725,7 @@ function rozeberDotazDoma(text) {
     if (DRUH_SLOVA[t]) druhy.add(DRUH_SLOVA[t]);
     else terminy.push(t);
   });
-  return { rozsahLet, terminy, druhy };
+  return { rozsahLet, rokVNazvu, terminy, druhy };
 }
 
 // slova, kterými se v hledání filmotéky vybírá druh (bez diakritiky, viz druhFilmuDoma)
@@ -1730,12 +1749,14 @@ function druhFilmuDoma(f) {
 function prekresliDoma() {
   const kontejner = document.getElementById("seznam-akci");
   const prazdnyStav = document.getElementById("prazdny-stav");
-  const { rozsahLet, terminy, druhy } = rozeberDotazDoma(HLEDANI_DOMA);
+  const { rozsahLet, rokVNazvu, terminy, druhy } = rozeberDotazDoma(HLEDANI_DOMA);
 
   const filmy = (FILMY_DOMA || []).filter((f) => {
     if (rozsahLet) {
       const rok = Number(f.data.rok);
-      if (!rok || rok < rozsahLet[0] || rok > rozsahLet[1]) return false;
+      const vRozsahu = rok && rok >= rozsahLet[0] && rok <= rozsahLet[1];
+      const vNazvu = rokVNazvu && `${f.data.nazevCz || ""} ${f.data.nazevOrig || ""}`.includes(rokVNazvu);
+      if (!vRozsahu && !vNazvu) return false;
     }
     if (druhy.size && !druhy.has(f.druh)) return false;
     if (!terminy.every((t) => f.hledaci.includes(t))) return false;
